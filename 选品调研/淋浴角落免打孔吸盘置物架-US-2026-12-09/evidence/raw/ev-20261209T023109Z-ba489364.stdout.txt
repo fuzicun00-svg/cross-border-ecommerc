@@ -1,0 +1,662 @@
+{
+  "RequestLeft": 24280,
+  "RequestConsumed": 25,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "Page": 1,
+    "PageCount": 1,
+    "Products": [
+      {
+        "ListingSalesVolumeOfDaily": 20,
+        "ListingSalesVolumeOfMonth": 686,
+        "ListingSalesOfDaily": 63980,
+        "ListingSalesOfMonth": 2194514,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "2 Pack Corner Shower Caddy Suction Cup with Towel Bar & Hooks, Gray",
+        "SubTitle": "Suction Shower Shelves Corner No Drilling, Rustproof Space Aluminum, Bathroom Shower Organizer Suction Cup, Fast Drainage",
+        "Photo": "https://m.media-amazon.com/images/I/714kR673i6L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HF43SC3H",
+        "ParentAsin": "B0HN1RXCTM",
+        "Price": 3199,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3199,
+        "Brand": "Mustorn",
+        "BuyboxSeller": "Mustorn",
+        "BuyboxSellerId": "A736PNEQAATKV",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 814,
+        "FbaDetetail": [
+          754,
+          "1-9:19",
+          "10-12:60"
+        ],
+        "PlatformFee": 480,
+        "Profit": 1905,
+        "ProfitRate": 59.55,
+        "OnlineDate": "2026-10-19",
+        "OnlineDays": 51,
+        "RatingsCount": 110,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            114,
+            "20261208"
+          ]
+        ],
+        "Rank": 57252,
+        "Ratings": 3.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "25.70,25.60,10.69"
+        ],
+        "Weight": 862,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1561,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 23,
+        "ListingSalesVolumeOfMonth": 596,
+        "ListingSalesOfDaily": 68977,
+        "ListingSalesOfMonth": 1787404,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Shower Caddy Suction Cup, 2 Pack Shower Shelves for Inside Shower No Drilling, Large Capacity Shower Shelf for Inside Shower, Aluminum Suction Showers Organizer, Removable Bathroom Shelf Storage Rack",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81dhw8R1RoL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HFXH1J5M",
+        "ParentAsin": "B0HR9WVDQ4",
+        "Price": 2999,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 2999,
+        "Brand": "PJUYD",
+        "BuyboxSeller": "EverComfort Home-LJQshop",
+        "BuyboxSellerId": "A2Q9URCD6CZDVD",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 663,
+        "FbaDetetail": [
+          637,
+          "1-9:9",
+          "10-12:26"
+        ],
+        "PlatformFee": 450,
+        "Profit": 1886,
+        "ProfitRate": 62.89,
+        "OnlineDate": "2026-10-19",
+        "OnlineDays": 50,
+        "RatingsCount": 145,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            264,
+            "20261209"
+          ]
+        ],
+        "Rank": 55856,
+        "Ratings": 4.7,
+        "SellerCount": 2,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "32.51,14.00,6.81"
+        ],
+        "Weight": 907,
+        "ExtraSavings": null,
+        "VariationASINCount": 1,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1137,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 16,
+        "ListingSalesVolumeOfMonth": 509,
+        "ListingSalesOfDaily": 27184,
+        "ListingSalesOfMonth": 864791,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Moforoco Shower Caddy Hanging for Handheld Showerheads, Rustproof, Silver",
+        "SubTitle": "Anti-Swing, Split Design, Shower Organizer with Hooks, Soap Holder and Toothbrush Holder, No-Drill Bathroom Storage",
+        "Photo": "https://m.media-amazon.com/images/I/71KUBNchU0L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HGLBC8QV",
+        "ParentAsin": "B0HGKLV7KG",
+        "Price": 1699,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1699,
+        "Brand": "Moforoco",
+        "BuyboxSeller": "MOFOROCO",
+        "BuyboxSellerId": "A8OJM1LL09O5T",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 686,
+        "FbaDetetail": [
+          649,
+          "1-9:12",
+          "10-12:37"
+        ],
+        "PlatformFee": 255,
+        "Profit": 758,
+        "ProfitRate": 44.61,
+        "OnlineDate": "2026-09-29",
+        "OnlineDays": 71,
+        "RatingsCount": 58,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            222,
+            "20261204"
+          ]
+        ],
+        "Rank": 75510,
+        "Ratings": 4.3,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "35.99,12.90,9.40"
+        ],
+        "Weight": 1080,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1963,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 470,
+        "ListingSalesOfDaily": 50386,
+        "ListingSalesOfMonth": 1691530,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "TAILI Corner Shower Caddy Suction Cup, Black Shower Organizer With Hooks",
+        "SubTitle": "Lock-Tight Red Indicator, 2 Pack Wall Mount Shower Shelf, Soap Holder, Heavy Duty Shower Shelves, No Drill Shower Basket",
+        "Photo": "https://m.media-amazon.com/images/I/71D5hvRqAgL._AC_SL1394_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HB47BJTP",
+        "ParentAsin": "B0HK725RD4",
+        "Price": 3599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "TAILI",
+        "BuyboxSeller": "TAILI STORE",
+        "BuyboxSellerId": "A1XO2QI67EX54N",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 692,
+        "FbaDetetail": [
+          651,
+          "1-9:13",
+          "10-12:41"
+        ],
+        "PlatformFee": 540,
+        "Profit": 2367,
+        "ProfitRate": 65.77,
+        "OnlineDate": "2026-09-20",
+        "OnlineDays": 79,
+        "RatingsCount": 108,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            155,
+            "20261209"
+          ]
+        ],
+        "Rank": 93615,
+        "Ratings": 4.1,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "25.60,25.60,7.39"
+        ],
+        "Weight": 998,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1238,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 13,
+        "ListingSalesVolumeOfMonth": 463,
+        "ListingSalesOfDaily": 24687,
+        "ListingSalesOfMonth": 879237,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "MINDFARGE 2 Pack Portable Shower Caddy Tote, Collapsible Plastic Storage Basket with Handles, Foldable Multifunctional Organizer for Bathroom, Kitchen, College Dorm, Gym, Travel and Camping, Pink",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61XDdUtpSyL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HGS2C91D",
+        "ParentAsin": "B0D46BH5JY",
+        "Price": 1899,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1899,
+        "Brand": "MINDFARGE",
+        "BuyboxSeller": "MINDFARGE US",
+        "BuyboxSellerId": "A38XADZAOQCSQ1",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 576,
+        "FbaDetetail": [
+          553,
+          "1-9:8",
+          "10-12:23"
+        ],
+        "PlatformFee": 285,
+        "Profit": 1038,
+        "ProfitRate": 54.66,
+        "OnlineDate": "2026-10-01",
+        "OnlineDays": 69,
+        "RatingsCount": 358,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            194,
+            "00010101"
+          ]
+        ],
+        "Rank": 92941,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "28.45,20.07,4.83"
+        ],
+        "Weight": 249,
+        "ExtraSavings": null,
+        "VariationASINCount": 9,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 7178,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 9,
+        "ListingSalesVolumeOfMonth": 460,
+        "ListingSalesOfDaily": 42741,
+        "ListingSalesOfMonth": 2184540,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Corner Shower Caddy Tension Pole 4Tier Rustproof Organizer-Silver",
+        "SubTitle": "Adjustable Bathroom Storage with Soap Toothbrush Holder, No Drilling, 32.36 to 122.13 Inch for Apartments Dorms and Rentals",
+        "Photo": "https://m.media-amazon.com/images/I/71h39jRwVbL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H6FBQC41",
+        "ParentAsin": "B0H6FGRTVT",
+        "Price": 4749,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 4749,
+        "Brand": "REINHARDT",
+        "BuyboxSeller": "REINHARDT",
+        "BuyboxSellerId": "A1LEA0H2YYVPK5",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 956,
+        "FbaDetetail": [
+          842,
+          "1-9:37",
+          "10-12:114"
+        ],
+        "PlatformFee": 712,
+        "Profit": 3081,
+        "ProfitRate": 64.88,
+        "OnlineDate": "2026-09-30",
+        "OnlineDays": 70,
+        "RatingsCount": 134,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            230,
+            "20261204"
+          ]
+        ],
+        "Rank": 126279,
+        "Ratings": 4.1,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.69,25.20,12.19"
+        ],
+        "Weight": 2331,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1629,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 11,
+        "ListingSalesVolumeOfMonth": 437,
+        "ListingSalesOfDaily": 20889,
+        "ListingSalesOfMonth": 829863,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Liuoud 6-Pack Corner Shower Caddy, Adhesive Rustproof Stainless Steel",
+        "SubTitle": "90° Fan-Shaped Design, large capacity, stainless steel, rustproof & quick-dry, No-Drill Bathroom Wall Organizer Black",
+        "Photo": "https://m.media-amazon.com/images/I/71RkXsNFMEL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HG9VLW59",
+        "ParentAsin": "B0HMW9PF82",
+        "Price": 1899,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1899,
+        "Brand": "Liuoud",
+        "BuyboxSeller": "liudou",
+        "BuyboxSellerId": "A3VOFANFIKAJT1",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 709,
+        "FbaDetetail": [
+          661,
+          "1-9:15",
+          "10-12:48"
+        ],
+        "PlatformFee": 285,
+        "Profit": 905,
+        "ProfitRate": 47.66,
+        "OnlineDate": "2026-10-13",
+        "OnlineDays": 57,
+        "RatingsCount": 32,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            209,
+            "20261208"
+          ]
+        ],
+        "Rank": 123155,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "25.50,25.30,8.71"
+        ],
+        "Weight": 1211,
+        "ExtraSavings": null,
+        "VariationASINCount": 7,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 995,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 17,
+        "ListingSalesVolumeOfMonth": 413,
+        "ListingSalesOfDaily": 28883,
+        "ListingSalesOfMonth": 701687,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Shower Caddy Adhesive Shower Shelves, Black, 6 Pack",
+        "SubTitle": "Rust-Resistant Stainless Steel Shower Organizer Set - 6 Pieces with Soap Dish, Toothbrush Holder, Razor Hooks, No Drilling",
+        "Photo": "https://m.media-amazon.com/images/I/516FzbHoG1L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HFQRR7T3",
+        "ParentAsin": "B0HSXPZWS8",
+        "Price": 1999,
+        "ListPrice": 0,
+        "Coupon": 300,
+        "SalesPrice": 1699,
+        "Brand": "TryLevel",
+        "BuyboxSeller": "TryLevel",
+        "BuyboxSellerId": "A1J0YUQH8H257O",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 727,
+        "FbaDetetail": [
+          689,
+          "1-9:12",
+          "10-12:38"
+        ],
+        "PlatformFee": 240,
+        "Profit": 732,
+        "ProfitRate": 43.08,
+        "OnlineDate": "2026-11-05",
+        "OnlineDays": 34,
+        "RatingsCount": 20,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            172,
+            "20261208"
+          ]
+        ],
+        "Rank": 87562,
+        "Ratings": 4.3,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "31.80,13.31,10.49"
+        ],
+        "Weight": 1161,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 688,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 8,
+        "ListingSalesVolumeOfMonth": 346,
+        "ListingSalesOfDaily": 23992,
+        "ListingSalesOfMonth": 1037654,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "TAILI 2 Pack Shower Caddy Suction Cup, Heavy Duty Shower Organizer, Black",
+        "SubTitle": "Shower Shelves With Hooks, Soap holder, Bathroom Organizer Large Capacity, No Drilling Metal Storage Basket",
+        "Photo": "https://m.media-amazon.com/images/I/71oy+qgvYbL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H8D4NFGB",
+        "ParentAsin": "B0HJQK3HZT",
+        "Price": 2999,
+        "ListPrice": 2999,
+        "Coupon": 0,
+        "SalesPrice": 2999,
+        "Brand": "TAILI",
+        "BuyboxSeller": "TAILI STORE",
+        "BuyboxSellerId": "A1XO2QI67EX54N",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 667,
+        "FbaDetetail": [
+          624,
+          "1-9:14",
+          "10-12:43"
+        ],
+        "PlatformFee": 450,
+        "Profit": 1882,
+        "ProfitRate": 62.75,
+        "OnlineDate": "2026-09-16",
+        "OnlineDays": 84,
+        "RatingsCount": 131,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            264,
+            "20261205"
+          ]
+        ],
+        "Rank": 153259,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "31.09,14.10,11.51"
+        ],
+        "Weight": 830,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1119,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 12,
+        "ListingSalesVolumeOfMonth": 336,
+        "ListingSalesOfDaily": 51588,
+        "ListingSalesOfMonth": 1444464,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Corner Shower Caddy Tension Pole for Bathroom Organizers (Black, 4)",
+        "SubTitle": "Rust-Resistant L-Shaped Shelves, 22 lbs - No Drilling Rack for Family, Renters & Dorms - Adjusts 22-120 Inch Floor to Ceiling",
+        "Photo": "https://m.media-amazon.com/images/I/71+Vy2oxkbL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H82JT2BV",
+        "ParentAsin": "B0HTTBSKF7",
+        "Price": 4999,
+        "ListPrice": 0,
+        "Coupon": 700,
+        "SalesPrice": 4299,
+        "Brand": "MayMeo",
+        "BuyboxSeller": "MayMeo",
+        "BuyboxSellerId": "A82XKHZ31DMHJ",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 974,
+        "FbaDetetail": [
+          858,
+          "1-9:38",
+          "10-12:116"
+        ],
+        "PlatformFee": 645,
+        "Profit": 2680,
+        "ProfitRate": 62.34,
+        "OnlineDate": "2026-09-25",
+        "OnlineDays": 75,
+        "RatingsCount": 35,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shower Caddies",
+            "85969011",
+            264,
+            "20261208"
+          ]
+        ],
+        "Rank": 146348,
+        "Ratings": 4,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "42.70,27.79,11.51"
+        ],
+        "Weight": 2921,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 679,
+        "Season": null,
+        "EnergyLabel": null
+      }
+    ]
+  }
+}

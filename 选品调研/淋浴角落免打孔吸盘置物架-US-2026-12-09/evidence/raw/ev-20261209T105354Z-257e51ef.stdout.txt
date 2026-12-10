@@ -1,0 +1,121 @@
+{
+  "RequestLeft": 23590,
+  "RequestConsumed": 5,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "CustomerSay": "Customers find the shower caddy to be of good quality, easy to install without drilling, and functional, particularly on glass surfaces. The suction cups receive mixed feedback - while some find them very strong, others say they’re not strong enough. Durability is also mixed, with some units lasting a year while others broke within 6 weeks. Customers disagree on whether the product is worth the money.",
+    "Details": [
+      {
+        "Keyword": "size",
+        "Content": "Customers appreciate the caddy’s size, noting that it holds large shampoo and conditioner bottles with room to spare, fits all shower essentials, and manages to hold full bottles for about two months.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 47,
+        "Positive": 34,
+        "Negative": 13,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "quality",
+        "Content": "Customers find the shower caddy to be of excellent quality and highly recommend it.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 797,
+        "Positive": 627,
+        "Negative": 170,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "functionality",
+        "Content": "Customers find that the shower caddy works well, particularly noting its effectiveness on glass surfaces.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 385,
+        "Positive": 294,
+        "Negative": 91,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "stability",
+        "Content": "Customers have mixed experiences with the shower caddy’s stability, with some reporting it adheres well to tile walls while others mention it keeps falling off.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 655,
+        "Positive": 321,
+        "Negative": 334,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "suction",
+        "Content": "Customers have mixed experiences with the shower caddy’s suction: while some find it very strong and secure, others report that it’s not strong enough and eventually releases from the wall.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 334,
+        "Positive": 186,
+        "Negative": 148,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "appearance",
+        "Content": "Customers like the appearance of the shower caddy, with one customer noting it looks like a fancy upgrade.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 58,
+        "Positive": 52,
+        "Negative": 6,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "durability",
+        "Content": "Customers have mixed experiences with the shower caddy’s durability, with some finding it very strong and holds great, while others report that it fell off the wall and broke within weeks of use.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 154,
+        "Positive": 67,
+        "Negative": 87,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "value for money",
+        "Content": "Customers have mixed opinions about the value for money of the shower caddy, with some finding it worth the price while others consider it a complete waste of money.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 259,
+        "Positive": 143,
+        "Negative": 116,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "easy to install",
+        "Content": "Customers find the shower caddy easy to install, requiring no drilling and being simple to apply to the wall.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 239,
+        "Positive": 228,
+        "Negative": 11,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "sturdiness",
+        "Content": "Customers have mixed experiences with the shower caddy’s sturdiness, with some finding it strong enough to hold full bottles, while others report that it falls multiple times or crashes down.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 486,
+        "Positive": 295,
+        "Negative": 191,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "capacity",
+        "Content": "Customers appreciate the caddy’s capacity, noting that it can hold large heavy bottles of shampoo, soap, and up to 6 bottles of shampoo.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 182,
+        "Positive": 161,
+        "Negative": 21,
+        "UpdateTime": "2026-12-04"
+      }
+    ]
+  }
+}

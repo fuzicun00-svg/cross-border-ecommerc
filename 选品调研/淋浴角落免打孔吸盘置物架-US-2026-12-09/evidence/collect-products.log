@@ -1,0 +1,97 @@
+[ok] ProductRequest {"asin": "B0HF43SC3H,B0FF9TC3D2,B0FMY17ZG5,B0G572NXY9,B0GY46JDW1,B0FG2QLKVD,B0GH5P1F64,B0D1C6J36J,B09687GWCL,B0D1C6DC81", "trend": 1} -> ev-20261209T105039Z-fc0eeb78 msg=Success left=24225 
+[ok] ProductRequest {"asin": "B07MTVD1ZG", "trend": 1} -> ev-20261209T105040Z-a805bf10 msg=Success left=24220 
+[ok] ProductCustomersSay {"asin": "B0HF43SC3H"} -> ev-20261209T105041Z-94a18107 msg=Success left=24215 
+[code=2] ProductReviewsQuery {"asin": "B0HF43SC3H", "pageIndex": 1, "star": "10"} -> ev-20261209T105041Z-6ff2d2f5 msg=No data available left=None WARN: 工具返回空数据，已记为 missing；该记录不能支撑 decision-grade。
+WARN: 已记录失败响应 exit=0 api_code=11
+[code=2] ProductReviewsQuery {"asin": "B0HF43SC3H", "pageIndex": 1, "star": "11"} -> ev-20261209T105043Z-f8101c2a msg=No data available left=None WARN: 工具返回空数据，已记为 missing；该记录不能支撑 decision-grade。
+WARN: 已记录失败响应 exit=0 api_code=11
+[ok] ASINRequestKeyword {"asin": "B0HF43SC3H", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105047Z-63402d32 msg=Success left=24210 
+[ok] ASINRequestKeyword {"asin": "B0HF43SC3H", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105049Z-898c6df8 msg=Success left=24205 
+[ok] ASINRequestKeyword {"asin": "B0HF43SC3H", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105051Z-1756ee95 msg=Success left=24200 
+[ok] ASINRequestKeyword {"asin": "B0HF43SC3H", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105053Z-7682ece9 msg=Success left=24195 
+[ok] ProductCustomersSay {"asin": "B0FF9TC3D2"} -> ev-20261209T105054Z-e5307f4c msg=Success left=24190 
+[ok] ProductReviewsQuery {"asin": "B0FF9TC3D2", "pageIndex": 1, "star": "10"} -> ev-20261209T105055Z-6c727799 msg=Success left=24165 
+[ok] ProductReviewsQuery {"asin": "B0FF9TC3D2", "pageIndex": 1, "star": "11"} -> ev-20261209T105056Z-adfe4045 msg=Success left=24140 
+[ok] ASINRequestKeyword {"asin": "B0FF9TC3D2", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105107Z-a93860b6 msg=Success left=24135 
+[ok] ASINRequestKeyword {"asin": "B0FF9TC3D2", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105113Z-b8031c76 msg=Success left=24130 
+[ok] ASINRequestKeyword {"asin": "B0FF9TC3D2", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105117Z-93ce16a9 msg=Success left=24125 
+[ok] ASINRequestKeyword {"asin": "B0FF9TC3D2", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105123Z-5257c30b msg=Success left=24120 
+[ok] ASINRequestKeyword {"asin": "B0FF9TC3D2", "pageIndex": 5, "pageSize": 200} -> ev-20261209T105127Z-27cc7d3f msg=Success left=24115 
+[ok] ASINRequestKeyword {"asin": "B0FF9TC3D2", "pageIndex": 6, "pageSize": 200} -> ev-20261209T105131Z-3e106581 msg=Success left=24110 
+[ok] ASINRequestKeyword {"asin": "B0FF9TC3D2", "pageIndex": 7, "pageSize": 200} -> ev-20261209T105136Z-c0d08b42 msg=Success left=24105 
+[ok] ProductCustomersSay {"asin": "B0FMY17ZG5"} -> ev-20261209T105136Z-781843ff msg=Success left=24100 
+[ok] ProductReviewsQuery {"asin": "B0FMY17ZG5", "pageIndex": 1, "star": "10"} -> ev-20261209T105137Z-e1fe136e msg=Success left=24075 
+[ok] ProductReviewsQuery {"asin": "B0FMY17ZG5", "pageIndex": 1, "star": "11"} -> ev-20261209T105138Z-ddb5413e msg=Success left=24050 
+[ok] ASINRequestKeyword {"asin": "B0FMY17ZG5", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105141Z-efaeef36 msg=Success left=24045 
+[ok] ASINRequestKeyword {"asin": "B0FMY17ZG5", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105143Z-a2bb5366 msg=Success left=24040 
+[ok] ASINRequestKeyword {"asin": "B0FMY17ZG5", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105145Z-0e85ab51 msg=Success left=24035 
+[ok] ProductCustomersSay {"asin": "B0G572NXY9"} -> ev-20261209T105146Z-f758eaf1 msg=Success left=24030 
+[ok] ProductReviewsQuery {"asin": "B0G572NXY9", "pageIndex": 1, "star": "10"} -> ev-20261209T105147Z-a961f13b msg=Success left=24005 
+[ok] ProductReviewsQuery {"asin": "B0G572NXY9", "pageIndex": 1, "star": "11"} -> ev-20261209T105148Z-06ecceac msg=Success left=23980 
+[ok] ASINRequestKeyword {"asin": "B0G572NXY9", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105154Z-6983f441 msg=Success left=23975 
+[ok] ASINRequestKeyword {"asin": "B0G572NXY9", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105157Z-905cccee msg=Success left=23970 
+[ok] ASINRequestKeyword {"asin": "B0G572NXY9", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105200Z-3d0c989a msg=Success left=23965 
+[ok] ASINRequestKeyword {"asin": "B0G572NXY9", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105203Z-b6466932 msg=Success left=23960 
+[ok] ASINRequestKeyword {"asin": "B0G572NXY9", "pageIndex": 5, "pageSize": 200} -> ev-20261209T105206Z-a096f555 msg=Success left=23955 
+[ok] ASINRequestKeyword {"asin": "B0G572NXY9", "pageIndex": 6, "pageSize": 200} -> ev-20261209T105209Z-2df43142 msg=Success left=23950 
+[ok] ProductCustomersSay {"asin": "B0GY46JDW1"} -> ev-20261209T105210Z-283302d1 msg=Success left=23945 
+[code=2] ProductReviewsQuery {"asin": "B0GY46JDW1", "pageIndex": 1, "star": "10"} -> ev-20261209T105211Z-d045ea29 msg=No data available left=None WARN: 工具返回空数据，已记为 missing；该记录不能支撑 decision-grade。
+WARN: 已记录失败响应 exit=0 api_code=11
+[code=2] ProductReviewsQuery {"asin": "B0GY46JDW1", "pageIndex": 1, "star": "11"} -> ev-20261209T105212Z-99d546c0 msg=No data available left=None WARN: 工具返回空数据，已记为 missing；该记录不能支撑 decision-grade。
+WARN: 已记录失败响应 exit=0 api_code=11
+[ok] ASINRequestKeyword {"asin": "B0GY46JDW1", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105216Z-6af2bc07 msg=Success left=23940 
+[ok] ASINRequestKeyword {"asin": "B0GY46JDW1", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105219Z-5646e2c4 msg=Success left=23935 
+[ok] ASINRequestKeyword {"asin": "B0GY46JDW1", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105221Z-30e7b347 msg=Success left=23930 
+[ok] ASINRequestKeyword {"asin": "B0GY46JDW1", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105223Z-0065db46 msg=Success left=23925 
+[ok] ProductCustomersSay {"asin": "B0FG2QLKVD"} -> ev-20261209T105224Z-788de345 msg=Success left=23920 
+[ok] ProductReviewsQuery {"asin": "B0FG2QLKVD", "pageIndex": 1, "star": "10"} -> ev-20261209T105225Z-64c052bc msg=Success left=23895 
+[ok] ProductReviewsQuery {"asin": "B0FG2QLKVD", "pageIndex": 1, "star": "11"} -> ev-20261209T105226Z-0f19a80d msg=Success left=23870 
+[ok] ASINRequestKeyword {"asin": "B0FG2QLKVD", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105230Z-96ff8aef msg=Success left=23865 
+[ok] ASINRequestKeyword {"asin": "B0FG2QLKVD", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105233Z-2df192c8 msg=Success left=23860 
+[ok] ASINRequestKeyword {"asin": "B0FG2QLKVD", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105235Z-87eec772 msg=Success left=23855 
+[ok] ASINRequestKeyword {"asin": "B0FG2QLKVD", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105238Z-7d57473c msg=Success left=23850 
+[ok] ASINRequestKeyword {"asin": "B0FG2QLKVD", "pageIndex": 5, "pageSize": 200} -> ev-20261209T105241Z-f07e8d61 msg=Success left=23845 
+[ok] ASINRequestKeyword {"asin": "B0FG2QLKVD", "pageIndex": 6, "pageSize": 200} -> ev-20261209T105244Z-e1839d1a msg=Success left=23840 
+[ok] ProductCustomersSay {"asin": "B0GH5P1F64"} -> ev-20261209T105245Z-30604c93 msg=Success left=23835 
+[ok] ProductReviewsQuery {"asin": "B0GH5P1F64", "pageIndex": 1, "star": "10"} -> ev-20261209T105246Z-a2daaa97 msg=Success left=23810 
+[ok] ProductReviewsQuery {"asin": "B0GH5P1F64", "pageIndex": 1, "star": "11"} -> ev-20261209T105247Z-513e39c2 msg=Success left=23785 
+[ok] ASINRequestKeyword {"asin": "B0GH5P1F64", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105250Z-26d7fc4e msg=Success left=23780 
+[ok] ASINRequestKeyword {"asin": "B0GH5P1F64", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105253Z-4ba75884 msg=Success left=23775 
+[ok] ASINRequestKeyword {"asin": "B0GH5P1F64", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105258Z-4779d2ce msg=Success left=23770 
+[ok] ASINRequestKeyword {"asin": "B0GH5P1F64", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105301Z-7e6cc6ff msg=Success left=23765 
+[ok] ProductCustomersSay {"asin": "B0D1C6J36J"} -> ev-20261209T105302Z-6b7a421a msg=Success left=23760 
+[ok] ProductReviewsQuery {"asin": "B0D1C6J36J", "pageIndex": 1, "star": "10"} -> ev-20261209T105303Z-3029e0a1 msg=Success left=23735 
+[ok] ProductReviewsQuery {"asin": "B0D1C6J36J", "pageIndex": 1, "star": "11"} -> ev-20261209T105305Z-2dac9dd4 msg=Success left=23710 
+[ok] ASINRequestKeyword {"asin": "B0D1C6J36J", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105310Z-6725b47b msg=Success left=23705 
+[ok] ASINRequestKeyword {"asin": "B0D1C6J36J", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105315Z-3c2aa13b msg=Success left=23700 
+[ok] ASINRequestKeyword {"asin": "B0D1C6J36J", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105319Z-cece14cc msg=Success left=23695 
+[ok] ASINRequestKeyword {"asin": "B0D1C6J36J", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105323Z-eb0b3487 msg=Success left=23690 
+[ok] ASINRequestKeyword {"asin": "B0D1C6J36J", "pageIndex": 5, "pageSize": 200} -> ev-20261209T105327Z-067ed612 msg=Success left=23685 
+[ok] ASINRequestKeyword {"asin": "B0D1C6J36J", "pageIndex": 6, "pageSize": 200} -> ev-20261209T105330Z-b2e9e59b msg=Success left=23680 
+[ok] ASINRequestKeyword {"asin": "B0D1C6J36J", "pageIndex": 7, "pageSize": 200} -> ev-20261209T105333Z-6dd83638 msg=Success left=23675 
+[ok] ProductCustomersSay {"asin": "B09687GWCL"} -> ev-20261209T105334Z-7e86584e msg=Success left=23670 
+[ok] ProductReviewsQuery {"asin": "B09687GWCL", "pageIndex": 1, "star": "10"} -> ev-20261209T105335Z-2496d760 msg=Success left=23645 
+[ok] ProductReviewsQuery {"asin": "B09687GWCL", "pageIndex": 1, "star": "11"} -> ev-20261209T105336Z-3af493ee msg=Success left=23620 
+[ok] ASINRequestKeyword {"asin": "B09687GWCL", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105342Z-eba393fc msg=Success left=23615 
+[ok] ASINRequestKeyword {"asin": "B09687GWCL", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105345Z-f32f08db msg=Success left=23610 
+[ok] ASINRequestKeyword {"asin": "B09687GWCL", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105348Z-1f86be68 msg=Success left=23605 
+[ok] ASINRequestKeyword {"asin": "B09687GWCL", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105350Z-1687f8f0 msg=Success left=23600 
+[ok] ASINRequestKeyword {"asin": "B09687GWCL", "pageIndex": 5, "pageSize": 200} -> ev-20261209T105352Z-24da200a msg=Success left=23595 
+[ok] ProductCustomersSay {"asin": "B0D1C6DC81"} -> ev-20261209T105354Z-257e51ef msg=Success left=23590 
+[ok] ProductReviewsQuery {"asin": "B0D1C6DC81", "pageIndex": 1, "star": "10"} -> ev-20261209T105355Z-50195f77 msg=Success left=23565 
+[ok] ProductReviewsQuery {"asin": "B0D1C6DC81", "pageIndex": 1, "star": "11"} -> ev-20261209T105356Z-49bb50aa msg=Success left=23540 
+[ok] ASINRequestKeyword {"asin": "B0D1C6DC81", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105400Z-d19851de msg=Success left=23535 
+[ok] ASINRequestKeyword {"asin": "B0D1C6DC81", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105402Z-ee11fb9c msg=Success left=23530 
+[ok] ASINRequestKeyword {"asin": "B0D1C6DC81", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105406Z-ad773339 msg=Success left=23525 
+[ok] ASINRequestKeyword {"asin": "B0D1C6DC81", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105410Z-43a52952 msg=Success left=23520 
+[ok] ASINRequestKeyword {"asin": "B0D1C6DC81", "pageIndex": 5, "pageSize": 200} -> ev-20261209T105413Z-50e9ce1a msg=Success left=23515 
+[ok] ASINRequestKeyword {"asin": "B0D1C6DC81", "pageIndex": 6, "pageSize": 200} -> ev-20261209T105416Z-0fbd69f5 msg=Success left=23510 
+[ok] ProductCustomersSay {"asin": "B07MTVD1ZG"} -> ev-20261209T105417Z-b9bba8eb msg=Success left=23505 
+[ok] ProductReviewsQuery {"asin": "B07MTVD1ZG", "pageIndex": 1, "star": "10"} -> ev-20261209T105418Z-616392c4 msg=Success left=23480 
+[ok] ProductReviewsQuery {"asin": "B07MTVD1ZG", "pageIndex": 1, "star": "11"} -> ev-20261209T105419Z-47a56ea9 msg=Success left=23455 
+[ok] ASINRequestKeyword {"asin": "B07MTVD1ZG", "pageIndex": 1, "pageSize": 200} -> ev-20261209T105423Z-63b378c6 msg=Success left=23450 
+[ok] ASINRequestKeyword {"asin": "B07MTVD1ZG", "pageIndex": 2, "pageSize": 200} -> ev-20261209T105427Z-4de0216c msg=Success left=23445 
+[ok] ASINRequestKeyword {"asin": "B07MTVD1ZG", "pageIndex": 3, "pageSize": 200} -> ev-20261209T105430Z-0c671e3b msg=Success left=23440 
+[ok] ASINRequestKeyword {"asin": "B07MTVD1ZG", "pageIndex": 4, "pageSize": 200} -> ev-20261209T105433Z-89e78a74 msg=Success left=23435 
+[ok] ASINRequestKeyword {"asin": "B07MTVD1ZG", "pageIndex": 5, "pageSize": 200} -> ev-20261209T105437Z-e901ffb2 msg=Success left=23430 
+[ok] ASINRequestKeyword {"asin": "B07MTVD1ZG", "pageIndex": 6, "pageSize": 200} -> ev-20261209T105439Z-cc0bd9f9 msg=Success left=23425 

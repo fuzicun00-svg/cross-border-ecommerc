@@ -1,0 +1,91 @@
+{
+  "RequestLeft": 23945,
+  "RequestConsumed": 5,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "CustomerSay": "Customers find the shower caddy easy to install and appreciate its functionality, with one mentioning it provides more shelf space in the shower. However, the adhesion and sturdiness receive mixed feedback - while some find it sturdy, others report it falls off the wall and doesn’t hold up. Moreover, the appearance and value for money also get mixed reviews, with some saying it looks good while others note it’s not as pictured, and several customers warn not to waste money on it.",
+    "Details": [
+      {
+        "Keyword": "installation",
+        "Content": "Customers find the shower caddy easy to install.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 12,
+        "Positive": 12,
+        "Negative": 9,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "quality",
+        "Content": "Customers have mixed opinions about the shower caddy, with some loving it while others find it to be trash.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 40,
+        "Positive": 21,
+        "Negative": 19,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "adhesion",
+        "Content": "Customers report significant issues with the caddy’s adhesion, noting that it will not stick to proud surfaces and immediately falls off the wall.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/SSyR-F47A2raVdl.png",
+        "Mention": 38,
+        "Positive": 10,
+        "Negative": 28,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "functionality",
+        "Content": "Customers find that the shower caddy works well, with one mentioning it provides more shelf space in the shower and another noting it keeps products off the floor.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 17,
+        "Positive": 14,
+        "Negative": 3,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "appearance",
+        "Content": "Customers have mixed opinions about the appearance of the shower caddy, with some finding it visually appealing while others note that it doesn’t match the product pictures.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 15,
+        "Positive": 10,
+        "Negative": 5,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "suction",
+        "Content": "Customers have mixed experiences with the shower caddy’s suction capabilities, with some reporting good adhesion while others find it doesn’t stick properly.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 19,
+        "Positive": 6,
+        "Negative": 13,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "value for money",
+        "Content": "Customers express dissatisfaction with the shower caddy’s value for money, with multiple reviews warning not to waste money on it.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/SSyR-F47A2raVdl.png",
+        "Mention": 17,
+        "Positive": 4,
+        "Negative": 13,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "sturdiness",
+        "Content": "Customers have mixed experiences with the shower caddy’s sturdiness, with some finding it sturdy while others report that it falls repeatedly and doesn’t hold up properly.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 24,
+        "Positive": 13,
+        "Negative": 11,
+        "UpdateTime": "2026-11-27"
+      }
+    ]
+  }
+}

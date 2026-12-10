@@ -1,0 +1,39 @@
+{
+  "status": "OK",
+  "data_status": "OBSERVED_API_RESPONSE",
+  "channel_used": "api",
+  "attempts": [
+    {
+      "channel": "api",
+      "attempt": 1,
+      "status": "SUCCESS",
+      "elapsed_ms": 2571.6,
+      "error": null
+    }
+  ],
+  "ledger": {
+    "database": "C:\\Users\\14924\\.sorftime-cache\\patent_governor.db",
+    "daily_spend": 0.0,
+    "budget": null,
+    "by_status": {
+      "SUCCESS": 1
+    },
+    "unknown_cost_rows": 0,
+    "recent_requests": [
+      {
+        "id": 1,
+        "tool_name": "patent_search_from_keyword",
+        "domain": 1,
+        "channel": "api",
+        "status": "SUCCESS",
+        "cost_status": "KNOWN",
+        "estimated_credits": 60.0,
+        "actual_credits": 0.0,
+        "charged_credits": 0.0,
+        "created_at": 1796782471.656738,
+        "updated_at": 1796782474.2066884,
+        "error": null
+      }
+    ]
+  }
+}

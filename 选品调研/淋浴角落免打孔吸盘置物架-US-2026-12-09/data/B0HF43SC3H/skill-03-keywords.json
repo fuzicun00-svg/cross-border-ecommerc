@@ -1,0 +1,2045 @@
+{
+ "metadata": {
+  "skill": "keyword-demand-analysis v3.2",
+  "asOf": "2026-12-09",
+  "target": "B0HF43SC3H",
+  "seeds": [
+   "B0HF43SC3H",
+   "B0FF9TC3D2",
+   "B0FMY17ZG5",
+   "B0G572NXY9",
+   "B0GY46JDW1",
+   "B0FG2QLKVD",
+   "B0GH5P1F64",
+   "B0D1C6J36J",
+   "B09687GWCL",
+   "B0D1C6DC81",
+   "B07MTVD1ZG"
+  ]
+ },
+ "summary": {
+  "totalKeywords": 2532,
+  "universalKeywords": 225,
+  "coreKeywords": 1327,
+  "byTier": {
+   "head": 106,
+   "mid": 426,
+   "long": 2000
+  }
+ },
+ "keywordsByAsin": {
+  "B0HF43SC3H": 890,
+  "B0FF9TC3D2": 1347,
+  "B0FMY17ZG5": 530,
+  "B0G572NXY9": 1046,
+  "B0GY46JDW1": 642,
+  "B0FG2QLKVD": 1068,
+  "B0GH5P1F64": 724,
+  "B0D1C6J36J": 1222,
+  "B09687GWCL": 884,
+  "B0D1C6DC81": 1046,
+  "B07MTVD1ZG": 1007
+ },
+ "topKeywords": [
+  {
+   "keyword": "shower caddy",
+   "coverage": 11,
+   "searchVolume": 308100,
+   "cpc": 111,
+   "productCount": 90707,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelves",
+   "coverage": 11,
+   "searchVolume": 296783,
+   "cpc": 122,
+   "productCount": 121839,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom storage",
+   "coverage": 11,
+   "searchVolume": 215757,
+   "cpc": 91,
+   "productCount": 139210,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower organizer",
+   "coverage": 11,
+   "searchVolume": 173284,
+   "cpc": 102,
+   "productCount": 125126,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "organic strawberries",
+   "coverage": 11,
+   "searchVolume": 168875,
+   "cpc": 154,
+   "productCount": 5152,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelf",
+   "coverage": 11,
+   "searchVolume": 99504,
+   "cpc": 122,
+   "productCount": 121528,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower storage",
+   "coverage": 11,
+   "searchVolume": 96527,
+   "cpc": 115,
+   "productCount": 124590,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "corner shower caddy",
+   "coverage": 11,
+   "searchVolume": 96176,
+   "cpc": 82,
+   "productCount": 28298,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower caddy corner",
+   "coverage": 11,
+   "searchVolume": 94043,
+   "cpc": 96,
+   "productCount": 28425,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower rack",
+   "coverage": 11,
+   "searchVolume": 84856,
+   "cpc": 129,
+   "productCount": 120061,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "corner shower shelves",
+   "coverage": 11,
+   "searchVolume": 61631,
+   "cpc": 87,
+   "productCount": 76273,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower corner shelf",
+   "coverage": 11,
+   "searchVolume": 52354,
+   "cpc": 112,
+   "productCount": 76000,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower organizer corner",
+   "coverage": 11,
+   "searchVolume": 45588,
+   "cpc": 92,
+   "productCount": 67234,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower racks for inside shower",
+   "coverage": 11,
+   "searchVolume": 43170,
+   "cpc": 110,
+   "productCount": 30839,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelves corner",
+   "coverage": 11,
+   "searchVolume": 39635,
+   "cpc": 88,
+   "productCount": 74622,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom caddy",
+   "coverage": 11,
+   "searchVolume": 39150,
+   "cpc": 90,
+   "productCount": 122333,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "suction cup shower caddy",
+   "coverage": 11,
+   "searchVolume": 33045,
+   "cpc": 131,
+   "productCount": 17535,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower caddy suction cup",
+   "coverage": 11,
+   "searchVolume": 32426,
+   "cpc": 135,
+   "productCount": 17240,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom shower organizer",
+   "coverage": 11,
+   "searchVolume": 29525,
+   "cpc": 116,
+   "productCount": 15726,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "corner shower shelf",
+   "coverage": 11,
+   "searchVolume": 28822,
+   "cpc": 73,
+   "productCount": 75496,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelf for inside shower",
+   "coverage": 11,
+   "searchVolume": 27433,
+   "cpc": 101,
+   "productCount": 54504,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower storage for inside shower",
+   "coverage": 11,
+   "searchVolume": 26964,
+   "cpc": 110,
+   "productCount": 74658,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower corner caddy",
+   "coverage": 11,
+   "searchVolume": 26613,
+   "cpc": 89,
+   "productCount": 29062,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "estantes para banos",
+   "coverage": 11,
+   "searchVolume": 25718,
+   "cpc": 69,
+   "productCount": 11063,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom shower shelves",
+   "coverage": 11,
+   "searchVolume": 25435,
+   "cpc": 101,
+   "productCount": 124438,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelf corner",
+   "coverage": 11,
+   "searchVolume": 23188,
+   "cpc": 88,
+   "productCount": 80400,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower basket",
+   "coverage": 11,
+   "searchVolume": 22836,
+   "cpc": 44,
+   "productCount": 124900,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower corner shelves",
+   "coverage": 11,
+   "searchVolume": 21158,
+   "cpc": 112,
+   "productCount": 75204,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower wall caddy",
+   "coverage": 11,
+   "searchVolume": 20788,
+   "cpc": 114,
+   "productCount": 53064,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower holder for wall",
+   "coverage": 11,
+   "searchVolume": 20456,
+   "cpc": 113,
+   "productCount": 121359,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom shower caddy",
+   "coverage": 11,
+   "searchVolume": 19804,
+   "cpc": 91,
+   "productCount": 8679,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "suction shower caddy",
+   "coverage": 11,
+   "searchVolume": 18896,
+   "cpc": 142,
+   "productCount": 21606,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower caddies",
+   "coverage": 11,
+   "searchVolume": 18222,
+   "cpc": 111,
+   "productCount": 57788,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bath caddy",
+   "coverage": 11,
+   "searchVolume": 18102,
+   "cpc": 102,
+   "productCount": 115991,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathtub caddy",
+   "coverage": 11,
+   "searchVolume": 17822,
+   "cpc": 136,
+   "productCount": 17498,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shampoo holder",
+   "coverage": 11,
+   "searchVolume": 17730,
+   "cpc": 110,
+   "productCount": 70189,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom caddy for shower",
+   "coverage": 11,
+   "searchVolume": 17519,
+   "cpc": 101,
+   "productCount": 81127,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "estante para bano",
+   "coverage": 11,
+   "searchVolume": 17301,
+   "cpc": 69,
+   "productCount": 8305,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower organization",
+   "coverage": 11,
+   "searchVolume": 16573,
+   "cpc": 111,
+   "productCount": 108908,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom wall storage",
+   "coverage": 11,
+   "searchVolume": 15845,
+   "cpc": 55,
+   "productCount": 170403,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "wall shelves for bathroom",
+   "coverage": 11,
+   "searchVolume": 15720,
+   "cpc": 53,
+   "productCount": 168702,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shampoo holder for shower",
+   "coverage": 11,
+   "searchVolume": 15716,
+   "cpc": 109,
+   "productCount": 5937,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower cady",
+   "coverage": 11,
+   "searchVolume": 14599,
+   "cpc": 110,
+   "productCount": 4202,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "small shower caddy",
+   "coverage": 11,
+   "searchVolume": 14131,
+   "cpc": 93,
+   "productCount": 86879,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower organizer suction cup",
+   "coverage": 11,
+   "searchVolume": 14060,
+   "cpc": 146,
+   "productCount": 46252,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "organizadores de bano",
+   "coverage": 11,
+   "searchVolume": 13939,
+   "cpc": 95,
+   "productCount": 11250,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower racks",
+   "coverage": 11,
+   "searchVolume": 13160,
+   "cpc": 81,
+   "productCount": 114386,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower suction shelf",
+   "coverage": 11,
+   "searchVolume": 12639,
+   "cpc": 117,
+   "productCount": 55105,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelves suction cup",
+   "coverage": 11,
+   "searchVolume": 11522,
+   "cpc": 126,
+   "productCount": 33823,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower holder caddy",
+   "coverage": 11,
+   "searchVolume": 11387,
+   "cpc": 115,
+   "productCount": 45114,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom wall organizer",
+   "coverage": 11,
+   "searchVolume": 11141,
+   "cpc": 39,
+   "productCount": 127677,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower caddy stainless steel",
+   "coverage": 11,
+   "searchVolume": 10177,
+   "cpc": 0,
+   "productCount": 24805,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom shampoo holder",
+   "coverage": 11,
+   "searchVolume": 8312,
+   "cpc": 74,
+   "productCount": 81528,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "suction shower shelves",
+   "coverage": 11,
+   "searchVolume": 8310,
+   "cpc": 113,
+   "productCount": 58974,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathtub organizer",
+   "coverage": 11,
+   "searchVolume": 7735,
+   "cpc": 62,
+   "productCount": 49999,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower caddy with suction cups",
+   "coverage": 11,
+   "searchVolume": 7172,
+   "cpc": 154,
+   "productCount": 14485,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom cup holder",
+   "coverage": 11,
+   "searchVolume": 6913,
+   "cpc": 73,
+   "productCount": 134411,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "konsilee shower organizer",
+   "coverage": 11,
+   "searchVolume": 6904,
+   "cpc": 96,
+   "productCount": 1938,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower baskets for inside shower",
+   "coverage": 11,
+   "searchVolume": 6722,
+   "cpc": 89,
+   "productCount": 42431,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "suction cup shelf",
+   "coverage": 11,
+   "searchVolume": 6424,
+   "cpc": 68,
+   "productCount": 70119,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shelves for shower",
+   "coverage": 11,
+   "searchVolume": 6276,
+   "cpc": 64,
+   "productCount": 150798,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "organizador de ducha",
+   "coverage": 11,
+   "searchVolume": 6058,
+   "cpc": 89,
+   "productCount": 6767,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bath shelf",
+   "coverage": 11,
+   "searchVolume": 5978,
+   "cpc": 95,
+   "productCount": 153677,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower wall organizer",
+   "coverage": 11,
+   "searchVolume": 5860,
+   "cpc": 110,
+   "productCount": 125056,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelf suction cup",
+   "coverage": 11,
+   "searchVolume": 5831,
+   "cpc": 79,
+   "productCount": 35428,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower organizers",
+   "coverage": 11,
+   "searchVolume": 5772,
+   "cpc": 35,
+   "productCount": 148149,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "suction cup shower shelf",
+   "coverage": 11,
+   "searchVolume": 5338,
+   "cpc": 73,
+   "productCount": 36796,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelfs",
+   "coverage": 11,
+   "searchVolume": 5049,
+   "cpc": 122,
+   "productCount": 48367,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower suction cup for caddy",
+   "coverage": 11,
+   "searchVolume": 5013,
+   "cpc": 134,
+   "productCount": 20966,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "corner shelf for shower",
+   "coverage": 11,
+   "searchVolume": 4949,
+   "cpc": 106,
+   "productCount": 76618,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "in shower organizer",
+   "coverage": 11,
+   "searchVolume": 4517,
+   "cpc": 35,
+   "productCount": 98136,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower caddy suction",
+   "coverage": 11,
+   "searchVolume": 3818,
+   "cpc": 134,
+   "productCount": 21630,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower caddies for inside shower",
+   "coverage": 11,
+   "searchVolume": 3750,
+   "cpc": 78,
+   "productCount": 12356,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shampoo holder",
+   "coverage": 11,
+   "searchVolume": 3541,
+   "cpc": 56,
+   "productCount": 89599,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "organizador de ducha para bano",
+   "coverage": 11,
+   "searchVolume": 3328,
+   "cpc": 72,
+   "productCount": 7544,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower tray",
+   "coverage": 11,
+   "searchVolume": 3224,
+   "cpc": 69,
+   "productCount": 17911,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "amazon shower shelving",
+   "coverage": 11,
+   "searchVolume": 3203,
+   "cpc": 0,
+   "productCount": 4531,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "corner shower caddy organizer",
+   "coverage": 11,
+   "searchVolume": 2839,
+   "cpc": 90,
+   "productCount": 25049,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shelf for shower",
+   "coverage": 11,
+   "searchVolume": 2699,
+   "cpc": 64,
+   "productCount": 122472,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bath organizer",
+   "coverage": 11,
+   "searchVolume": 2247,
+   "cpc": 91,
+   "productCount": 152191,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower caddie",
+   "coverage": 11,
+   "searchVolume": 1925,
+   "cpc": 65,
+   "productCount": 86310,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelves for inside shower",
+   "coverage": 11,
+   "searchVolume": 1654,
+   "cpc": 101,
+   "productCount": 31909,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower corner organizer",
+   "coverage": 11,
+   "searchVolume": 1638,
+   "cpc": 109,
+   "productCount": 74257,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "corner shower organizer",
+   "coverage": 11,
+   "searchVolume": 1628,
+   "cpc": 97,
+   "productCount": 68662,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "large shower caddy",
+   "coverage": 11,
+   "searchVolume": 1613,
+   "cpc": 63,
+   "productCount": 86810,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom shelves no drill",
+   "coverage": 11,
+   "searchVolume": 1578,
+   "cpc": 72,
+   "productCount": 144801,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "suction cups for shower caddy",
+   "coverage": 11,
+   "searchVolume": 1470,
+   "cpc": 131,
+   "productCount": 16034,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "jabonera para ducha",
+   "coverage": 11,
+   "searchVolume": 1046,
+   "cpc": 116,
+   "productCount": 6431,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower wall shelf",
+   "coverage": 11,
+   "searchVolume": 983,
+   "cpc": 112,
+   "productCount": 125559,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower shelving",
+   "coverage": 11,
+   "searchVolume": 965,
+   "cpc": 122,
+   "productCount": 131218,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "suction corner shower caddy",
+   "coverage": 11,
+   "searchVolume": 918,
+   "cpc": 0,
+   "productCount": 8231,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bathroom rack for shower",
+   "coverage": 11,
+   "searchVolume": 907,
+   "cpc": 119,
+   "productCount": 151571,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bath tub shelf",
+   "coverage": 11,
+   "searchVolume": 726,
+   "cpc": 119,
+   "productCount": 32628,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "bath tub organizer",
+   "coverage": 11,
+   "searchVolume": 688,
+   "cpc": 99,
+   "productCount": 51495,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "suction cup shower organizer",
+   "coverage": 11,
+   "searchVolume": 683,
+   "cpc": 137,
+   "productCount": 48803,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "wall shower caddy",
+   "coverage": 11,
+   "searchVolume": 675,
+   "cpc": 71,
+   "productCount": 12109,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "corner shower caddy suction cup",
+   "coverage": 11,
+   "searchVolume": 616,
+   "cpc": 103,
+   "productCount": 9053,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "shower caddy organizer",
+   "coverage": 11,
+   "searchVolume": 591,
+   "cpc": 105,
+   "productCount": 72976,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "stick on shower shelves",
+   "coverage": 11,
+   "searchVolume": 589,
+   "cpc": 107,
+   "productCount": 5031,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  },
+  {
+   "keyword": "adhesive shower caddy no drill",
+   "coverage": 11,
+   "searchVolume": 587,
+   "cpc": 110,
+   "productCount": 13253,
+   "asins": [
+    "B07MTVD1ZG",
+    "B09687GWCL",
+    "B0D1C6DC81",
+    "B0D1C6J36J",
+    "B0FF9TC3D2",
+    "B0FG2QLKVD",
+    "B0FMY17ZG5",
+    "B0G572NXY9",
+    "B0GH5P1F64",
+    "B0GY46JDW1",
+    "B0HF43SC3H"
+   ]
+  }
+ ]
+}

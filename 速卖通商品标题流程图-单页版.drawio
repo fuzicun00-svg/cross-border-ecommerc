@@ -1,0 +1,145 @@
+<mxfile host="localhost">
+  <diagram id="pyapt4ri-o8fy" name="速卖通标题｜商家与 AI">
+    <mxGraphModel dx="1324" dy="742" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#203744;whiteSpace=wrap;html=1;" value="速卖通商品标题流程｜商家 × AI" vertex="1">
+          <mxGeometry height="32" width="752" x="24" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" parent="1" style="text;align=left;verticalAlign=middle;fontSize=12;fontColor=#506672;whiteSpace=wrap;html=1;" value="按一个商品 × 一个目标市场执行。商家供数和拍板；AI 筛词、出稿和复盘。" vertex="1">
+          <mxGeometry height="18" width="752" x="24" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1" parent="1" style="text;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#3B5563;whiteSpace=wrap;html=1;" value="A  由左向右：交表 → 标题稿" vertex="1">
+          <mxGeometry height="16" width="500" x="24" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2" parent="1" style="text;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#3B5563;whiteSpace=wrap;html=1;" value="B  由右向左：审核上线 → 复盘" vertex="1">
+          <mxGeometry height="19" width="530" x="24" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#253A47;fillColor=#EAF5EF;strokeColor=#74A38A;whiteSpace=wrap;html=1;" value="&lt;b&gt;01 商家｜交资料&lt;/b&gt;&lt;br&gt;选词 Excel、商品链接、SKU 规格、目标市场和语言" vertex="1">
+          <mxGeometry height="66" width="136" x="24" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#253A47;fillColor=#EDF5FC;strokeColor=#779CB7;whiteSpace=wrap;html=1;" value="&lt;b&gt;02 AI｜商品事实卡&lt;/b&gt;&lt;br&gt;区分通用与单 SKU；&lt;br&gt;核心事实不明先补证" vertex="1">
+          <mxGeometry height="66" width="136" x="178" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#234D71;fillColor=#DFEFFB;strokeColor=#547E9E;strokeWidth=2;whiteSpace=wrap;html=1;" value="&lt;b&gt;03 AI｜清洗并打双标签&lt;/b&gt;&lt;br&gt;需求证据 × 购买作用&lt;br&gt;输出：候选词表 ↓" vertex="1">
+          <mxGeometry height="66" width="136" x="332" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#63451B;fillColor=#FFF0D6;strokeColor=#A78142;strokeWidth=2;whiteSpace=wrap;html=1;" value="&lt;b&gt;04 AI｜筛词并定顺序&lt;/b&gt;&lt;br&gt;核事实和意图，再排序&lt;br&gt;输出：词决策表 ↓" vertex="1">
+          <mxGeometry height="66" width="136" x="486" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#256056;fillColor=#E4F4EF;strokeColor=#58998A;strokeWidth=2;whiteSpace=wrap;html=1;" value="&lt;b&gt;05 AI｜首段 / 后段成稿&lt;/b&gt;&lt;br&gt;均衡 / 搜索 / 转化&lt;br&gt;输出：三版标题 ↓" vertex="1">
+          <mxGeometry height="66" width="136" x="640" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#253A47;fillColor=#EAF5EF;strokeColor=#74A38A;whiteSpace=wrap;html=1;" value="&lt;b&gt;06 商家｜终审&lt;/b&gt;&lt;br&gt;核事实、品牌用语与图文；&lt;br&gt;未批不上线，退回 05" vertex="1">
+          <mxGeometry height="66" width="136" x="640" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#253A47;fillColor=#EAF5EF;strokeColor=#74A38A;whiteSpace=wrap;html=1;" value="&lt;b&gt;07 商家｜手动上线&lt;/b&gt;&lt;br&gt;AI 留原稿和回滚线；商家核 ID 并留发布时间，锁定不改" vertex="1">
+          <mxGeometry height="66" width="136" x="486" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#253A47;fillColor=#EAF5EF;strokeColor=#74A38A;whiteSpace=wrap;html=1;" value="&lt;b&gt;08 商家｜回传数据&lt;/b&gt;&lt;br&gt;曝光 / 访客 / 支付&lt;br&gt;标促销、调价和缺货" vertex="1">
+          <mxGeometry height="66" width="136" x="332" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="p9" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#253A47;fillColor=#EDF5FC;strokeColor=#779CB7;whiteSpace=wrap;html=1;" value="&lt;b&gt;09 AI｜复盘漏斗&lt;/b&gt;&lt;br&gt;老品前后各 14 个整日&lt;br&gt;分国家、流量源看漏斗" vertex="1">
+          <mxGeometry height="66" width="136" x="178" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="p10" parent="1" style="rounded=1;arcSize=8;align=left;spacingLeft=8;spacingRight=7;fontSize=11;fontColor=#253A47;fillColor=#EAF5EF;strokeColor=#74A38A;whiteSpace=wrap;html=1;" value="&lt;b&gt;10 商家｜定下一步&lt;/b&gt;&lt;br&gt;保留、延长观察、回滚或&lt;br&gt;只改一处再测（03 / 05）" vertex="1">
+          <mxGeometry height="66" width="136" x="24" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#F1F7FC;strokeColor=#9DB4C5;fontSize=11;fontColor=#223D50;whiteSpace=wrap;html=1;" value="&lt;b&gt;3.1｜先统一数据口径&lt;/b&gt;&lt;br&gt;按来源、目标国、类目、周期、词表及指标定义分组。关键字段缺失或口径不明，不参加热度排名；缺值不当作 0。" vertex="1">
+          <mxGeometry height="52" width="362" x="24" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#F1F7FC;strokeColor=#9DB4C5;fontSize=11;fontColor=#223D50;whiteSpace=wrap;html=1;" value="&lt;b&gt;3.4｜标签二：需求证据（是什么数据支持它）&lt;/b&gt;&lt;br&gt;A 词级指标；B 竞品；C 下拉词/用语；D 仅商品事实。先定阈值：热搜比同组搜索体量，飙升比涨幅且须有基数；缺数不判。" vertex="1">
+          <mxGeometry height="52" width="362" x="24" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontColor=#625436;whiteSpace=wrap;html=1;" value="试验尽量不同时改图、价、促销或运费；样本不足或受活动影响时延长观察，不直接归因于标题。" vertex="1">
+          <mxGeometry height="12" width="752" x="24" y="588" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#526D7C;endArrow=block;endSize=6;html=1;" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#526D7C;endArrow=block;endSize=6;html=1;" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#526D7C;endArrow=block;endSize=6;html=1;" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#526D7C;endArrow=block;endSize=6;html=1;" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="p5" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#526D7C;endArrow=block;endSize=7;labelBackgroundColor=#FFFFFF;fontSize=11;fontColor=#3B5563;html=1;" target="p6" value="标题交审">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="p6" style="edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#526D7C;endArrow=block;endSize=6;html=1;" target="p7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="p7" style="edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#526D7C;endArrow=block;endSize=6;html=1;" target="p8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="p8" style="edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#526D7C;endArrow=block;endSize=6;html=1;" target="p9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="p9" style="edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#526D7C;endArrow=block;endSize=6;html=1;" target="p10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="example" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontColor=#526772;whiteSpace=wrap;html=1;" value="&lt;b&gt;例：&lt;/b&gt;laptop stand 是核心品名，也可同时是热搜词（若数据达标）；不适配 17 英寸 → 排除；anti-slip 未核实 → 待核。" vertex="1">
+          <mxGeometry height="13" width="752" x="24" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="d32" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#F1F7FC;strokeColor=#9DB4C5;fontSize=11;fontColor=#223D50;whiteSpace=wrap;html=1;" value="&lt;b&gt;3.2｜去重复，不合并需求&lt;/b&gt;&lt;br&gt;保留原词、译词、型号和单位；规范大小写与空格。同组同词同值去重；有冲突先标疑点，近义词只归组、不加总。" vertex="1">
+          <mxGeometry height="52" width="362" x="24" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="d33" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#F1F7FC;strokeColor=#9DB4C5;fontSize=11;fontColor=#223D50;whiteSpace=wrap;html=1;" value="&lt;b&gt;3.3｜标签一：购买作用（买家靠它判断什么）&lt;/b&gt;&lt;br&gt;标核心品名、必要规格/适配、差异卖点、使用场景。另判意图：E 精确、S 可替代、C 互补、I 无关；歧义查同市场结果。" vertex="1">
+          <mxGeometry height="52" width="362" x="24" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="d41" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#FFF7E8;strokeColor=#C5A673;fontSize=11;fontColor=#503F26;whiteSpace=wrap;html=1;" value="&lt;b&gt;4.1｜事实和意图先过关，热度不能抵消&lt;/b&gt;&lt;br&gt;C/I、已证实冲突或重复堆词 → 排除；单 SKU 专属不进父标题。品牌、适配、规格、认证或意图不明 → 待核，由商家补证。" vertex="1">
+          <mxGeometry height="52" width="362" x="414" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="d42" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#FFF7E8;strokeColor=#C5A673;fontSize=11;fontColor=#503F26;whiteSpace=wrap;html=1;" value="&lt;b&gt;4.2｜先排购买作用，再比同档热度&lt;/b&gt;&lt;br&gt;品名必留；防买错的规格/适配优先；其余看卖点对目标买家的价值。同角色 E 优先于 S；同档才比同口径热度，持平选更自然的词。" vertex="1">
+          <mxGeometry height="52" width="362" x="414" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="d43" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#FFF7E8;strokeColor=#C5A673;fontSize=11;fontColor=#503F26;whiteSpace=wrap;html=1;" value="&lt;b&gt;4.3｜输出：采用 / 待测 / 待核 / 排除&lt;/b&gt;&lt;br&gt;采用：已证实且有助购买判断；待测：已证实、价值待验证，仅进备选；待核：补证再判；排除：不进稿并留理由。" vertex="1">
+          <mxGeometry height="52" width="362" x="414" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="d44" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#FFF7E8;strokeColor=#C5A673;fontSize=11;fontColor=#503F26;whiteSpace=wrap;html=1;" value="&lt;b&gt;4.4｜把判断依据和词序交给第 05 步&lt;/b&gt;&lt;br&gt;记录原词/归组、双标签、意图、适用 SKU、事实来源、原指标和理由。无词级搜索依据不称热搜；备选经商家批准，一次只测一处。" vertex="1">
+          <mxGeometry height="52" width="362" x="414" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="d3Head" parent="1" style="text;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#234D71;whiteSpace=wrap;html=1;" value="03 详细规则｜清洗词表，打两类独立标签" vertex="1">
+          <mxGeometry height="24" width="362" x="24" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="d4Head" parent="1" style="text;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#63451B;whiteSpace=wrap;html=1;" value="04 详细规则｜先决定去留，再排优先级" vertex="1">
+          <mxGeometry height="24" width="362" x="414" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="d3a" edge="1" parent="1" source="n1" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#7793A6;endArrow=block;endSize=4;html=1;" target="d32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d3b" edge="1" parent="1" source="d32" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#7793A6;endArrow=block;endSize=4;html=1;" target="d33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d3c" edge="1" parent="1" source="d33" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#7793A6;endArrow=block;endSize=4;html=1;" target="n2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d4a" edge="1" parent="1" source="d41" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#A18456;endArrow=block;endSize=4;html=1;" target="d42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d4b" edge="1" parent="1" source="d42" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#A18456;endArrow=block;endSize=4;html=1;" target="d43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d4c" edge="1" parent="1" source="d43" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#A18456;endArrow=block;endSize=4;html=1;" target="d44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d5Head" parent="1" style="text;align=left;verticalAlign=middle;fontSize=13;fontStyle=1;fontColor=#256056;whiteSpace=wrap;html=1;" value="05 详细规则｜按买家阅读顺序写标题；首段不设固定字数，按目标买家端预览" vertex="1">
+          <mxGeometry height="18" width="752" x="24" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="d51" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#EDF7F3;strokeColor=#8AB6A9;fontSize=11;fontColor=#245148;whiteSpace=wrap;html=1;" value="&lt;b&gt;首段｜让买家一眼懂：卖什么、为什么值得点&lt;/b&gt;&lt;br&gt;核心品名靠前；有误购风险先说适配，否则优先放已核实、最能打动目标买家的卖点。" vertex="1">
+          <mxGeometry height="42" width="362" x="24" y="531" as="geometry" />
+        </mxCell>
+        <mxCell id="d52" parent="1" style="rounded=1;arcSize=7;align=left;spacingLeft=10;spacingRight=9;fillColor=#EDF7F3;strokeColor=#8AB6A9;fontSize=11;fontColor=#245148;whiteSpace=wrap;html=1;" value="&lt;b&gt;后段｜补足判断，进详情后能核实&lt;/b&gt;&lt;br&gt;补已核实的次要卖点、规格或场景；核对主图、SKU、详情与编辑器字数限制，不堆同义词。" vertex="1">
+          <mxGeometry height="42" width="362" x="414" y="531" as="geometry" />
+        </mxCell>
+        <mxCell id="d5a" edge="1" parent="1" source="d51" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#58998A;endArrow=block;endSize=5;html=1;" target="d52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

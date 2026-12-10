@@ -1,0 +1,91 @@
+{
+  "RequestLeft": 23835,
+  "RequestConsumed": 5,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "CustomerSay": "Customers find the shower caddy easy to install and appreciate its appearance. However, the adhesion and durability receive mixed reviews - while some find it very strong, others report it doesn’t stick to tile and breaks after a few months. Moreover, functionality and value for money are concerns, with several customers reporting that the product doesn’t work at all and consider it a waste of money.",
+    "Details": [
+      {
+        "Keyword": "appearance",
+        "Content": "Customers like the appearance of the shower caddy, describing it as looking great, with one customer noting it has a good quality finish.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 50,
+        "Positive": 43,
+        "Negative": 7,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "stability",
+        "Content": "Customers report significant stability issues with the shower caddy, noting that the suction cups won’t stay on and the caddies keep falling off the wall.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/SSyR-F47A2raVdl.png",
+        "Mention": 162,
+        "Positive": 47,
+        "Negative": 115,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "functionality",
+        "Content": "Customers have mixed experiences with the shower caddy’s functionality, with some reporting it works great while others find it doesn’t work at all.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 85,
+        "Positive": 52,
+        "Negative": 33,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "quality",
+        "Content": "Customers have mixed opinions about the shower caddy’s quality, with some finding it highly recommendable and pleasantly surprised with its construction, while others describe it as a very poor product.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 176,
+        "Positive": 102,
+        "Negative": 74,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "value for money",
+        "Content": "Customers find the shower caddy to be a waste of money.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/SSyR-F47A2raVdl.png",
+        "Mention": 68,
+        "Positive": 17,
+        "Negative": 51,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "suction",
+        "Content": "Customers have mixed experiences with the shower caddy’s suction, with some reporting good performance while others find it unreliable and note that only one suction cup sticks to the wall.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 58,
+        "Positive": 23,
+        "Negative": 35,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "durability",
+        "Content": "Customers have mixed experiences with the shower caddy’s durability, with some finding it very strong while others report that the plastic breaks after a few months and that it doesn’t hold up well.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 113,
+        "Positive": 53,
+        "Negative": 60,
+        "UpdateTime": "2026-11-27"
+      },
+      {
+        "Keyword": "ease of installation",
+        "Content": "Customers find the shower caddy easy to install, with one mentioning it doesn’t require tools.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 56,
+        "Positive": 51,
+        "Negative": 5,
+        "UpdateTime": "2026-11-28"
+      }
+    ]
+  }
+}

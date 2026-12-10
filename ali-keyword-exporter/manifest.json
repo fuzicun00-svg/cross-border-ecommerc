@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "速卖通选词表导出助手",
+  "version": "1.1.1",
+  "description": "采集速卖通选词专家当前页或自动翻页采集，并导出为 Excel。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "https://translate.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "速卖通选词表导出助手",
+    "default_popup": "popup/popup.html"
+  }
+}

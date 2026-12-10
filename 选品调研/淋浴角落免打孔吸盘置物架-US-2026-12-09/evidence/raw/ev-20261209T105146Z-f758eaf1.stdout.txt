@@ -1,0 +1,91 @@
+{
+  "RequestLeft": 24030,
+  "RequestConsumed": 5,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "CustomerSay": "Customers find the shower caddy easy to install and appreciate its appearance, with one noting it’s nicer than a corner tower on a stick. The adhesiveness and durability receive mixed feedback - while some find it very strong, others report it doesn’t stay on the wall, and while some say it holds securely, others mention issues with the suction cups not working properly. The storage capacity and value for money also get mixed reviews, with some saying it holds a lot of stuff while others find it barely holds anything, and several customers warn not to waste money on this product.",
+    "Details": [
+      {
+        "Keyword": "quality",
+        "Content": "Customers have mixed opinions about the shower caddy, with some loving it and completely recommending it, while others find it horrible and useless.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 87,
+        "Positive": 46,
+        "Negative": 41,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "installation",
+        "Content": "Customers find the shower caddy easy to install.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 34,
+        "Positive": 27,
+        "Negative": 7,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "appearance",
+        "Content": "Customers like the appearance of the shower caddy, noting that it matches their tile and looks nice.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 28,
+        "Positive": 27,
+        "Negative": 1,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "sturdiness",
+        "Content": "Customers have mixed experiences with the shower caddy’s sturdiness, with some finding it very strong and long-lasting, while others report that it doesn’t hold up and one unit fell down within hours of installation.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 43,
+        "Positive": 26,
+        "Negative": 17,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "functionality",
+        "Content": "Customers have mixed experiences with the shower caddy’s functionality, with some reporting it works great while others find it almost useless.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 48,
+        "Positive": 26,
+        "Negative": 22,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "suction",
+        "Content": "Customers have mixed experiences with the shower caddy’s suction, with some finding it great and durable, while others report that the cups are not good enough.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 37,
+        "Positive": 15,
+        "Negative": 22,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "value for money",
+        "Content": "Customers find the shower caddy to be not worth the price.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/SSyR-F47A2raVdl.png",
+        "Mention": 41,
+        "Positive": 12,
+        "Negative": 29,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "adhesiveness",
+        "Content": "Customers report issues with the shower caddy’s adhesiveness, noting that it doesn’t stick properly, won’t hold itself to the wall, becomes unadhered, and falls off quickly.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/SSyR-F47A2raVdl.png",
+        "Mention": 78,
+        "Positive": 21,
+        "Negative": 57,
+        "UpdateTime": "2026-12-04"
+      }
+    ]
+  }
+}

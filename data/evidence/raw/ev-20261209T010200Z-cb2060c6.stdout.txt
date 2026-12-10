@@ -1,0 +1,6520 @@
+{
+  "RequestLeft": 24935,
+  "RequestConsumed": 25,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "Page": 1,
+    "PageCount": 18,
+    "Products": [
+      {
+        "ListingSalesVolumeOfDaily": 1290,
+        "ListingSalesVolumeOfMonth": 34825,
+        "ListingSalesOfDaily": 1545420,
+        "ListingSalesOfMonth": 41720350,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lifewit 80L Large Laundry Baskets, Laundry Hampers Bags, 2 Pack, Grey",
+        "SubTitle": "Freestanding, Waterproof, Collapsible Clothes Hamper with Reinforced Handles for Dorm, Laundry Room, Bedroom, Bathroom",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71DAS4Em7ZL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0B7JGC67R",
+        "ParentAsin": "B0H7X6BRMW",
+        "Price": 1198,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1198,
+        "Brand": "Lifewit",
+        "BuyboxSeller": "Lifewit Home US",
+        "BuyboxSellerId": "A1935FL5MUWDM4",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 611,
+        "FbaDetetail": [
+          589,
+          "1-9:7",
+          "10-12:22"
+        ],
+        "PlatformFee": 180,
+        "Profit": 407,
+        "ProfitRate": 33.97,
+        "OnlineDate": "2022-10-24",
+        "OnlineDays": 1507,
+        "RatingsCount": 39459,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            1,
+            "20261208"
+          ]
+        ],
+        "Rank": 217,
+        "Ratings": 4.4,
+        "SellerCount": 8,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "31.09,23.70,3.51"
+        ],
+        "Weight": 721,
+        "ExtraSavings": null,
+        "VariationASINCount": 39,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 466451,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 355,
+        "ListingSalesVolumeOfMonth": 13872,
+        "ListingSalesOfDaily": 702545,
+        "ListingSalesOfMonth": 27452688,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "IEGrow Laundry Hamper with Lid,110L Laundry Basket with Mesh Bags,Black",
+        "SubTitle": "Dirty Clothes Hamper Basket with Bamboo Handle for Clothes Towels",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81VqvK4TbBL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BS3FT1BZ",
+        "ParentAsin": "B0D73GL1Y8",
+        "Price": 1979,
+        "ListPrice": 2199,
+        "Coupon": 0,
+        "SalesPrice": 1979,
+        "Brand": "iEGrow",
+        "BuyboxSeller": "IEGROW",
+        "BuyboxSellerId": "A1YCQE75F1F6WE",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 805,
+        "FbaDetetail": [
+          759,
+          "1-9:15",
+          "10-12:46"
+        ],
+        "PlatformFee": 297,
+        "Profit": 877,
+        "ProfitRate": 44.32,
+        "OnlineDate": "2023-03-05",
+        "OnlineDays": 1375,
+        "RatingsCount": 3922,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            4,
+            "20261208"
+          ]
+        ],
+        "Rank": 1693,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.89,33.20,3.68"
+        ],
+        "Weight": 1102,
+        "ExtraSavings": null,
+        "VariationASINCount": 22,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 117159,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 370,
+        "ListingSalesVolumeOfMonth": 11031,
+        "ListingSalesOfDaily": 1072630,
+        "ListingSalesOfMonth": 31978869,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Laundry Hamper with Lid, 17.2 Gallon (65 L) Synthetic Rattan Clothes Laundry Basket with Lid and Handles, Foldable, Removable Liner, Goose Yellow ULCB165N01",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91KeLg+Fu+L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BP7KDDYL",
+        "ParentAsin": "B0F7PRXT2V",
+        "Price": 2899,
+        "ListPrice": 3399,
+        "Coupon": 0,
+        "SalesPrice": 2899,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1518,
+        "FbaDetetail": [
+          1407,
+          "1-9:44",
+          "10-12:111"
+        ],
+        "PlatformFee": 435,
+        "Profit": 946,
+        "ProfitRate": 32.63,
+        "OnlineDate": "2022-12-09",
+        "OnlineDays": 1461,
+        "RatingsCount": 12629,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            3,
+            "20261209"
+          ]
+        ],
+        "Rank": 1637,
+        "Ratings": 4.6,
+        "SellerCount": 3,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "66.40,39.19,8.61"
+        ],
+        "Weight": 3098,
+        "ExtraSavings": null,
+        "VariationASINCount": 18,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 98260,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 270,
+        "ListingSalesVolumeOfMonth": 10529,
+        "ListingSalesOfDaily": 743580,
+        "ListingSalesOfMonth": 28996866,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lifewit Double Laundry Hamper with Lid, Removable Laundry Bags, Beige",
+        "SubTitle": "Large Collapsible Laundry Baskets, 2 section Dirty Clothes Basket with Handles for Bedroom, Laundry Room, Closet, Dorm, 136L",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/8152cIwSDeL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CJ9DGG31",
+        "ParentAsin": "B0CCD6537Q",
+        "Price": 2754,
+        "ListPrice": 3199,
+        "Coupon": 0,
+        "SalesPrice": 2754,
+        "Brand": "Lifewit",
+        "BuyboxSeller": "Lifewit Home US",
+        "BuyboxSellerId": "A1935FL5MUWDM4",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 825,
+        "FbaDetetail": [
+          767,
+          "1-9:19",
+          "10-12:58"
+        ],
+        "PlatformFee": 413,
+        "Profit": 1516,
+        "ProfitRate": 55.05,
+        "OnlineDate": "2023-11-29",
+        "OnlineDays": 1106,
+        "RatingsCount": 15443,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            5,
+            "20261208"
+          ]
+        ],
+        "Rank": 2368,
+        "Ratings": 4.4,
+        "SellerCount": 7,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "38.1,32.11,5.59"
+        ],
+        "Weight": 1479,
+        "ExtraSavings": null,
+        "VariationASINCount": 30,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 116139,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 265,
+        "ListingSalesVolumeOfMonth": 10334,
+        "ListingSalesOfDaily": 972550,
+        "ListingSalesOfMonth": 37925780,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SAMMART 42L (11 gallon) Collapsible Plastic Laundry Basket - Foldable Pop Up Storage Container/Organizer - Space Saving Hamper/Basket (1, White/Grey)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/514Z9TAWHDL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0882ZPRF7",
+        "ParentAsin": "B08CMHLW1H",
+        "Price": 3670,
+        "ListPrice": 4699,
+        "Coupon": 0,
+        "SalesPrice": 3670,
+        "Brand": "SAMMART",
+        "BuyboxSeller": "SAMMART, LLC",
+        "BuyboxSellerId": "A20A0CSS6AG7L7",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1464,
+        "FbaDetetail": [
+          1372,
+          "1-9:37",
+          "10-12:92"
+        ],
+        "PlatformFee": 551,
+        "Profit": 1655,
+        "ProfitRate": 45.1,
+        "OnlineDate": "2020-06-19",
+        "OnlineDays": 2364,
+        "RatingsCount": 17460,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Pop-Up Laundry Hampers",
+            "3744361",
+            3,
+            "20261208"
+          ]
+        ],
+        "Rank": 2251,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "57.91,44.45,7.24"
+        ],
+        "Weight": 1315,
+        "ExtraSavings": null,
+        "VariationASINCount": 28,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 135052,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 181,
+        "ListingSalesVolumeOfMonth": 8949,
+        "ListingSalesOfDaily": 240549,
+        "ListingSalesOfMonth": 11893221,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "efluky Slim Laundry Basket, Narrow Laundry Hamper with Handles",
+        "SubTitle": "Collapsible Dirty Clothes Hamper, Tall Laundry Bin for Laundry Room, Dorm and Bedroom, 12.7 Gallons(48L) Beige",
+        "Photo": "https://m.media-amazon.com/images/I/61gAg6ciytL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CKKM82DW",
+        "ParentAsin": "B0FQJBPG96",
+        "Price": 1399,
+        "ListPrice": 1699,
+        "Coupon": 70,
+        "SalesPrice": 1329,
+        "Brand": "efluky",
+        "BuyboxSeller": "BOLONG Global Sales",
+        "BuyboxSellerId": "A1MUE34UV4UCTF",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 556,
+        "FbaDetetail": [
+          534,
+          "1-9:7",
+          "10-12:22"
+        ],
+        "PlatformFee": 199,
+        "Profit": 574,
+        "ProfitRate": 43.19,
+        "OnlineDate": "2023-10-14",
+        "OnlineDays": 1152,
+        "RatingsCount": 3913,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            10,
+            "20261208"
+          ]
+        ],
+        "Rank": 4222,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.41,21.41,3.00"
+        ],
+        "Weight": 549,
+        "ExtraSavings": null,
+        "VariationASINCount": 33,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 155431,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 218,
+        "ListingSalesVolumeOfMonth": 8524,
+        "ListingSalesOfDaily": 890312,
+        "ListingSalesOfMonth": 34812016,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Laundry Hamper 3 Section, 120L Rolling Laundry Sorter Cart with Removable and Washable Liner Bag, Clothes Hamper with Wheels and Metal Handle for Laundry Room and Bedroom",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81AcQcxu-6L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CQ4P7TC8",
+        "ParentAsin": "B0D2HKZGLM",
+        "Price": 4299,
+        "ListPrice": 4299,
+        "Coupon": 215,
+        "SalesPrice": 4084,
+        "Brand": "STO STO",
+        "BuyboxSeller": "Ustorage",
+        "BuyboxSellerId": "A200ZQ9CSXFRFU",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 979,
+        "FbaDetetail": [
+          882,
+          "1-9:31",
+          "10-12:97"
+        ],
+        "PlatformFee": 613,
+        "Profit": 2492,
+        "ProfitRate": 61.02,
+        "OnlineDate": "2024-04-25",
+        "OnlineDays": 958,
+        "RatingsCount": 1493,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            9,
+            "20261208"
+          ]
+        ],
+        "Rank": 3770,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.30,29.31,8.79"
+        ],
+        "Weight": 3270,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 82437,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 228,
+        "ListingSalesVolumeOfMonth": 8212,
+        "ListingSalesOfDaily": 410856,
+        "ListingSalesOfMonth": 14798024,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SpaceAid Laundry Hamper with Lid, 110L Large Tall Clothes Basket Bin with Bamboo Handles, Collapsible Laundry Hamper for Bedroom, Bathroom, Dorm, Laundry Room - Black",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/6175hBKDOvL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CKP56K6P",
+        "ParentAsin": "B0DDTLFL98",
+        "Price": 1802,
+        "ListPrice": 2349,
+        "Coupon": 0,
+        "SalesPrice": 1802,
+        "Brand": "SpaceAid",
+        "BuyboxSeller": "SpaceAid",
+        "BuyboxSellerId": "A7YKT50Y20UEY",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 788,
+        "FbaDetetail": [
+          754,
+          "1-9:11",
+          "10-12:34"
+        ],
+        "PlatformFee": 270,
+        "Profit": 744,
+        "ProfitRate": 41.29,
+        "OnlineDate": "2023-12-02",
+        "OnlineDays": 1103,
+        "RatingsCount": 4046,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            6,
+            "20261208"
+          ]
+        ],
+        "Rank": 3197,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.09,33.50,2.69"
+        ],
+        "Weight": 1225,
+        "ExtraSavings": null,
+        "VariationASINCount": 18,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 85637,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 142,
+        "ListingSalesVolumeOfMonth": 8099,
+        "ListingSalesOfDaily": 482658,
+        "ListingSalesOfMonth": 27528501,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lifewit 185L 3 Section Laundry Hamper with Lid, Laundry Basket, Beige",
+        "SubTitle": "Large Foldable Laundry Sorter with 3 Removable Bags, Tall Clothes Hamper for Bedroom and Bathroom",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71pAN6e1i4L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FHVLD4RR",
+        "ParentAsin": "B0GY3MSWNN",
+        "Price": 3399,
+        "ListPrice": 3799,
+        "Coupon": 0,
+        "SalesPrice": 3399,
+        "Brand": "Lifewit",
+        "BuyboxSeller": "Lifewit Home US",
+        "BuyboxSellerId": "A1935FL5MUWDM4",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 909,
+        "FbaDetetail": [
+          818,
+          "1-9:29",
+          "10-12:91"
+        ],
+        "PlatformFee": 510,
+        "Profit": 1980,
+        "ProfitRate": 58.25,
+        "OnlineDate": "2025-11-25",
+        "OnlineDays": 379,
+        "RatingsCount": 546,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            15,
+            "20261208"
+          ]
+        ],
+        "Rank": 6282,
+        "Ratings": 4.3,
+        "SellerCount": 9,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.55,33.02,7.62"
+        ],
+        "Weight": 2313,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 46922,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 164,
+        "ListingSalesVolumeOfMonth": 7602,
+        "ListingSalesOfDaily": 377036,
+        "ListingSalesOfMonth": 17476998,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lifewit 75L Slim Laundry Hamper with Lid and Removable Bag, Beige",
+        "SubTitle": "Bamboo Handles, Foldable Narrow Laundry Baskets, Thin Laundry Bin, Dirty Clothes Hamper for Laundry, Bathroom, Bedroom, Dorm",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/7182eAz8JPL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D9Y75WQN",
+        "ParentAsin": "B0DX271ZQ5",
+        "Price": 2299,
+        "ListPrice": 2499,
+        "Coupon": 0,
+        "SalesPrice": 2299,
+        "Brand": "Lifewit",
+        "BuyboxSeller": "Lifewit Home US",
+        "BuyboxSellerId": "A1935FL5MUWDM4",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 648,
+        "FbaDetetail": [
+          610,
+          "1-9:12",
+          "10-12:38"
+        ],
+        "PlatformFee": 345,
+        "Profit": 1306,
+        "ProfitRate": 56.81,
+        "OnlineDate": "2024-10-11",
+        "OnlineDays": 789,
+        "RatingsCount": 7176,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            12,
+            "20261208"
+          ]
+        ],
+        "Rank": 5620,
+        "Ratings": 4.3,
+        "SellerCount": 6,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.29,25.81,4.09"
+        ],
+        "Weight": 18,
+        "ExtraSavings": null,
+        "VariationASINCount": 25,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 74997,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 156,
+        "ListingSalesVolumeOfMonth": 6603,
+        "ListingSalesOfDaily": 670644,
+        "ListingSalesOfMonth": 28386297,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "StorageWorks 160L Laundry Basket with Wheels, Rolling Hampers for Clothing ",
+        "SubTitle": "Beige Laundry Basket with Wheels, Metal Frame & Handles, Rolling Hamper for Bedroom, Bathroom, Dorm, Hotel",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/61aCMtGj-mL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CHJ6XYF5",
+        "ParentAsin": "B0CPPPK8HJ",
+        "Price": 4299,
+        "ListPrice": 5999,
+        "Coupon": 0,
+        "SalesPrice": 4299,
+        "Brand": "StorageWorks",
+        "BuyboxSeller": "StorageWorks",
+        "BuyboxSellerId": "A2OZ254Z7WPAIH",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 974,
+        "FbaDetetail": [
+          882,
+          "1-9:30",
+          "10-12:92"
+        ],
+        "PlatformFee": 645,
+        "Profit": 2680,
+        "ProfitRate": 62.34,
+        "OnlineDate": "2023-11-28",
+        "OnlineDays": 1107,
+        "RatingsCount": 1968,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            17,
+            "20261208"
+          ]
+        ],
+        "Rank": 6864,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.30,26.29,10.01"
+        ],
+        "Weight": 3230,
+        "ExtraSavings": null,
+        "VariationASINCount": 19,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 56618,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 209,
+        "ListingSalesVolumeOfMonth": 6598,
+        "ListingSalesOfDaily": 375991,
+        "ListingSalesOfMonth": 11869802,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "efluky Slim Laundry Hamper with Lid and Removable Bag, 75L Beige",
+        "SubTitle": "Narrow Laundry Basket with Bamboo Handles, Skinny Dirty Clothes Hampers for Laundry, Bedroom, Bathroom & Dorm",
+        "Photo": "https://m.media-amazon.com/images/I/81lhXVTaLUL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CSXWK85M",
+        "ParentAsin": "B0F5HFMBW1",
+        "Price": 1799,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1799,
+        "Brand": "efluky",
+        "BuyboxSeller": "BOLONG Global Sales",
+        "BuyboxSellerId": "A1MUE34UV4UCTF",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 695,
+        "FbaDetetail": [
+          661,
+          "1-9:11",
+          "10-12:34"
+        ],
+        "PlatformFee": 300,
+        "Profit": 804,
+        "ProfitRate": 44.69,
+        "OnlineDate": "2024-02-21",
+        "OnlineDays": 1022,
+        "RatingsCount": 1767,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            7,
+            "20261208"
+          ]
+        ],
+        "Rank": 3577,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.41,25.20,3.71"
+        ],
+        "Weight": 1170,
+        "ExtraSavings": null,
+        "VariationASINCount": 29,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 96709,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 158,
+        "ListingSalesVolumeOfMonth": 6211,
+        "ListingSalesOfDaily": 789684,
+        "ListingSalesOfMonth": 31042578,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "VASAGLE Laundry Hamper with Shelf, 3 Pull-Out Bags, 3 x 10.6 Gallons (40 L)",
+        "SubTitle": "Laundry Sorter 3 Section, Laundry Basket, Side Pockets, Metal Frame, Ink Black and Rustic Brown, Brenta Collection UBLH301B01",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71N6MdgEUuL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09QM7RMX2",
+        "ParentAsin": "B0C6JZB6L7",
+        "Price": 4998,
+        "ListPrice": 5999,
+        "Coupon": 0,
+        "SalesPrice": 4998,
+        "Brand": "VASAGLE",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 2053,
+        "FbaDetetail": [
+          1825,
+          "1-9:91",
+          "10-12:228"
+        ],
+        "PlatformFee": 750,
+        "Profit": 2195,
+        "ProfitRate": 43.92,
+        "OnlineDate": "2022-01-20",
+        "OnlineDays": 1784,
+        "RatingsCount": 9974,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            11,
+            "20261208"
+          ]
+        ],
+        "Rank": 5479,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "93.50,49.40,10.01"
+        ],
+        "Weight": 8441,
+        "ExtraSavings": null,
+        "VariationASINCount": 20,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 58596,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 168,
+        "ListingSalesVolumeOfMonth": 6032,
+        "ListingSalesOfDaily": 839832,
+        "ListingSalesOfMonth": 30153968,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Laundry Basket with Wheels,190L, Steel Frame, Removable Bag",
+        "SubTitle": "Rolling Laundry Hamper, Round Laundry Cart, 4 Casters and 2 Brakes, Cream White and Silver, STEVIE Collection URLS01MZ",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71pJkVWdJeL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B084MLQ22X",
+        "ParentAsin": "B0H3V8GHCH",
+        "Price": 4999,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 4999,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1547,
+        "FbaDetetail": [
+          1400,
+          "1-9:59",
+          "10-12:147"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2882,
+        "ProfitRate": 57.65,
+        "OnlineDate": "2020-04-25",
+        "OnlineDays": 2419,
+        "RatingsCount": 3405,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            14,
+            "20261208"
+          ]
+        ],
+        "Rank": 6143,
+        "Ratings": 4.3,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "62.99,62.00,7.59"
+        ],
+        "Weight": 5679,
+        "ExtraSavings": null,
+        "VariationASINCount": 19,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 43435,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5597,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 3912303,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "efluky Slim Laundry Basket, Narrow Laundry Hamper with Handles, Collapsible Dirty Clothes Hamper, Tall Laundry Bin for Laundry Room, Dorm and Bedroom, 80L, Striped Blue",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81kBkgaKyRL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GWD9NPTS",
+        "ParentAsin": "B0GWD9NPTS",
+        "Price": 699,
+        "ListPrice": 999,
+        "Coupon": 0,
+        "SalesPrice": 699,
+        "Brand": "efluky",
+        "BuyboxSeller": "BOLONG Global Sales",
+        "BuyboxSellerId": "A1MUE34UV4UCTF",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 538,
+        "FbaDetetail": [
+          507,
+          "1-9:10",
+          "10-12:31"
+        ],
+        "PlatformFee": 105,
+        "Profit": 56,
+        "ProfitRate": 8.01,
+        "OnlineDate": "1970-01-01",
+        "OnlineDays": -1,
+        "RatingsCount": 10,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            1638,
+            "20261203"
+          ]
+        ],
+        "Rank": 1233808,
+        "Ratings": 3.1,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.70,33.30,2.79"
+        ],
+        "Weight": 381,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 69465,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 150,
+        "ListingSalesVolumeOfMonth": 5458,
+        "ListingSalesOfDaily": 899850,
+        "ListingSalesOfMonth": 32742542,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Rolling Laundry Hamper with Lid, 160 L 3-Section Synthetic Rattan",
+        "SubTitle": "Laundry Basket with Wheels, Removable Liner, 29.9 x 13 x 26 Inches,Natural， ELIOTT Collection ULCB365N01",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81ThXrVSQPL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BR5BBF8B",
+        "ParentAsin": "B0C32G2B4N",
+        "Price": 5999,
+        "ListPrice": 6999,
+        "Coupon": 0,
+        "SalesPrice": 5999,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1845,
+        "FbaDetetail": [
+          1619,
+          "1-9:91",
+          "10-12:226"
+        ],
+        "PlatformFee": 900,
+        "Profit": 3254,
+        "ProfitRate": 54.24,
+        "OnlineDate": "2022-12-30",
+        "OnlineDays": 1440,
+        "RatingsCount": 1680,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            13,
+            "20261208"
+          ]
+        ],
+        "Rank": 5815,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "78.99,62.99,9.19"
+        ],
+        "Weight": 5842,
+        "ExtraSavings": null,
+        "VariationASINCount": 7,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 30919,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 109,
+        "ListingSalesVolumeOfMonth": 4893,
+        "ListingSalesOfDaily": 297243,
+        "ListingSalesOfMonth": 13343211,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Large Laundry Hamper Basket, 85L Cotton Rope Woven Storage Bin for Blankets, Dirty Clothes Toys, Decorative Tall Basket with Leather Handles for Living Room, Bedroom, Bathroom, Nursery, Jute",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81Ge9MKNQoL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CHFBHM29",
+        "ParentAsin": "B0GT3SQNJC",
+        "Price": 3099,
+        "ListPrice": 3099,
+        "Coupon": 372,
+        "SalesPrice": 2727,
+        "Brand": "AINUOQI",
+        "BuyboxSeller": "lekeke",
+        "BuyboxSellerId": "A3Q2O87C44K48K",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 999,
+        "FbaDetetail": [
+          871,
+          "1-9:42",
+          "10-12:128"
+        ],
+        "PlatformFee": 435,
+        "Profit": 1293,
+        "ProfitRate": 47.41,
+        "OnlineDate": "2023-11-06",
+        "OnlineDays": 1129,
+        "RatingsCount": 1308,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            24,
+            "20261208"
+          ]
+        ],
+        "Rank": 8929,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "37.39,29.79,13.59"
+        ],
+        "Weight": 2100,
+        "ExtraSavings": null,
+        "VariationASINCount": 18,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 51564,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 107,
+        "ListingSalesVolumeOfMonth": 4774,
+        "ListingSalesOfDaily": 245886,
+        "ListingSalesOfMonth": 10970652,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SOLEDI 100L Laundry Hamper with Lid, Large Collapsible Laundry Basket",
+        "SubTitle": "Sturdy Built-in Top Metal Frame, Removable & Washable Laundry Bag, Large Capacity, Ideal for Bedroom, Bathroom, Dorm, College",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81wYJvv+IPL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BFHQWLJD",
+        "ParentAsin": "B0D31KVWSG",
+        "Price": 2298,
+        "ListPrice": 2298,
+        "Coupon": 0,
+        "SalesPrice": 2298,
+        "Brand": "SOLEDI",
+        "BuyboxSeller": "SOLEDI Home Storage",
+        "BuyboxSellerId": "A1Z0G88X3A3LU9",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 765,
+        "FbaDetetail": [
+          708,
+          "1-9:18",
+          "10-12:57"
+        ],
+        "PlatformFee": 345,
+        "Profit": 1188,
+        "ProfitRate": 51.7,
+        "OnlineDate": "2022-11-17",
+        "OnlineDays": 1483,
+        "RatingsCount": 8419,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            27,
+            "20261208"
+          ]
+        ],
+        "Rank": 10737,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.90,33.10,4.70"
+        ],
+        "Weight": 1129,
+        "ExtraSavings": null,
+        "VariationASINCount": 25,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 96868,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 152,
+        "ListingSalesVolumeOfMonth": 4699,
+        "ListingSalesOfDaily": 182096,
+        "ListingSalesOfMonth": 5629402,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "2 Pack Large Laundry Baskets, Laundry Hampers for Dorm, Bathroom, Room 75L",
+        "SubTitle": "Freestanding, Waterproof, Collapsible Clothes Bags with Reinforced Handles - Foldable Dirty Clothes Baskets Laundry Bins",
+        "Photo": "https://m.media-amazon.com/images/I/71gWh5FnjVL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FLXHFYP6",
+        "ParentAsin": "B0FV2Q2QQ7",
+        "Price": 1198,
+        "ListPrice": 1499,
+        "Coupon": 0,
+        "SalesPrice": 1198,
+        "Brand": "EpicTotes",
+        "BuyboxSeller": "EpicTotes",
+        "BuyboxSellerId": "A1FR5J0VNEN6PX",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 659,
+        "FbaDetetail": [
+          629,
+          "1-9:10",
+          "10-12:30"
+        ],
+        "PlatformFee": 180,
+        "Profit": 359,
+        "ProfitRate": 29.97,
+        "OnlineDate": "2025-09-30",
+        "OnlineDays": 435,
+        "RatingsCount": 1604,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            24,
+            "20261208"
+          ]
+        ],
+        "Rank": 8404,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "42.60,32.11,2.59"
+        ],
+        "Weight": 912,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 60657,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 121,
+        "ListingSalesVolumeOfMonth": 4570,
+        "ListingSalesOfDaily": 278179,
+        "ListingSalesOfMonth": 10506430,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Goodpick 75L Laundry Basket with Wheels & Removable Wash Bag for Dorm",
+        "SubTitle": "Rolling Laundry Basket with Handles for Dirty Clothes, Fodable Hamper for Laundry Room, Dorm Room Essentials, Grey",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81-2dl-ooZL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CGRDFT2X",
+        "ParentAsin": "B0CL61C46C",
+        "Price": 2299,
+        "ListPrice": 2799,
+        "Coupon": 0,
+        "SalesPrice": 2299,
+        "Brand": "Goodpick",
+        "BuyboxSeller": "Indressme",
+        "BuyboxSellerId": "A2YV42KGQXRU9C",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 838,
+        "FbaDetetail": [
+          770,
+          "1-9:22",
+          "10-12:68"
+        ],
+        "PlatformFee": 330,
+        "Profit": 1131,
+        "ProfitRate": 49.2,
+        "OnlineDate": "2023-10-06",
+        "OnlineDays": 1160,
+        "RatingsCount": 3874,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            18,
+            "20261208"
+          ]
+        ],
+        "Rank": 7600,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.00,30.30,6.50"
+        ],
+        "Weight": 1311,
+        "ExtraSavings": null,
+        "VariationASINCount": 25,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 77894,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 152,
+        "ListingSalesVolumeOfMonth": 4531,
+        "ListingSalesOfDaily": 455544,
+        "ListingSalesOfMonth": 13579407,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Simple Houseware Double Laundry Hamper with Lid & Removable Bags, Black",
+        "SubTitle": "Heavy Duty 600D Polyester, Water-Resistant Surface",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91mevUqLjkL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B07NPW5RF5",
+        "ParentAsin": "B07MZC9P8P",
+        "Price": 2997,
+        "ListPrice": 3799,
+        "Coupon": 0,
+        "SalesPrice": 2997,
+        "Brand": "Simple Houseware",
+        "BuyboxSeller": "EPFamily Direct",
+        "BuyboxSellerId": "A1L7F5DL4H71TK",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 858,
+        "FbaDetetail": [
+          783,
+          "1-9:24",
+          "10-12:75"
+        ],
+        "PlatformFee": 405,
+        "Profit": 1734,
+        "ProfitRate": 57.86,
+        "OnlineDate": "2019-06-02",
+        "OnlineDays": 2747,
+        "RatingsCount": 35594,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            16,
+            "20261208"
+          ]
+        ],
+        "Rank": 6653,
+        "Ratings": 4.4,
+        "SellerCount": 5,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "37.11,32.99,7.19"
+        ],
+        "Weight": 1592,
+        "ExtraSavings": null,
+        "VariationASINCount": 9,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 39679,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 30,
+        "ListingSalesVolumeOfMonth": 3925,
+        "ListingSalesOfDaily": 59940,
+        "ListingSalesOfMonth": 7842150,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "WTREE Laundry Hamper with Lid, Reinforced Sturdy Clothes Hamper with Anti-Puncture Base, Large Collapsible Laundry Basket with Removable Liner Bag, Tall Dirty Clothes Bin for Family, 100L Grey",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/91tUWcuR5KL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0G5DSK3YF",
+        "ParentAsin": "B0HDT465GG",
+        "Price": 1998,
+        "ListPrice": 1998,
+        "Coupon": 0,
+        "SalesPrice": 1998,
+        "Brand": "WTREE",
+        "BuyboxSeller": "HORTAS LIMITED",
+        "BuyboxSellerId": "A1G0ZLKCLQJ5LI",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 712,
+        "FbaDetetail": [
+          661,
+          "1-9:17",
+          "10-12:51"
+        ],
+        "PlatformFee": 300,
+        "Profit": 986,
+        "ProfitRate": 49.35,
+        "OnlineDate": "2026-02-11",
+        "OnlineDays": 301,
+        "RatingsCount": 839,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            90,
+            "20261208"
+          ]
+        ],
+        "Rank": 47319,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.80,32.28,4.39"
+        ],
+        "Weight": 1120,
+        "ExtraSavings": null,
+        "VariationASINCount": 7,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 44038,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 110,
+        "ListingSalesVolumeOfMonth": 3782,
+        "ListingSalesOfDaily": 184690,
+        "ListingSalesOfMonth": 6349978,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "3-Pack Laundry Basket, Collapsible Laundry Hamper, Grey, 75L",
+        "SubTitle": "Laundry Clothes Hamper, Hampers for Bedroom, Freestanding Hamper with Handles, Clothes Laundry Basket",
+        "Photo": "https://m.media-amazon.com/images/I/8149Qe0l2IL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CW14G6F8",
+        "ParentAsin": "B0D4HVX1NN",
+        "Price": 1679,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1679,
+        "Brand": "BlissTotes",
+        "BuyboxSeller": "BlissTotes",
+        "BuyboxSellerId": "A3P6IXEJ6XVY3Y",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 819,
+        "FbaDetetail": [
+          759,
+          "1-9:20",
+          "10-12:60"
+        ],
+        "PlatformFee": 252,
+        "Profit": 608,
+        "ProfitRate": 36.21,
+        "OnlineDate": "2024-03-06",
+        "OnlineDays": 1008,
+        "RatingsCount": 3717,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            20,
+            "20261208"
+          ]
+        ],
+        "Rank": 8454,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.30,32.69,4.90"
+        ],
+        "Weight": 1370,
+        "ExtraSavings": null,
+        "VariationASINCount": 24,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 52146,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 3677,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 11027323,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lifewit Slim Laundry Basket with Lid and Removable Bag, 75L, Black",
+        "SubTitle": "Collapsible Narrow Laundry Hamper, Skinny Washing Basket with Plastic Frame, Dirty Clothes Organiser for Laundry, RV, Dorm",
+        "Photo": "https://m.media-amazon.com/images/I/615B1M-nfnL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FCRXYKD3",
+        "ParentAsin": "B0FTZ4B4DB",
+        "Price": 2999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2999,
+        "Brand": "Lifewit",
+        "BuyboxSeller": "Lifewit Home US",
+        "BuyboxSellerId": "A1935FL5MUWDM4",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 660,
+        "FbaDetetail": [
+          624,
+          "1-9:12",
+          "10-12:36"
+        ],
+        "PlatformFee": 450,
+        "Profit": 1889,
+        "ProfitRate": 62.99,
+        "OnlineDate": "2025-10-06",
+        "OnlineDays": 429,
+        "RatingsCount": 1101,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            38,
+            "20261203"
+          ]
+        ],
+        "Rank": 20034,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.00,24.79,3.99"
+        ],
+        "Weight": 1012,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 38175,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 93,
+        "ListingSalesVolumeOfMonth": 3480,
+        "ListingSalesOfDaily": 309597,
+        "ListingSalesOfMonth": 11584920,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "IEGrow Laundry Hamper with Lid,145L Laundry Basket with Mesh Bags,Grey",
+        "SubTitle": "Dirty Clothes Hamper Basket with Bamboo Handle for Clothes Towels",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91uY9cs-hdL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0C7Q2Y53M",
+        "ParentAsin": "B0HC3BJ43X",
+        "Price": 3699,
+        "ListPrice": 3999,
+        "Coupon": 370,
+        "SalesPrice": 3329,
+        "Brand": "iEGrow",
+        "BuyboxSeller": "IEGROW",
+        "BuyboxSellerId": "A1YCQE75F1F6WE",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1230,
+        "FbaDetetail": [
+          1217,
+          "1-9:13",
+          "10-12:32"
+        ],
+        "PlatformFee": 499,
+        "Profit": 1600,
+        "ProfitRate": 48.06,
+        "OnlineDate": "2023-06-13",
+        "OnlineDays": 1274,
+        "RatingsCount": 3070,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            27,
+            "20261208"
+          ]
+        ],
+        "Rank": 11728,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "57.15,37.36,3.00"
+        ],
+        "Weight": 1814,
+        "ExtraSavings": null,
+        "VariationASINCount": 19,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 34968,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 3441,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 13760559,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Laundry Hamper Sorter Cart, 4-Section Organizer with Lockable Wheels",
+        "SubTitle": "Heavy-Duty 180L Rolling Laundry Basket with Removable Bags for Dirty Clothes in Laundry Room or Small Spaces, Multicolor",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81ID2YSZmiL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BRTRJGTD",
+        "ParentAsin": "B0CMM8Z41V",
+        "Price": 3999,
+        "ListPrice": 3999,
+        "Coupon": 0,
+        "SalesPrice": 3999,
+        "Brand": "ROMOON",
+        "BuyboxSeller": "ROMOON Direct",
+        "BuyboxSellerId": "AOEU9T98P2OQH",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1079,
+        "FbaDetetail": [
+          975,
+          "1-9:34",
+          "10-12:104"
+        ],
+        "PlatformFee": 600,
+        "Profit": 2320,
+        "ProfitRate": 58.01,
+        "OnlineDate": "2023-03-23",
+        "OnlineDays": 1357,
+        "RatingsCount": 19151,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            31,
+            "20261208"
+          ]
+        ],
+        "Rank": 11467,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.60,23.29,11.81"
+        ],
+        "Weight": 4441,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 35558,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 103,
+        "ListingSalesVolumeOfMonth": 3398,
+        "ListingSalesOfDaily": 267697,
+        "ListingSalesOfMonth": 8831402,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "2 Pcs Collapsible Laundry Baskets, Tear Proof Pop Up Hamper With Dual Handles, Durable Foldable Basket, Easy to Carry for Home, Room, Bedroom, Dorm, Travel - Gray",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71hnqqaW5DL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D9NH4CPW",
+        "ParentAsin": "B0DG5BQ118",
+        "Price": 2599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2599,
+        "Brand": "BATTOO",
+        "BuyboxSeller": "Battoo.INC",
+        "BuyboxSellerId": "AFZHCN05J2043",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 705,
+        "FbaDetetail": [
+          659,
+          "1-9:15",
+          "10-12:46"
+        ],
+        "PlatformFee": 390,
+        "Profit": 1504,
+        "ProfitRate": 57.87,
+        "OnlineDate": "2024-09-05",
+        "OnlineDays": 824,
+        "RatingsCount": 1239,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            15,
+            "20261208"
+          ]
+        ],
+        "Rank": 9613,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "23.50,22.10,10.39"
+        ],
+        "Weight": 649,
+        "ExtraSavings": null,
+        "VariationASINCount": 11,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 36148,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 3355,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 4358145,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Laundry Basket Hamper Large Collapsible Laundry Hamper with Easy Carry Handles，Freestanding Clothes Hampers for Laundry, Bedroom, Dorm, Clothes, Towels, 75L, Gradient Blue",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71lR1HMmzKL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BND21C97",
+        "ParentAsin": "B0CKQX8MLF",
+        "Price": 1299,
+        "ListPrice": 1699,
+        "Coupon": 0,
+        "SalesPrice": 1299,
+        "Brand": "StorageRight",
+        "BuyboxSeller": "StorageRight",
+        "BuyboxSellerId": "A2N3O99SPRMIMT",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 549,
+        "FbaDetetail": [
+          529,
+          "1-9:6",
+          "10-12:20"
+        ],
+        "PlatformFee": 195,
+        "Profit": 555,
+        "ProfitRate": 42.73,
+        "OnlineDate": "2023-01-20",
+        "OnlineDays": 1418,
+        "RatingsCount": 6799,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            30,
+            "20261203"
+          ]
+        ],
+        "Rank": 13142,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "31.12,23.37,3.18"
+        ],
+        "Weight": 499,
+        "ExtraSavings": null,
+        "VariationASINCount": 24,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 34386,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 106,
+        "ListingSalesVolumeOfMonth": 3300,
+        "ListingSalesOfDaily": 1431000,
+        "ListingSalesOfMonth": 44550000,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Joseph Joseph Tota Laundry Hamper with Lid, 100L Double Sorter, Removable Bags",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81k3yp+AjWL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HCZYMTC9",
+        "ParentAsin": "B0HMC56QQG",
+        "Price": 13500,
+        "ListPrice": 13500,
+        "Coupon": 0,
+        "SalesPrice": 13500,
+        "Brand": "Joseph Joseph",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1813,
+        "FbaDetetail": [
+          1635,
+          "1-9:71",
+          "10-12:178"
+        ],
+        "PlatformFee": 1200,
+        "Profit": 10487,
+        "ProfitRate": 77.68,
+        "OnlineDate": "2026-08-25",
+        "OnlineDays": 106,
+        "RatingsCount": 8012,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            26,
+            "20261208"
+          ]
+        ],
+        "Rank": 9200,
+        "Ratings": 4.3,
+        "SellerCount": 3,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "79.38,49.33,9.19"
+        ],
+        "Weight": 3447,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 28858,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 86,
+        "ListingSalesVolumeOfMonth": 3094,
+        "ListingSalesOfDaily": 292314,
+        "ListingSalesOfMonth": 10516506,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "STORAGE MANIAC Rolling Laundry Hamper, Commercial Laundry Cart, 160L Beige",
+        "SubTitle": "Heavy Duty Steel Frame, Canvas Bag, 18’’L x 18’’W x 31’’H, Industrial Laundry Basket with Wheel for Home, Hotel, Laundry Room",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/814ZijY3scL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0C23WDX4B",
+        "ParentAsin": "B0DTY36TQZ",
+        "Price": 3399,
+        "ListPrice": 3799,
+        "Coupon": 0,
+        "SalesPrice": 3399,
+        "Brand": "STORAGE MANIAC",
+        "BuyboxSeller": "esimple",
+        "BuyboxSellerId": "A1XZAS0CR6TAK",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 964,
+        "FbaDetetail": [
+          879,
+          "1-9:28",
+          "10-12:85"
+        ],
+        "PlatformFee": 510,
+        "Profit": 1925,
+        "ProfitRate": 56.63,
+        "OnlineDate": "2023-08-02",
+        "OnlineDays": 1225,
+        "RatingsCount": 1273,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            30,
+            "20261208"
+          ]
+        ],
+        "Rank": 12606,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.10,25.91,9.40"
+        ],
+        "Weight": 3121,
+        "ExtraSavings": null,
+        "VariationASINCount": 7,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 27451,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 88,
+        "ListingSalesVolumeOfMonth": 3019,
+        "ListingSalesOfDaily": 351912,
+        "ListingSalesOfMonth": 12072981,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Laundry Hamper with Lid, 90L Double Wicker Basket, 6 Mesh Bags",
+        "SubTitle": "Clothes Hamper, 2 Removable Liner Bags, 18.1 x 13 x 23.6 Inches, Natural, ELIOTT Collection ULCB251N01",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91oQXchsN5L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BN7FGZ7R",
+        "ParentAsin": "B0FCGB1X8Q",
+        "Price": 3999,
+        "ListPrice": 4599,
+        "Coupon": 0,
+        "SalesPrice": 3999,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1755,
+        "FbaDetetail": [
+          1597,
+          "1-9:63",
+          "10-12:158"
+        ],
+        "PlatformFee": 600,
+        "Profit": 1644,
+        "ProfitRate": 41.11,
+        "OnlineDate": "2022-11-27",
+        "OnlineDays": 1472,
+        "RatingsCount": 9040,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            28,
+            "20261208"
+          ]
+        ],
+        "Rank": 12090,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "66.50,53.49,8.99"
+        ],
+        "Weight": 4218,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 24618,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 2998,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 11386404,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SOLEDI 180L 3-Section Laundry Hamper with Lid, Extra Large Dirty Clothes Basket with Sturdy Handles for Laundry Room & Bedroom - Durable Organizer for Sorting Laundry",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81zrD6Y3KsL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F211CH48",
+        "ParentAsin": "B0C81B8FTQ",
+        "Price": 3998,
+        "ListPrice": 0,
+        "Coupon": 200,
+        "SalesPrice": 3798,
+        "Brand": "SOLEDI",
+        "BuyboxSeller": "SOLEDI Home Storage",
+        "BuyboxSellerId": "A1Z0G88X3A3LU9",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 900,
+        "FbaDetetail": [
+          810,
+          "1-9:29",
+          "10-12:90"
+        ],
+        "PlatformFee": 555,
+        "Profit": 2343,
+        "ProfitRate": 61.69,
+        "OnlineDate": "2025-03-20",
+        "OnlineDays": 629,
+        "RatingsCount": 3068,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            35,
+            "20261208"
+          ]
+        ],
+        "Rank": 16271,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.00,32.99,7.49"
+        ],
+        "Weight": 2259,
+        "ExtraSavings": null,
+        "VariationASINCount": 21,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 52559,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 2984,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 11336216,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "efluky Double Laundry Hamper with Lid and 2 Removable Bags, Sage Green",
+        "SubTitle": "2 Section Laundry Basket with Bamboo Handles for Bathroom, Bedroom & Laundry Room, 140L (36.9 Gallon)",
+        "Photo": "https://m.media-amazon.com/images/I/91+bL50vjUL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F8QPBFCL",
+        "ParentAsin": "B0DHZWRCPV",
+        "Price": 3799,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "efluky",
+        "BuyboxSeller": "EFLUKY",
+        "BuyboxSellerId": "A1O2UMU2OJV8H7",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1258,
+        "FbaDetetail": [
+          1217,
+          "1-9:17",
+          "10-12:41"
+        ],
+        "PlatformFee": 570,
+        "Profit": 1971,
+        "ProfitRate": 51.88,
+        "OnlineDate": "2025-05-15",
+        "OnlineDays": 573,
+        "RatingsCount": 2098,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            33,
+            "20261208"
+          ]
+        ],
+        "Rank": 15254,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "57.79,38.1,3.81"
+        ],
+        "Weight": 1928,
+        "ExtraSavings": null,
+        "VariationASINCount": 17,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 36677,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 69,
+        "ListingSalesVolumeOfMonth": 2898,
+        "ListingSalesOfDaily": 227424,
+        "ListingSalesOfMonth": 9551808,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "DUMOS Laundry Basket with Lid, 90L Wicker Laundry Hampers, Goose Yellow",
+        "SubTitle": "23.8 Gallon Woven Clothes Hamper with Side Handles, Removable Liner, Foldable Rattan Laundry Basket with Sturdy Steel Frame",
+        "Photo": "https://m.media-amazon.com/images/I/81yZJ2VeWJL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HKSD1P5Z",
+        "ParentAsin": "B0GTT2TLSB",
+        "Price": 3296,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3296,
+        "Brand": "DUMOS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1610,
+        "FbaDetetail": [
+          1483,
+          "1-9:51",
+          "10-12:127"
+        ],
+        "PlatformFee": 494,
+        "Profit": 1192,
+        "ProfitRate": 36.17,
+        "OnlineDate": "2026-09-24",
+        "OnlineDays": 75,
+        "RatingsCount": 691,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            34,
+            "20261209"
+          ]
+        ],
+        "Rank": 14630,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "65.99,51.99,7.49"
+        ],
+        "Weight": 4100,
+        "ExtraSavings": null,
+        "VariationASINCount": 13,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 32539,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 61,
+        "ListingSalesVolumeOfMonth": 2718,
+        "ListingSalesOfDaily": 213439,
+        "ListingSalesOfMonth": 9510282,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Laundry Basket with Wheels, Removable Liner Bag, 45 Gallon (170 L)",
+        "SubTitle": "Rolling Laundry Hamper, Steel Frame, Slate Gray, BARNARD Collection URLS030GN01S",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81sf4JpbWrL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GX65ZPGC",
+        "ParentAsin": "B0GY7LY8FN",
+        "Price": 3499,
+        "ListPrice": 3499,
+        "Coupon": 0,
+        "SalesPrice": 3499,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1657,
+        "FbaDetetail": [
+          1521,
+          "1-9:54",
+          "10-12:136"
+        ],
+        "PlatformFee": 446,
+        "Profit": 1396,
+        "ProfitRate": 39.9,
+        "OnlineDate": "1970-01-01",
+        "OnlineDays": -1,
+        "RatingsCount": 176,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            38,
+            "20261208"
+          ]
+        ],
+        "Rank": 20386,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "63.5,60.96,7.11"
+        ],
+        "Weight": 3719,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10050,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 53,
+        "ListingSalesVolumeOfMonth": 2664,
+        "ListingSalesOfDaily": 302047,
+        "ListingSalesOfMonth": 15182136,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "STORAGE MANIAC Vertical Rolling Laundry Hamper, 4 Section Laundry Sorter",
+        "SubTitle": "160 Liters Tall Laundry Baskets, Clothes Cart for Small Space, Dorm, Laundry Room, Closet, Bathroom, Multicolored 4-tier",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61C94g0003L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0G25HVYPJ",
+        "ParentAsin": "B0DHG8P667",
+        "Price": 5699,
+        "ListPrice": 5699,
+        "Coupon": 0,
+        "SalesPrice": 5699,
+        "Brand": "STORAGE MANIAC",
+        "BuyboxSeller": "esimple",
+        "BuyboxSellerId": "A1XZAS0CR6TAK",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1172,
+        "FbaDetetail": [
+          1036,
+          "1-9:44",
+          "10-12:136"
+        ],
+        "PlatformFee": 855,
+        "Profit": 3672,
+        "ProfitRate": 64.43,
+        "OnlineDate": "2026-02-05",
+        "OnlineDays": 307,
+        "RatingsCount": 719,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            40,
+            "20261208"
+          ]
+        ],
+        "Rank": 20339,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.60,31.90,11.30"
+        ],
+        "Weight": 4509,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 22761,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 2649,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 7388061,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "195L Laundry Hamper 3 Section,Large Laundry Hamper with Lid,Dirty Clothes Hamper with 3 Inner Bags,Collapsible Laundry Basket Organizer for Laundry Room,Bedroom,Laundry Sorter Hamper 3 Compartment",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81EdRmGPaZL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FH9PN3Z2",
+        "ParentAsin": "B0HHFLHTGK",
+        "Price": 2789,
+        "ListPrice": 3099,
+        "Coupon": 0,
+        "SalesPrice": 2789,
+        "Brand": "Vincona",
+        "BuyboxSeller": "Vincona",
+        "BuyboxSellerId": "AQFM0IH0338CE",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 908,
+        "FbaDetetail": [
+          834,
+          "1-9:24",
+          "10-12:74"
+        ],
+        "PlatformFee": 418,
+        "Profit": 1463,
+        "ProfitRate": 52.46,
+        "OnlineDate": "2025-10-08",
+        "OnlineDays": 427,
+        "RatingsCount": 598,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            21,
+            "20261208"
+          ]
+        ],
+        "Rank": 8493,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.29,32.59,6.30"
+        ],
+        "Weight": 2540,
+        "ExtraSavings": null,
+        "VariationASINCount": 23,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 26224,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 90,
+        "ListingSalesVolumeOfMonth": 2634,
+        "ListingSalesOfDaily": 62910,
+        "ListingSalesOfMonth": 1841166,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "MAIZMZ Blue Snowflake Storage Basket, Foldable Christmas Gift Bin",
+        "SubTitle": "Cotton-linen blend, coated lining, black handles, for winter gifts, toys and bedroom storage",
+        "Photo": "https://m.media-amazon.com/images/I/81pgxN73VhL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FP4XCYXF",
+        "ParentAsin": "B0DF2N72R8",
+        "Price": 699,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 699,
+        "Brand": "MAIZMZ",
+        "BuyboxSeller": "MAIZMZ",
+        "BuyboxSellerId": "A3USAMW87Y3MHV",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 297,
+        "FbaDetetail": [
+          287,
+          "1-9:3",
+          "10-12:10"
+        ],
+        "PlatformFee": 56,
+        "Profit": 346,
+        "ProfitRate": 49.5,
+        "OnlineDate": "2025-10-01",
+        "OnlineDays": 434,
+        "RatingsCount": 1209,
+        "Category": [
+          "Baby",
+          "baby-products"
+        ],
+        "BsrCategory": [
+          [
+            "Gift Baskets",
+            "394314011",
+            22,
+            "00010101"
+          ],
+          [
+            "Hampers",
+            "2425275011",
+            15,
+            "00010101"
+          ]
+        ],
+        "Rank": 2066,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "36.91,26.39,1.19"
+        ],
+        "Weight": 240,
+        "ExtraSavings": null,
+        "VariationASINCount": 61,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 38315,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 49,
+        "ListingSalesVolumeOfMonth": 2545,
+        "ListingSalesOfDaily": 83251,
+        "ListingSalesOfMonth": 4323955,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Merkisa Slim Laundry Hamper,Narrow laundry Hamper with Lid,60L Hamper for Laundry,Dirty Cloth Hamper with Bamboo Handle for Towels, Clothes Organizing,Beige",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/51qY0g0xUIL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CMZJ65WJ",
+        "ParentAsin": "B0HF5B42YS",
+        "Price": 1699,
+        "ListPrice": 1799,
+        "Coupon": 0,
+        "SalesPrice": 1699,
+        "Brand": "Merkisa",
+        "BuyboxSeller": "BETDAQ Direct",
+        "BuyboxSellerId": "A140N8PLTVLAFC",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 635,
+        "FbaDetetail": [
+          610,
+          "1-9:8",
+          "10-12:25"
+        ],
+        "PlatformFee": 255,
+        "Profit": 809,
+        "ProfitRate": 47.62,
+        "OnlineDate": "2023-12-24",
+        "OnlineDays": 1081,
+        "RatingsCount": 968,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            46,
+            "20261206"
+          ]
+        ],
+        "Rank": 23017,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.00,22.00,3.30"
+        ],
+        "Weight": 798,
+        "ExtraSavings": null,
+        "VariationASINCount": 18,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 26505,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 19,
+        "ListingSalesVolumeOfMonth": 2520,
+        "ListingSalesOfDaily": 99921,
+        "ListingSalesOfMonth": 13252680,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Wooden Basketball Laundry Hamper，Over the Door Basketball Hoop Laundry Basket with Zipper for Kids Room,Dorm Rooms,Bathroom,Saving Space Storage and Organization - White (White)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81oX+F+9kdL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F2N5BR1X",
+        "ParentAsin": "B0F2N4QMP2",
+        "Price": 5259,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 5259,
+        "Brand": "DRXX FEXE",
+        "BuyboxSeller": "HEZHIMENG",
+        "BuyboxSellerId": "A2ABKOPPH2YC5B",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 858,
+        "FbaDetetail": [
+          793,
+          "1-9:21",
+          "10-12:65"
+        ],
+        "PlatformFee": 615,
+        "Profit": 3786,
+        "ProfitRate": 71.99,
+        "OnlineDate": "2025-05-06",
+        "OnlineDays": 582,
+        "RatingsCount": 181,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            128,
+            "20261208"
+          ]
+        ],
+        "Rank": 65705,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "44.40,32.59,5.31"
+        ],
+        "Weight": 1370,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8285,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 60,
+        "ListingSalesVolumeOfMonth": 2497,
+        "ListingSalesOfDaily": 239940,
+        "ListingSalesOfMonth": 9985503,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Mind Reader 60L Slim Laundry Hamper with Lid, Wicker Design, White",
+        "SubTitle": "Built-in handles ease carrying; wicker design has ventilation holes for airflow; tall tapered shape fits narrow spaces",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81iegV8yAcL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B081TTQ4Q3",
+        "ParentAsin": "B0GBZQY7MT",
+        "Price": 3999,
+        "ListPrice": 3999,
+        "Coupon": 0,
+        "SalesPrice": 3999,
+        "Brand": "Mind Reader",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 3128,
+        "FbaDetetail": [
+          2607,
+          "1-9:208",
+          "10-12:521"
+        ],
+        "PlatformFee": 600,
+        "Profit": 271,
+        "ProfitRate": 6.78,
+        "OnlineDate": "2019-12-02",
+        "OnlineDays": 2563,
+        "RatingsCount": 13841,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            44,
+            "20261207"
+          ]
+        ],
+        "Rank": 18760,
+        "Ratings": 4.6,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "64.01,46.99,35.00"
+        ],
+        "Weight": 1842,
+        "ExtraSavings": null,
+        "VariationASINCount": 16,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 29831,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 2417,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 7574878,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "StorageWorks 2 Section Laundry Hamper, 100L Beige Sorter Cart with Wheels",
+        "SubTitle": "Laundry Basket with Handles, Beige Sorter Cart for Bedroom, Bathroom, Apartment, Dorm",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71k4id2NgyL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F2SS4PHT",
+        "ParentAsin": "B0FD9V3RC8",
+        "Price": 3134,
+        "ListPrice": 3299,
+        "Coupon": 0,
+        "SalesPrice": 3134,
+        "Brand": "StorageWorks",
+        "BuyboxSeller": "StorageWorks",
+        "BuyboxSellerId": "A2OZ254Z7WPAIH",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 892,
+        "FbaDetetail": [
+          823,
+          "1-9:22",
+          "10-12:69"
+        ],
+        "PlatformFee": 470,
+        "Profit": 1772,
+        "ProfitRate": 56.54,
+        "OnlineDate": "2025-06-19",
+        "OnlineDays": 538,
+        "RatingsCount": 410,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            41,
+            "20261208"
+          ]
+        ],
+        "Rank": 20622,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "37.21,27.10,8.10"
+        ],
+        "Weight": 2381,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 17836,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 64,
+        "ListingSalesVolumeOfMonth": 2341,
+        "ListingSalesOfDaily": 140736,
+        "ListingSalesOfMonth": 5147859,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "efluky Slim Laundry Hamper with Wheels, Rolling Laundry Basket for Clothes, Small Laundry Basket for Bedroom, Dorm and Laundry Room, 75L (19.8 Gallons) White",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/714qwFugC8L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H3KWKQGD",
+        "ParentAsin": "B0FJRKP7K4",
+        "Price": 2199,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2199,
+        "Brand": "efluky",
+        "BuyboxSeller": "BOLONG Global Sales",
+        "BuyboxSellerId": "A1MUE34UV4UCTF",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 658,
+        "FbaDetetail": [
+          644,
+          "1-9:14",
+          "10-12:45"
+        ],
+        "PlatformFee": 330,
+        "Profit": 1211,
+        "ProfitRate": 55.07,
+        "OnlineDate": "2026-07-23",
+        "OnlineDays": 138,
+        "RatingsCount": 310,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            540,
+            "20261209"
+          ]
+        ],
+        "Rank": 19660,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "43.41,25.81,4.70"
+        ],
+        "Weight": 18,
+        "ExtraSavings": null,
+        "VariationASINCount": 20,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 41022,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 47,
+        "ListingSalesVolumeOfMonth": 2302,
+        "ListingSalesOfDaily": 178553,
+        "ListingSalesOfMonth": 8745298,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Double Laundry Basket with Wheels and Lid, 150L Clothes Hampers for Laundry",
+        "SubTitle": "Clothes Hampers for Laundry, Collapsible Dirty Clothes Hamper for Dorm, Bedroom, Bathroom, Laundry Room",
+        "Photo": "https://m.media-amazon.com/images/I/81FdV-zn0YL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GVYXQNS4",
+        "ParentAsin": "B0HSMFF13X",
+        "Price": 3799,
+        "ListPrice": 7999,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "Fzzcvo",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "A22W42IOS6E67G",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 1244,
+        "FbaDetetail": [
+          1217,
+          "1-9:11",
+          "10-12:27"
+        ],
+        "PlatformFee": 570,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-06-08",
+        "OnlineDays": 183,
+        "RatingsCount": 324,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            57,
+            "20261207"
+          ]
+        ],
+        "Rank": 24616,
+        "Ratings": 4.3,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "55.88,38.1,2.54"
+        ],
+        "Weight": 1973,
+        "ExtraSavings": null,
+        "VariationASINCount": 15,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 20852,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 80,
+        "ListingSalesVolumeOfMonth": 2223,
+        "ListingSalesOfDaily": 212720,
+        "ListingSalesOfMonth": 5910957,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Laundry Hamper with Wheels, 150L Rolling Laundry Basket with Bag & Handles",
+        "SubTitle": "Sturdy Metal Frame | Removable Bag | Large & Tall Dirty Clothes Hampers for Laundry Room, Bedroom, Dorm, Bathroom-Black",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71-67c-u1yL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DQNXHQDV",
+        "ParentAsin": "B0FX9WXKVT",
+        "Price": 2659,
+        "ListPrice": 2999,
+        "Coupon": 0,
+        "SalesPrice": 2659,
+        "Brand": "Olldide",
+        "BuyboxSeller": "Olldide",
+        "BuyboxSellerId": "A3PXTJQH9O754Z",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 948,
+        "FbaDetetail": [
+          850,
+          "1-9:32",
+          "10-12:98"
+        ],
+        "PlatformFee": 399,
+        "Profit": 1312,
+        "ProfitRate": 49.34,
+        "OnlineDate": "2025-02-01",
+        "OnlineDays": 676,
+        "RatingsCount": 1735,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            25,
+            "20261208"
+          ]
+        ],
+        "Rank": 9148,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.40,30.20,8.61"
+        ],
+        "Weight": 2722,
+        "ExtraSavings": null,
+        "VariationASINCount": 15,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 38089,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 48,
+        "ListingSalesVolumeOfMonth": 2210,
+        "ListingSalesOfDaily": 172752,
+        "ListingSalesOfMonth": 7953790,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Laundry Hamper with 2 Lids, 150L Laundry Basket，2 Compartments",
+        "SubTitle": "Laundry Sorters, Removable Liner Bags, Slate Gray and Light Bamboo, ROXANNE Collection ULCB523G01",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/716UyxmXjSL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DQV2F3TH",
+        "ParentAsin": "B0GYFQR7BD",
+        "Price": 3599,
+        "ListPrice": 3599,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1318,
+        "FbaDetetail": [
+          1255,
+          "1-9:25",
+          "10-12:63"
+        ],
+        "PlatformFee": 458,
+        "Profit": 1823,
+        "ProfitRate": 50.65,
+        "OnlineDate": "2025-05-12",
+        "OnlineDays": 576,
+        "RatingsCount": 218,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            49,
+            "20261208"
+          ]
+        ],
+        "Rank": 24941,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "54.00,39.50,5.99"
+        ],
+        "Weight": 2091,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 18191,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 2165,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 2595835,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "HIYAGON Kids Laundry Basket Baby Hamper for Nursery Storage Bin Organizer (Game)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71AgW7MkOlL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H94MP278",
+        "ParentAsin": "B07KF9RZ49",
+        "Price": 1199,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1199,
+        "Brand": "HIYAGON",
+        "BuyboxSeller": "HIYAGON",
+        "BuyboxSellerId": "A223MRFTUXW411",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 374,
+        "FbaDetetail": [
+          364,
+          "1-9:3",
+          "10-12:10"
+        ],
+        "PlatformFee": 180,
+        "Profit": 645,
+        "ProfitRate": 53.79,
+        "OnlineDate": "2026-08-16",
+        "OnlineDays": 115,
+        "RatingsCount": 15129,
+        "Category": [
+          "Baby",
+          "baby-products"
+        ],
+        "BsrCategory": [
+          [
+            "Storage Bins & Boxes",
+            "2425286011",
+            36,
+            "00010101"
+          ]
+        ],
+        "Rank": 2685,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "34.39,27.99,1.19"
+        ],
+        "Weight": 259,
+        "ExtraSavings": null,
+        "VariationASINCount": 20,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 53272,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 52,
+        "ListingSalesVolumeOfMonth": 2157,
+        "ListingSalesOfDaily": 135148,
+        "ListingSalesOfMonth": 5606043,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "45L Small Woven Laundry Basket Hamper with Handles, Blue Purple",
+        "SubTitle": "collapsible wicker hamper, storage for dirty clothes, toys, blankets, gifts, living room, bedroom, bathroom, 18''x14''x11''",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81Zna+zSlFL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0G1MNZ1CG",
+        "ParentAsin": "B0DPL6VFLW",
+        "Price": 2599,
+        "ListPrice": 2599,
+        "Coupon": 0,
+        "SalesPrice": 2599,
+        "Brand": "SunNewt",
+        "BuyboxSeller": "SunNewt",
+        "BuyboxSellerId": "A149Q56AJ5PG1L",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 838,
+        "FbaDetetail": [
+          770,
+          "1-9:22",
+          "10-12:68"
+        ],
+        "PlatformFee": 315,
+        "Profit": 1446,
+        "ProfitRate": 55.64,
+        "OnlineDate": "2025-11-24",
+        "OnlineDays": 380,
+        "RatingsCount": 663,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            34,
+            "20261208"
+          ]
+        ],
+        "Rank": 15829,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "35.20,23.19,9.80"
+        ],
+        "Weight": 1111,
+        "ExtraSavings": null,
+        "VariationASINCount": 75,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 24037,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 2156,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 2572108,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Large Plastic Laundry Hamper, White, Slim Rectangular, Ventilated, 63 Liter, Reinforced Handles, Clothes Basket for Bathroom, Dorm, and Closet",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71HR2McgyJL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H2QL9Y3C",
+        "ParentAsin": "B0H2QL9Y3C",
+        "Price": 1193,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1193,
+        "Brand": "Generic",
+        "BuyboxSeller": "deyshod-store",
+        "BuyboxSellerId": "A2DYKHKHIPR4BG",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 3285,
+        "FbaDetetail": [
+          2775,
+          "1-9:204",
+          "10-12:510"
+        ],
+        "PlatformFee": 179,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-05-25",
+        "OnlineDays": 198,
+        "RatingsCount": 169,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            32,
+            "20261207"
+          ]
+        ],
+        "Rank": 14492,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "60.96,50.8,33.32"
+        ],
+        "Weight": 907,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 11964,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 63,
+        "ListingSalesVolumeOfMonth": 2134,
+        "ListingSalesOfDaily": 113337,
+        "ListingSalesOfMonth": 3839066,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "KEEPJOY Over the Door Hanging Laundry Hamper Bag, Grey, 2 Pack",
+        "SubTitle": "20 x 30 Inch, 2 Types of Hooks, Space Saving for Small Spaces, Bathroom, Dorm & RV, Back of Door Clothes Hamper",
+        "Photo": "https://m.media-amazon.com/images/I/715tzrQm76L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B07MVQT2S2",
+        "ParentAsin": "B0B2RFBY9Z",
+        "Price": 1999,
+        "ListPrice": 2499,
+        "Coupon": 200,
+        "SalesPrice": 1799,
+        "Brand": "KEEPJOY",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "ANW5XWQ4DP03",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 502,
+        "FbaDetetail": [
+          489,
+          "1-9:4",
+          "10-12:13"
+        ],
+        "PlatformFee": 270,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2019-02-09",
+        "OnlineDays": 2859,
+        "RatingsCount": 8331,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Bags",
+            "3744371",
+            85,
+            "20261208"
+          ]
+        ],
+        "Rank": 15778,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "24.31,11.99,5.41"
+        ],
+        "Weight": 295,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 32609,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 50,
+        "ListingSalesVolumeOfMonth": 2087,
+        "ListingSalesOfDaily": 499950,
+        "ListingSalesOfMonth": 20867913,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Laundry Hamper with Shelf, Laundry Basket 4 Section, Laundry Sorter with Pull-Out Removable Large 4 Color Bags and Movable Wheels, Metal Frame, 4 x 15.87 Gallons (60L), Rustic Brown PF07XLN",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71uXnxIpAvL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D17T8Q32",
+        "ParentAsin": "B0D53TM7BK",
+        "Price": 9999,
+        "ListPrice": 10999,
+        "Coupon": 0,
+        "SalesPrice": 9999,
+        "Brand": "Herture",
+        "BuyboxSeller": "Herture Home",
+        "BuyboxSellerId": "A1EWVSPRJO5FWZ",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 2454,
+        "FbaDetetail": [
+          2129,
+          "1-9:130",
+          "10-12:325"
+        ],
+        "PlatformFee": 1500,
+        "Profit": 6045,
+        "ProfitRate": 60.46,
+        "OnlineDate": "2024-05-24",
+        "OnlineDays": 929,
+        "RatingsCount": 1431,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            44,
+            "20261208"
+          ]
+        ],
+        "Rank": 22484,
+        "Ratings": 4.5,
+        "SellerCount": 5,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "115.57,45.72,12.45"
+        ],
+        "Weight": 12474,
+        "ExtraSavings": null,
+        "VariationASINCount": 20,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 19175,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 40,
+        "ListingSalesVolumeOfMonth": 2074,
+        "ListingSalesOfDaily": 183960,
+        "ListingSalesOfMonth": 9538326,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Laundry Hamper with Lid, PE Rattan, 25 Gallons (95 L)",
+        "SubTitle": "Laundry Basket with Removable Liner, Storage Basket for Bedroom Living Room, Goose Yellow, ELIOTT Collection ULCB221YE01",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/819XfeJv1bL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GGPQJ6DD",
+        "ParentAsin": "B0GKFHX3GK",
+        "Price": 4599,
+        "ListPrice": 4599,
+        "Coupon": 0,
+        "SalesPrice": 4599,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1357,
+        "FbaDetetail": [
+          1239,
+          "1-9:47",
+          "10-12:118"
+        ],
+        "PlatformFee": 600,
+        "Profit": 2642,
+        "ProfitRate": 57.45,
+        "OnlineDate": "2026-01-15",
+        "OnlineDays": 327,
+        "RatingsCount": 406,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            65,
+            "20261208"
+          ]
+        ],
+        "Rank": 32495,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "64.01,41.91,8.89"
+        ],
+        "Weight": 3856,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 14800,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 47,
+        "ListingSalesVolumeOfMonth": 2042,
+        "ListingSalesOfDaily": 89253,
+        "ListingSalesOfMonth": 3877758,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "STORAGE MANIAC 2-Pack Laundry Hamper with Bamboo Handles, Black + White",
+        "SubTitle": "100L (26.4 Gal) Large Laundry Basket, Freestanding Waterproof Clothes Hamper for Laundry Room, Bedroom, Dorm, Laundromat",
+        "Photo": "https://m.media-amazon.com/images/I/81YhaLluQrL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FMDJF2BK",
+        "ParentAsin": "B0DYJGSBRJ",
+        "Price": 1899,
+        "ListPrice": 2499,
+        "Coupon": 0,
+        "SalesPrice": 1899,
+        "Brand": "STORAGE MANIAC",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "A1XZAS0CR6TAK",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": false,
+        "FbaFee": 911,
+        "FbaDetetail": [
+          815,
+          "1-9:31",
+          "10-12:96"
+        ],
+        "PlatformFee": 285,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2025-12-15",
+        "OnlineDays": 358,
+        "RatingsCount": 1419,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            70,
+            "20261208"
+          ]
+        ],
+        "Rank": 26436,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.39,24.69,10.80"
+        ],
+        "Weight": 907,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 31723,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 42,
+        "ListingSalesVolumeOfMonth": 1951,
+        "ListingSalesOfDaily": 159558,
+        "ListingSalesOfMonth": 7411849,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Laundry Hamper 3 Section, 120L Rolling Laundry Sorter with Wheels",
+        "SubTitle": "Removable Washable Liner Bags, Sturdy Steel Frame and Metal Handle, 3 Compartment Clothes Organizer for Laundry Sorting",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51fBLbXPM7L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FG2YHKZQ",
+        "ParentAsin": "B0GDY1ZWWD",
+        "Price": 3799,
+        "ListPrice": 3999,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "ELYKEN",
+        "BuyboxSeller": "Elyken",
+        "BuyboxSellerId": "A2WV9BTBM8UH9C",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 962,
+        "FbaDetetail": [
+          879,
+          "1-9:27",
+          "10-12:83"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2267,
+        "ProfitRate": 59.67,
+        "OnlineDate": "2025-08-18",
+        "OnlineDays": 478,
+        "RatingsCount": 272,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            59,
+            "20261208"
+          ]
+        ],
+        "Rank": 28479,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "36.20,33.20,8.10"
+        ],
+        "Weight": 3089,
+        "ExtraSavings": null,
+        "VariationASINCount": 7,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 11746,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 1942,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 1745858,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "ESSME Farm Laundry Basket,Canvas Waterproof Storage Bin, Girl Hamper,Gift Baskets(Farm)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71J1IU3HSdL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HJ88C3KH",
+        "ParentAsin": "B0GMXJDLH2",
+        "Price": 899,
+        "ListPrice": 999,
+        "Coupon": 0,
+        "SalesPrice": 899,
+        "Brand": "Essme",
+        "BuyboxSeller": "ESSME",
+        "BuyboxSellerId": "A1VSA9CZJU86BC",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 0,
+        "FbaDetetail": [
+          0,
+          "1-9:0",
+          "10-12:0"
+        ],
+        "PlatformFee": 135,
+        "Profit": 764,
+        "ProfitRate": 84.98,
+        "OnlineDate": "2026-10-22",
+        "OnlineDays": 48,
+        "RatingsCount": 1194,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            822,
+            "00010101"
+          ]
+        ],
+        "Rank": 23243,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": null,
+        "Weight": -1,
+        "ExtraSavings": null,
+        "VariationASINCount": 35,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 12199,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 52,
+        "ListingSalesVolumeOfMonth": 1886,
+        "ListingSalesOfDaily": 259948,
+        "ListingSalesOfMonth": 9428114,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Laundry Hamper with Lid, 160L Double Laundry Basket, Steel Frame",
+        "SubTitle": "Laundry Sorter, 22 x 15.9 x 27.6 inch, 2 Removable Liner Bags, for Bedroom, Cappuccino, BROSI Collection ULCB822L101",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71JjxYIubyL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H2H81F72",
+        "ParentAsin": "B0HJ57S79W",
+        "Price": 4999,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 4999,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1564,
+        "FbaDetetail": [
+          1445,
+          "1-9:48",
+          "10-12:119"
+        ],
+        "PlatformFee": 637,
+        "Profit": 2798,
+        "ProfitRate": 55.97,
+        "OnlineDate": "2026-05-22",
+        "OnlineDays": 201,
+        "RatingsCount": 70,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            44,
+            "20261208"
+          ]
+        ],
+        "Rank": 22588,
+        "Ratings": 4.4,
+        "SellerCount": 2,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "58.42,40.64,10.16"
+        ],
+        "Weight": 2880,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 7725,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 41,
+        "ListingSalesVolumeOfMonth": 1734,
+        "ListingSalesOfDaily": 57359,
+        "ListingSalesOfMonth": 2425866,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Odonata Slim Laundry Hamper Handles Collapsible Laundry Basket Thin Dirty Clothes Basket Narrow Laundry Bag Foldable Dirty Hamper 45L (Beige)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61lAPvs-dLL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09XKHLL1J",
+        "ParentAsin": "B09XKHWSBR",
+        "Price": 1399,
+        "ListPrice": 1699,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "Odonata",
+        "BuyboxSeller": "odonata",
+        "BuyboxSellerId": "A357CCFWGO696",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 666,
+        "FbaDetetail": [
+          624,
+          "1-9:14",
+          "10-12:42"
+        ],
+        "PlatformFee": 210,
+        "Profit": 523,
+        "ProfitRate": 37.38,
+        "OnlineDate": "2022-06-03",
+        "OnlineDays": 1650,
+        "RatingsCount": 2282,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            66,
+            "20261206"
+          ]
+        ],
+        "Rank": 31741,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.62,21.79,5.33"
+        ],
+        "Weight": 608,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 23817,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 18,
+        "ListingSalesVolumeOfMonth": 1728,
+        "ListingSalesOfDaily": 23382,
+        "ListingSalesOfMonth": 2244672,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "WOWBOX 2 Pack Laundry Baskets, Collapsible Dirty Clothes Laundry Hampers",
+        "SubTitle": "with Reinforced Handles, Waterproof Coating, 2 Pack for Clean & Dirty Clothes, for Bedroom, Bathroom, Dorm (75L Grey)",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/814RCVV1xnL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FP18QPGC",
+        "ParentAsin": "B0FX43DHG5",
+        "Price": 1299,
+        "ListPrice": 1499,
+        "Coupon": 0,
+        "SalesPrice": 1299,
+        "Brand": "WOWBOX",
+        "BuyboxSeller": "WOWBOX",
+        "BuyboxSellerId": "A1FWK44KQZU022",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 658,
+        "FbaDetetail": [
+          624,
+          "1-9:11",
+          "10-12:34"
+        ],
+        "PlatformFee": 195,
+        "Profit": 446,
+        "ProfitRate": 34.33,
+        "OnlineDate": "2025-10-16",
+        "OnlineDays": 419,
+        "RatingsCount": 817,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            117,
+            "20261208"
+          ]
+        ],
+        "Rank": 61569,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.19,32.51,2.90"
+        ],
+        "Weight": 930,
+        "ExtraSavings": null,
+        "VariationASINCount": 16,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 21409,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 31,
+        "ListingSalesVolumeOfMonth": 1680,
+        "ListingSalesOfDaily": 209126,
+        "ListingSalesOfMonth": 11333280,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sterilite Ultra Wheeled Hamper, Laundry Basket w/Flip-Top Lid, 3-Pack",
+        "SubTitle": "Plastic Rolling Clothes Storage Cart with Retractable Handle & Ventilated Holes for Home, Apartment or Dorm",
+        "Photo": "https://m.media-amazon.com/images/I/61o3oeSt7XL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B001RCUN6G",
+        "ParentAsin": "B0H2FH5C4L",
+        "Price": 6746,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 6746,
+        "Brand": "Sterilite",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 7234,
+        "FbaDetetail": [
+          6373,
+          "1-9:344",
+          "10-12:861"
+        ],
+        "PlatformFee": 1012,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2011-03-25",
+        "OnlineDays": 5738,
+        "RatingsCount": 9960,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            220,
+            "20261209"
+          ]
+        ],
+        "Rank": 41223,
+        "Ratings": 4.6,
+        "SellerCount": 7,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "91.08,53.75,35.56"
+        ],
+        "Weight": 2359,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 22314,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 39,
+        "ListingSalesVolumeOfMonth": 1640,
+        "ListingSalesOfDaily": 140361,
+        "ListingSalesOfMonth": 5902360,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Bamboo Laundry Hamper with Lid, 26.4-Gallons, with Handles",
+        "SubTitle": "Removable Machine Washable Basket, for Laundry Room, Bedroom, Bathroom, Natural Beige, RONEX Collection ULCB063N01",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81WUNxA52HL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0C1GNR83P",
+        "ParentAsin": "B0FHKV8Z8K",
+        "Price": 3599,
+        "ListPrice": 3999,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1401,
+        "FbaDetetail": [
+          1277,
+          "1-9:50",
+          "10-12:124"
+        ],
+        "PlatformFee": 600,
+        "Profit": 1598,
+        "ProfitRate": 44.4,
+        "OnlineDate": "2023-04-06",
+        "OnlineDays": 1343,
+        "RatingsCount": 2722,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            62,
+            "20261208"
+          ]
+        ],
+        "Rank": 30838,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "62.23,37.47,10.80"
+        ],
+        "Weight": 3289,
+        "ExtraSavings": null,
+        "VariationASINCount": 7,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 12893,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 1,
+        "ListingSalesVolumeOfMonth": 1638,
+        "ListingSalesOfDaily": 2999,
+        "ListingSalesOfMonth": 4912362,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Double Laundry Hamper, Large Clothes Hampers with Divider, Black ",
+        "SubTitle": "150L 2-Compartment, Removable Liner, Odor-Blocking Lid, Sturdy Iron Frame, Waterproof 600D Fabric, Bedroom,Laundry Room, Dorm",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/811SMW0keyL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FM7XPMBQ",
+        "ParentAsin": "B0H454V7PP",
+        "Price": 2999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2999,
+        "Brand": "Vexalora",
+        "BuyboxSeller": "Vexalora",
+        "BuyboxSellerId": "A2YJIPOIKVQR93",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 849,
+        "FbaDetetail": [
+          778,
+          "1-9:23",
+          "10-12:71"
+        ],
+        "PlatformFee": 450,
+        "Profit": 1700,
+        "ProfitRate": 56.69,
+        "OnlineDate": "2025-12-18",
+        "OnlineDays": 356,
+        "RatingsCount": 629,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            48,
+            "20261203"
+          ]
+        ],
+        "Rank": 23809,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "35.79,30.91,7.59"
+        ],
+        "Weight": 1751,
+        "ExtraSavings": null,
+        "VariationASINCount": 24,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10051,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 23,
+        "ListingSalesVolumeOfMonth": 1628,
+        "ListingSalesOfDaily": 82777,
+        "ListingSalesOfMonth": 5859172,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "STORAGE MANIAC Rolling Laundry Hamper with Wheels 3-Section Laundry Sorter Rolling Laundrys Basket on Wheels with Removable Bag Clothes Hamper Laundrys Organizer Cart Bathroom Bedroom 120L Beige",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81zRQZ2nHtL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F4XMG7MV",
+        "ParentAsin": "B0DPQ6HFQJ",
+        "Price": 3599,
+        "ListPrice": 4299,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "STORAGE MANIAC",
+        "BuyboxSeller": "esimple",
+        "BuyboxSellerId": "A1XZAS0CR6TAK",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 992,
+        "FbaDetetail": [
+          895,
+          "1-9:32",
+          "10-12:97"
+        ],
+        "PlatformFee": 540,
+        "Profit": 2067,
+        "ProfitRate": 57.43,
+        "OnlineDate": "2025-07-25",
+        "OnlineDays": 502,
+        "RatingsCount": 433,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            107,
+            "20261208"
+          ]
+        ],
+        "Rank": 56720,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.20,29.21,8.89"
+        ],
+        "Weight": 3329,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 14922,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 33,
+        "ListingSalesVolumeOfMonth": 1628,
+        "ListingSalesOfDaily": 53427,
+        "ListingSalesOfMonth": 2635732,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Slim Laundry Hamper with Lid, Narrow Laundry Basket, 75L Black",
+        "SubTitle": "Dirty Clothes Hampers for Laundry with Handle, Skinny Laundry Bin for Laundry Room, Dorm, Bedroom and Bathroom",
+        "Photo": "https://m.media-amazon.com/images/I/81oa+0H8csL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DQW85LRC",
+        "ParentAsin": "B0DZBH2PLC",
+        "Price": 1619,
+        "ListPrice": 1799,
+        "Coupon": 0,
+        "SalesPrice": 1619,
+        "Brand": "Vincona",
+        "BuyboxSeller": "Vincona",
+        "BuyboxSellerId": "AQFM0IH0338CE",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 664,
+        "FbaDetetail": [
+          624,
+          "1-9:13",
+          "10-12:40"
+        ],
+        "PlatformFee": 270,
+        "Profit": 685,
+        "ProfitRate": 42.31,
+        "OnlineDate": "2025-02-27",
+        "OnlineDays": 650,
+        "RatingsCount": 575,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            86,
+            "20261206"
+          ]
+        ],
+        "Rank": 41386,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.69,26.01,4.19"
+        ],
+        "Weight": 962,
+        "ExtraSavings": null,
+        "VariationASINCount": 13,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10118,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 45,
+        "ListingSalesVolumeOfMonth": 1605,
+        "ListingSalesOfDaily": 133605,
+        "ListingSalesOfMonth": 4765245,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "STORAGE MANIAC Collapsible Laundry Cart with Wheels 31.5'H Rolling Laundry Hamper Clothes Basket with Wheels, Canvas Liner Sturdy Steel Frame Folding for Small Narrow Space Easy Storage, Beige",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/610jZg2VnAL._AC_SL1254_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F37QGY69",
+        "ParentAsin": "B0FGY3158D",
+        "Price": 2969,
+        "ListPrice": 3299,
+        "Coupon": 0,
+        "SalesPrice": 2969,
+        "Brand": "STORAGE MANIAC",
+        "BuyboxSeller": "esimple",
+        "BuyboxSellerId": "A1XZAS0CR6TAK",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 918,
+        "FbaDetetail": [
+          842,
+          "1-9:25",
+          "10-12:76"
+        ],
+        "PlatformFee": 445,
+        "Profit": 1606,
+        "ProfitRate": 54.09,
+        "OnlineDate": "2025-07-07",
+        "OnlineDays": 520,
+        "RatingsCount": 633,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            60,
+            "20261208"
+          ]
+        ],
+        "Rank": 29546,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.90,34.19,6.60"
+        ],
+        "Weight": 2631,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 16387,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 46,
+        "ListingSalesVolumeOfMonth": 1603,
+        "ListingSalesOfDaily": 165554,
+        "ListingSalesOfMonth": 5769197,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "185L Laundry Hamper 3 Section with Lid & Removable Bags",
+        "SubTitle": "Collapsible laundry basket organizer for laundry room, bedroom & dorm with 3 removable washing bags",
+        "Photo": "https://m.media-amazon.com/images/I/81Rr2BheU3L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GSGCR69G",
+        "ParentAsin": "B0GSFRXHXQ",
+        "Price": 3599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "MECINFUL",
+        "BuyboxSeller": "MECINFUL HOME",
+        "BuyboxSellerId": "AHM4BIYRGEKDN",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 859,
+        "FbaDetetail": [
+          826,
+          "1-9:33",
+          "10-12:103"
+        ],
+        "PlatformFee": 540,
+        "Profit": 2200,
+        "ProfitRate": 61.13,
+        "OnlineDate": "2026-05-11",
+        "OnlineDays": 212,
+        "RatingsCount": 327,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            734,
+            "20261209"
+          ]
+        ],
+        "Rank": 21141,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.61,34.39,8.10"
+        ],
+        "Weight": 2250,
+        "ExtraSavings": null,
+        "VariationASINCount": 24,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 9019,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 35,
+        "ListingSalesVolumeOfMonth": 1547,
+        "ListingSalesOfDaily": 118965,
+        "ListingSalesOfMonth": 5258253,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Laundry Hamper, Collapsible, 23.8 Gal. (90L)",
+        "SubTitle": "Laundry Basket, Clothes Hamper, Gray and Black, STOUT Collection ULCB190G01",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81QQAlyM1fL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09R6P952N",
+        "ParentAsin": "B0D8PX8Q3W",
+        "Price": 3399,
+        "ListPrice": 3399,
+        "Coupon": 0,
+        "SalesPrice": 3399,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1255,
+        "FbaDetetail": [
+          1163,
+          "1-9:37",
+          "10-12:92"
+        ],
+        "PlatformFee": 510,
+        "Profit": 1634,
+        "ProfitRate": 48.07,
+        "OnlineDate": "2022-01-28",
+        "OnlineDays": 1776,
+        "RatingsCount": 2267,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            74,
+            "20261208"
+          ]
+        ],
+        "Rank": 38130,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "62.00,50.01,5.99"
+        ],
+        "Weight": 3878,
+        "ExtraSavings": null,
+        "VariationASINCount": 13,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 18362,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 36,
+        "ListingSalesVolumeOfMonth": 1499,
+        "ListingSalesOfDaily": 136764,
+        "ListingSalesOfMonth": 5694701,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Mind Reader 40L Slim Plastic Hamper with Lid, Wicker Design, White",
+        "SubTitle": "40L plastic hamper with wicker-style design, ventilated sides, attached lid, and handles; tapered shape saves floor space",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81YrLgdPp1L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B081TTLGBB",
+        "ParentAsin": "B0FNDSCCKK",
+        "Price": 3799,
+        "ListPrice": 3799,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "Mind Reader",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 2391,
+        "FbaDetetail": [
+          2037,
+          "1-9:142",
+          "10-12:354"
+        ],
+        "PlatformFee": 570,
+        "Profit": 838,
+        "ProfitRate": 22.06,
+        "OnlineDate": "2019-12-03",
+        "OnlineDays": 2563,
+        "RatingsCount": 7179,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            73,
+            "20261204"
+          ]
+        ],
+        "Rank": 31492,
+        "Ratings": 4.6,
+        "SellerCount": 4,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "59.94,45.72,26.16"
+        ],
+        "Weight": 1656,
+        "ExtraSavings": null,
+        "VariationASINCount": 13,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 25011,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 48,
+        "ListingSalesVolumeOfMonth": 1402,
+        "ListingSalesOfDaily": 43152,
+        "ListingSalesOfMonth": 1260398,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Baby Laundry Basket Baby Nursery Hamper Kids Laundry Basket Toy Storage Bin for Boys Room Decor Gift Baskets for Bedroom Bathroom(Pink Bowknot)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/6132bqHFJDL._AC_SL1479_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H5THKDVQ",
+        "ParentAsin": "B0F1ND659Q",
+        "Price": 899,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 899,
+        "Brand": "TIBAOLOVER",
+        "BuyboxSeller": "songsongstore",
+        "BuyboxSellerId": "AM2S1ZLGXKLND",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 299,
+        "FbaDetetail": [
+          287,
+          "1-9:4",
+          "10-12:12"
+        ],
+        "PlatformFee": 135,
+        "Profit": 465,
+        "ProfitRate": 51.72,
+        "OnlineDate": "2026-08-17",
+        "OnlineDays": 114,
+        "RatingsCount": 674,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            69,
+            "20261209"
+          ]
+        ],
+        "Rank": 26236,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "31.60,27.61,1.60"
+        ],
+        "Weight": 259,
+        "ExtraSavings": null,
+        "VariationASINCount": 35,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 13506,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 47,
+        "ListingSalesVolumeOfMonth": 1391,
+        "ListingSalesOfDaily": 164453,
+        "ListingSalesOfMonth": 4867109,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Mind Reader 60L Slim Laundry Hamper with Lid, Geometric Cutouts, White",
+        "SubTitle": "Geometric cutouts promote airflow; built-in handles ease carrying, while the slim tapered shape fits narrow spaces",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71hHTz0CN6L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B089WGNFH1",
+        "ParentAsin": "B0G9B9XMG4",
+        "Price": 3499,
+        "ListPrice": 3499,
+        "Coupon": 0,
+        "SalesPrice": 3499,
+        "Brand": "Mind Reader",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 2976,
+        "FbaDetetail": [
+          2586,
+          "1-9:156",
+          "10-12:390"
+        ],
+        "PlatformFee": 525,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2020-06-12",
+        "OnlineDays": 2371,
+        "RatingsCount": 5445,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            54,
+            "20261207"
+          ]
+        ],
+        "Rank": 27658,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "60.60,42.01,30.99"
+        ],
+        "Weight": 1411,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 19419,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 47,
+        "ListingSalesVolumeOfMonth": 1373,
+        "ListingSalesOfDaily": 61053,
+        "ListingSalesOfMonth": 1783527,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "MAIZMZ Kids Hamper Storage Basket Nursery Bins Baby Gift Toy Organizer Box Laundry Basket Large Canvas Collapsible Chest for Home/Dorm/Kitchen/Pet/Closet/Shelf/Room Decor(Dinosaur)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/819xGq3lK0L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B08819N1B5",
+        "ParentAsin": "B0G4R7HDS4",
+        "Price": 1299,
+        "ListPrice": 1499,
+        "Coupon": 0,
+        "SalesPrice": 1299,
+        "Brand": "MAIZMZ",
+        "BuyboxSeller": "MAIZMZ",
+        "BuyboxSellerId": "A3USAMW87Y3MHV",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 688,
+        "FbaDetetail": [
+          644,
+          "1-9:14",
+          "10-12:44"
+        ],
+        "PlatformFee": 195,
+        "Profit": 416,
+        "ProfitRate": 32.02,
+        "OnlineDate": "2020-07-21",
+        "OnlineDays": 2332,
+        "RatingsCount": 3279,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            54,
+            "20261208"
+          ]
+        ],
+        "Rank": 26286,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.13,33.81,3.58"
+        ],
+        "Weight": 358,
+        "ExtraSavings": null,
+        "VariationASINCount": 39,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 16427,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 22,
+        "ListingSalesVolumeOfMonth": 1362,
+        "ListingSalesOfDaily": 62678,
+        "ListingSalesOfMonth": 3880338,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SOLEDI Luxury Double Laundry Hamper with Lid and Removable Bags, 38.3 Gal Large Laundry Bin, Laundry Basket 2 Sections, Collapsible Clothes Hamper for Bedroom, Laundry Room, Bathroom, Off-white",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71NIJSMfEXL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BL3G9MFL",
+        "ParentAsin": "B0C4PSB1FB",
+        "Price": 2999,
+        "ListPrice": 3398,
+        "Coupon": 150,
+        "SalesPrice": 2849,
+        "Brand": "SOLEDI",
+        "BuyboxSeller": "SOLEDI Home Storage",
+        "BuyboxSellerId": "A1Z0G88X3A3LU9",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 853,
+        "FbaDetetail": [
+          783,
+          "1-9:23",
+          "10-12:70"
+        ],
+        "PlatformFee": 450,
+        "Profit": 1546,
+        "ProfitRate": 54.26,
+        "OnlineDate": "2022-12-27",
+        "OnlineDays": 1443,
+        "RatingsCount": 3540,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            134,
+            "20261208"
+          ]
+        ],
+        "Rank": 48893,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.70,30.71,6.81"
+        ],
+        "Weight": 1792,
+        "ExtraSavings": null,
+        "VariationASINCount": 13,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 23631,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 41,
+        "ListingSalesVolumeOfMonth": 1359,
+        "ListingSalesOfDaily": 286959,
+        "ListingSalesOfMonth": 9511641,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Laundry Hamper with 3 Removable Liner Bags, 132L Laundry Sorter with Lid",
+        "SubTitle": "Raised Feet; Side Carry Handles; Handwoven PP Rattan; Rust-Resistant Iron Frame; Decorative Woven Design",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/910U8tlXfSL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09HYZRZM6",
+        "ParentAsin": "B0HLG76J3Z",
+        "Price": 6999,
+        "ListPrice": 6999,
+        "Coupon": 0,
+        "SalesPrice": 6999,
+        "Brand": "Hermina",
+        "BuyboxSeller": "Hermina Store",
+        "BuyboxSellerId": "A14J7WCWEGX7J2",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1762,
+        "FbaDetetail": [
+          1597,
+          "1-9:66",
+          "10-12:165"
+        ],
+        "PlatformFee": 945,
+        "Profit": 4292,
+        "ProfitRate": 61.32,
+        "OnlineDate": "2021-10-27",
+        "OnlineDays": 1869,
+        "RatingsCount": 3042,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            67,
+            "20261208"
+          ]
+        ],
+        "Rank": 32968,
+        "Ratings": 4.7,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "69.60,68.40,7.01"
+        ],
+        "Weight": 5098,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 18169,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 26,
+        "ListingSalesVolumeOfMonth": 1353,
+        "ListingSalesOfDaily": 57174,
+        "ListingSalesOfMonth": 2975247,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Foluck Slim Laundry Hamper, 60L Waterproof Narrow Laundry Basket with Lid and Removable Bag, Collapsible Tall Clothes Hamper with Bamboo Handles for Clothes Toys in Dorm Bedroom Bathroom, Black",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81y94Z0MjLL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CMCQJ1JF",
+        "ParentAsin": "B0FNCQ51L4",
+        "Price": 2199,
+        "ListPrice": 2999,
+        "Coupon": 0,
+        "SalesPrice": 2199,
+        "Brand": "Foluck",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "AN2OCV9LASAFV",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": false,
+        "FbaFee": 925,
+        "FbaDetetail": [
+          835,
+          "1-9:29",
+          "10-12:90"
+        ],
+        "PlatformFee": 330,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2023-12-29",
+        "OnlineDays": 1075,
+        "RatingsCount": 1462,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            84,
+            "20261208"
+          ]
+        ],
+        "Rank": 39707,
+        "Ratings": 4.3,
+        "SellerCount": 2,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "40.59,34.29,7.59"
+        ],
+        "Weight": 1211,
+        "ExtraSavings": null,
+        "VariationASINCount": 9,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 17447,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 32,
+        "ListingSalesVolumeOfMonth": 1335,
+        "ListingSalesOfDaily": 69856,
+        "ListingSalesOfMonth": 2914305,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "75L Rolling Laundry Basket with Wheels Removable Wash Bag, Pink",
+        "SubTitle": "Laundry hamper for dirty clothes dorm essentials. Pink room Decor for girls kids fit living room nursery room college dorm",
+        "Photo": "https://m.media-amazon.com/images/I/714ztgSVoJL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D3G89CZ2",
+        "ParentAsin": "B0DB7QRBL1",
+        "Price": 2599,
+        "ListPrice": 0,
+        "Coupon": 416,
+        "SalesPrice": 2183,
+        "Brand": "CHICVITA",
+        "BuyboxSeller": "ChicVita",
+        "BuyboxSellerId": "A26NHNWMCUQTJM",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 854,
+        "FbaDetetail": [
+          778,
+          "1-9:25",
+          "10-12:76"
+        ],
+        "PlatformFee": 327,
+        "Profit": 1002,
+        "ProfitRate": 45.9,
+        "OnlineDate": "2024-07-02",
+        "OnlineDays": 890,
+        "RatingsCount": 1074,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            71,
+            "20261206"
+          ]
+        ],
+        "Rank": 31941,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.60,30.40,6.91"
+        ],
+        "Weight": 1279,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 17714,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 30,
+        "ListingSalesVolumeOfMonth": 1316,
+        "ListingSalesOfDaily": 113970,
+        "ListingSalesOfMonth": 4999484,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Hampers for Laundry Basket with Lid, 160L Large Laundry Hamper 3 Section",
+        "SubTitle": "Dirty Clothes Hamper Separator with 3 Removable Bags & 5 Labels, Divided Laundry Organizer for Bedroom, Laundry Room, Gray",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81u4C6DD8bL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BQN6SYFQ",
+        "ParentAsin": "B0DMNM3LXT",
+        "Price": 3799,
+        "ListPrice": 4199,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "Bathola",
+        "BuyboxSeller": "Bathola-US",
+        "BuyboxSellerId": "AFTBJTGWGSMT2",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1262,
+        "FbaDetetail": [
+          1217,
+          "1-9:18",
+          "10-12:45"
+        ],
+        "PlatformFee": 570,
+        "Profit": 1967,
+        "ProfitRate": 51.78,
+        "OnlineDate": "2023-03-15",
+        "OnlineDays": 1365,
+        "RatingsCount": 2219,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            310,
+            "20261208"
+          ]
+        ],
+        "Rank": 40118,
+        "Ratings": 4.3,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "57.15,37.54,4.27"
+        ],
+        "Weight": 2005,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 21545,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 12,
+        "ListingSalesVolumeOfMonth": 1304,
+        "ListingSalesOfDaily": 47976,
+        "ListingSalesOfMonth": 5213392,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "ActiveJoy – Basketball Laundry Hamper – Wooden Backboard & Mesh Hoop Laundry Basket – Over Door Hanging Organizer for Kids - White Oak",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81tyuNV-TOL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FNBNNK41",
+        "ParentAsin": "B0H37VXQT6",
+        "Price": 3998,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3998,
+        "Brand": "Activejoy by blissbolt",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "AHZ1AJNY10TY2",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": false,
+        "FbaFee": 901,
+        "FbaDetetail": [
+          818,
+          "1-9:27",
+          "10-12:83"
+        ],
+        "PlatformFee": 30,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2025-09-19",
+        "OnlineDays": 445,
+        "RatingsCount": 88,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            59,
+            "20261203"
+          ]
+        ],
+        "Rank": 96661,
+        "Ratings": 4.1,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "45.69,29.69,7.19"
+        ],
+        "Weight": 2037,
+        "ExtraSavings": null,
+        "VariationASINCount": 1,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5056,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 19,
+        "ListingSalesVolumeOfMonth": 1298,
+        "ListingSalesOfDaily": 94981,
+        "ListingSalesOfMonth": 6488702,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS Laundry Basket with Wheels, 2-Section, 37.0 Gallons (140 L)",
+        "SubTitle": "Rolling Laundry Hamper, Removable Liner, Steel Frame with Handle, 27.2 x 15.4 x 31.9 Inches, STEVIE Collection URLS004W01",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71U5Dj+ZX9L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CKW51N8G",
+        "ParentAsin": "B0H3TKYP6B",
+        "Price": 4999,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 4999,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1292,
+        "FbaDetetail": [
+          1071,
+          "1-9:72",
+          "10-12:221"
+        ],
+        "PlatformFee": 600,
+        "Profit": 3107,
+        "ProfitRate": 62.15,
+        "OnlineDate": "2024-02-03",
+        "OnlineDays": 1040,
+        "RatingsCount": 1433,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            99,
+            "20261208"
+          ]
+        ],
+        "Rank": 51333,
+        "Ratings": 4.6,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "42.90,33.20,18.29"
+        ],
+        "Weight": 5879,
+        "ExtraSavings": null,
+        "VariationASINCount": 15,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 13761,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 20,
+        "ListingSalesVolumeOfMonth": 1293,
+        "ListingSalesOfDaily": 45860,
+        "ListingSalesOfMonth": 2964849,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SONGMICS 160L Laundry Hamper, 4-Compartment Laundry Sorter with Lid ",
+        "SubTitle": "Laundry Basket, Labels, Removable Liner Bags, for Bedroom, Ink Black, TINA Collection URLH013B01",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/61FfLpIJoKL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DWMJ3V6V",
+        "ParentAsin": "B0FVFK69XD",
+        "Price": 2293,
+        "ListPrice": 2999,
+        "Coupon": 0,
+        "SalesPrice": 2293,
+        "Brand": "SONGMICS",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 891,
+        "FbaDetetail": [
+          802,
+          "1-9:29",
+          "10-12:89"
+        ],
+        "PlatformFee": 344,
+        "Profit": 1058,
+        "ProfitRate": 46.14,
+        "OnlineDate": "2025-06-20",
+        "OnlineDays": 537,
+        "RatingsCount": 500,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            91,
+            "20261203"
+          ]
+        ],
+        "Rank": 54099,
+        "Ratings": 4.1,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "35.71,33.40,8.79"
+        ],
+        "Weight": 1710,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10393,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 53,
+        "ListingSalesVolumeOfMonth": 1290,
+        "ListingSalesOfDaily": 90047,
+        "ListingSalesOfMonth": 2191710,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "HomeHacks 106L Laundry Basket with Lid & Removable Laundry Bag, Beige",
+        "SubTitle": "Foldable Laundry Hamper with Waterproof Lining, Reinforced Handles & Frame, Dirty Clothes Basket for Bathroom Bedroom Dorm",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81tq4sZdr5L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HGFNMTSN",
+        "ParentAsin": "B0HQ62JKLW",
+        "Price": 1699,
+        "ListPrice": 2499,
+        "Coupon": 0,
+        "SalesPrice": 1699,
+        "Brand": "HomeHacks",
+        "BuyboxSeller": "HomeHacks Store",
+        "BuyboxSellerId": "ARAFXAPCUE0R2",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 709,
+        "FbaDetetail": [
+          661,
+          "1-9:16",
+          "10-12:48"
+        ],
+        "PlatformFee": 300,
+        "Profit": 690,
+        "ProfitRate": 40.61,
+        "OnlineDate": "2026-10-20",
+        "OnlineDays": 50,
+        "RatingsCount": 30,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            47,
+            "20261208"
+          ]
+        ],
+        "Rank": 21666,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.69,33.10,3.91"
+        ],
+        "Weight": 1170,
+        "ExtraSavings": null,
+        "VariationASINCount": 24,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2161,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 32,
+        "ListingSalesVolumeOfMonth": 1283,
+        "ListingSalesOfDaily": 22368,
+        "ListingSalesOfMonth": 896817,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "80L Waterproof Laundry Hamper in Family Leather Handle Laundry Basket in Dormitory Collapsible Laundry Bag in Nursery (91-Satisfied laundry hampers)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81x9hJpjzFL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FC329Z7L",
+        "ParentAsin": "B0FC2JS4XP",
+        "Price": 699,
+        "ListPrice": 799,
+        "Coupon": 0,
+        "SalesPrice": 699,
+        "Brand": "TeLUVHome",
+        "BuyboxSeller": "HomeStorages",
+        "BuyboxSellerId": "A3QC8ELTL5TUML",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 299,
+        "FbaDetetail": [
+          287,
+          "1-9:4",
+          "10-12:12"
+        ],
+        "PlatformFee": 89,
+        "Profit": 311,
+        "ProfitRate": 44.49,
+        "OnlineDate": "2025-06-08",
+        "OnlineDays": 549,
+        "RatingsCount": 852,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            110,
+            "20261207"
+          ]
+        ],
+        "Rank": 37330,
+        "Ratings": 4.3,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "32.59,26.90,1.60"
+        ],
+        "Weight": 259,
+        "ExtraSavings": null,
+        "VariationASINCount": 23,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 14086,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 21,
+        "ListingSalesVolumeOfMonth": 1268,
+        "ListingSalesOfDaily": 75579,
+        "ListingSalesOfMonth": 4563532,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Laundry Hamper, 22.5-Gallon/85 L Tall Laundry Basket with 2-Leather Handles, Large Clothes Hampers for Laundry, Cotton Rope Handwoven Laundry Baskets for Blankets, Bedroom, Living Room, Nursery",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91J6vTwC5zL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GYJDHW6G",
+        "ParentAsin": "B0HQFWVPW4",
+        "Price": 3599,
+        "ListPrice": 3599,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "Aratec",
+        "BuyboxSeller": "ARATEC HOME US",
+        "BuyboxSellerId": "A2OO8EK7O0IKT8",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 0,
+        "FbaDetetail": [
+          0,
+          "1-9:0",
+          "10-12:0"
+        ],
+        "PlatformFee": 555,
+        "Profit": 3044,
+        "ProfitRate": 84.58,
+        "OnlineDate": "2026-08-04",
+        "OnlineDays": 127,
+        "RatingsCount": 92,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            96,
+            "20261208"
+          ]
+        ],
+        "Rank": 47195,
+        "Ratings": 4.7,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": null,
+        "Weight": -1,
+        "ExtraSavings": null,
+        "VariationASINCount": 77,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4039,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 30,
+        "ListingSalesVolumeOfMonth": 1239,
+        "ListingSalesOfDaily": 80970,
+        "ListingSalesOfMonth": 3344061,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "OIAHOMY 80L Laundry Basket Laundry Hamper Nursery Hamper Brown&White",
+        "SubTitle": "Tall Dirty Clothes Hamper with Handle,Blanket Basket,Decorative Basket for Living Room,Storage Basket,Toy Storage",
+        "Photo": "https://m.media-amazon.com/images/I/81+rLTYn-UL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F2HQDDYW",
+        "ParentAsin": "B0BNN2H65V",
+        "Price": 2699,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2699,
+        "Brand": "OIAHOMY",
+        "BuyboxSeller": "Estherelectron",
+        "BuyboxSellerId": "ADJJ7QUZMY9NH",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 891,
+        "FbaDetetail": [
+          802,
+          "1-9:29",
+          "10-12:89"
+        ],
+        "PlatformFee": 405,
+        "Profit": 1403,
+        "ProfitRate": 51.98,
+        "OnlineDate": "2025-05-24",
+        "OnlineDays": 563,
+        "RatingsCount": 5325,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Baskets",
+            "3744381",
+            585,
+            "20261209"
+          ]
+        ],
+        "Rank": 43439,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "36.50,22.91,12.50"
+        ],
+        "Weight": 2009,
+        "ExtraSavings": null,
+        "VariationASINCount": 15,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 18460,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 1212,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 1937988,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Over the Door Hanging Laundry Hamper, XL Hamper Bag 35x22 In, Grey",
+        "SubTitle": "35x22 Inch Large Capacity, Zipper Bottom, 600D Waterproof Oxford, 4 Hooks for Door & Wall, Bathroom, Bedroom, Dorm & RV Use",
+        "Photo": "https://m.media-amazon.com/images/I/71hu2RiqiuL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B08JPW45M5",
+        "ParentAsin": "B08L8M5B1C",
+        "Price": 1599,
+        "ListPrice": 1599,
+        "Coupon": 0,
+        "SalesPrice": 1599,
+        "Brand": "SAVERHO",
+        "BuyboxSeller": "SAVERHO",
+        "BuyboxSellerId": "A301KGZ26WB6YZ",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 454,
+        "FbaDetetail": [
+          443,
+          "1-9:4",
+          "10-12:11"
+        ],
+        "PlatformFee": 240,
+        "Profit": 905,
+        "ProfitRate": 56.6,
+        "OnlineDate": "2020-12-02",
+        "OnlineDays": 2198,
+        "RatingsCount": 1456,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            72,
+            "20261208"
+          ]
+        ],
+        "Rank": 35813,
+        "Ratings": 4.6,
+        "SellerCount": 5,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "24.10,11.81,4.60"
+        ],
+        "Weight": 281,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 11755,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 1204,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 4573996,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "STO STO 2 Section Laundry Hamper with Lid, 140L Steel-Frame Double Laundry Hamper with Removable Washable Liner, Breathable Large Laundry Basket for Bedroom, Bathroom, Laundry Room, Dorm, Closet",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/81KdkNzjkUL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0G6DC2B67",
+        "ParentAsin": "B0GR4FMPQD",
+        "Price": 3799,
+        "ListPrice": 3799,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "STO STO",
+        "BuyboxSeller": "Ustorage",
+        "BuyboxSellerId": "A200ZQ9CSXFRFU",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 979,
+        "FbaDetetail": [
+          885,
+          "1-9:31",
+          "10-12:94"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2250,
+        "ProfitRate": 59.23,
+        "OnlineDate": "2026-02-25",
+        "OnlineDays": 287,
+        "RatingsCount": 151,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            70,
+            "20261208"
+          ]
+        ],
+        "Rank": 34806,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "37.80,34.59,8.51"
+        ],
+        "Weight": 2740,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8622,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 1184,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 2366816,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Collapsible Laundry Basket 42L Foldable Pop-Up Clothes Hamper for Dorm",
+        "SubTitle": "Plastic Pop Up Laundry Hamper with Handle Saving Portable Dirty Clothes Basket Organizer Container for Washing & Storage",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/614ooI0+jmL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FGXK98K9",
+        "ParentAsin": "B0FGXJFYR6",
+        "Price": 1999,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1999,
+        "Brand": "ALYSTER",
+        "BuyboxSeller": "Alyster Stores",
+        "BuyboxSellerId": "AOJDBM6D6CBPB",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 945,
+        "FbaDetetail": [
+          834,
+          "1-9:36",
+          "10-12:111"
+        ],
+        "PlatformFee": 300,
+        "Profit": 754,
+        "ProfitRate": 37.72,
+        "OnlineDate": "2025-07-13",
+        "OnlineDays": 514,
+        "RatingsCount": 239,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            68,
+            "20261208"
+          ]
+        ],
+        "Rank": 35204,
+        "Ratings": 4.3,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "43.00,33.78,8.99"
+        ],
+        "Weight": 830,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8315,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 28,
+        "ListingSalesVolumeOfMonth": 1178,
+        "ListingSalesOfDaily": 103572,
+        "ListingSalesOfMonth": 4357422,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "DOKEHOM 160L Double Laundry Basket Hamper with Lid & Removable Bags, Grey",
+        "SubTitle": "Extra large 2-section collapsible clothes hamper, foldable laundry sorter bin with mesh inserts. Ideal for family use",
+        "Photo": "https://m.media-amazon.com/images/I/81XsMBThaCL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0G6F1T16P",
+        "ParentAsin": "B0GFTLY2Z5",
+        "Price": 3699,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 3699,
+        "Brand": "DOKEHOM",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "A20H8QXR6TI2SB",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 888,
+        "FbaDetetail": [
+          810,
+          "1-9:25",
+          "10-12:78"
+        ],
+        "PlatformFee": 555,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-01-15",
+        "OnlineDays": 328,
+        "RatingsCount": 592,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            83,
+            "20261207"
+          ]
+        ],
+        "Rank": 38990,
+        "Ratings": 4.2,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.80,31.60,7.29"
+        ],
+        "Weight": 2000,
+        "ExtraSavings": null,
+        "VariationASINCount": 13,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8030,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 15,
+        "ListingSalesVolumeOfMonth": 1164,
+        "ListingSalesOfDaily": 20985,
+        "ListingSalesOfMonth": 1628436,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "3 Pack Small Plastic Basket, Storage Bin Baskets for Organizing, Pantry Organizer Household Wicker Storage for Laundry Room, Bedrooms, Kitchens, Cabinets, Countertops, Dark Gray",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81KSI4xG8dL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CM6D8G43",
+        "ParentAsin": "B0CWZP55GH",
+        "Price": 1399,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "FUCDTEFC",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "A2X455CSLTF5Z4",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 478,
+        "FbaDetetail": [
+          464,
+          "1-9:5",
+          "10-12:14"
+        ],
+        "PlatformFee": 210,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2023-12-27",
+        "OnlineDays": 1077,
+        "RatingsCount": 692,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shelf Baskets",
+            "3744621",
+            108,
+            "20261207"
+          ]
+        ],
+        "Rank": 80697,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "19.81,13.79,5.99"
+        ],
+        "Weight": 259,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 15856,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 20,
+        "ListingSalesVolumeOfMonth": 1150,
+        "ListingSalesOfDaily": 69980,
+        "ListingSalesOfMonth": 4023850,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Seville Classics 2-Pack Handwoven Water Hyacinth Storage Cube Baskets",
+        "SubTitle": "Handwoven water hyacinth baskets with steel frames, handles, collapsible design, and easy carrying handles",
+        "Photo": "https://m.media-amazon.com/images/I/81i9jLwHN5L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B00C78TRG6",
+        "ParentAsin": "B0DCRGQN78",
+        "Price": 3499,
+        "ListPrice": 3499,
+        "Coupon": 0,
+        "SalesPrice": 3499,
+        "Brand": "Seville Classics",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1213,
+        "FbaDetetail": [
+          1017,
+          "1-9:64",
+          "10-12:195"
+        ],
+        "PlatformFee": 525,
+        "Profit": 1761,
+        "ProfitRate": 50.33,
+        "OnlineDate": "2013-08-02",
+        "OnlineDays": 4877,
+        "RatingsCount": 2669,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Shelf Baskets",
+            "3744621",
+            77,
+            "20261208"
+          ]
+        ],
+        "Rank": 57185,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "33.71,33.71,20.29"
+        ],
+        "Weight": 1361,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10207,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 1150,
+        "ListingSalesOfDaily": 55986,
+        "ListingSalesOfMonth": 4598850,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "3-Tier Vertical Rolling Laundry Hamper, Removable Bags, Black Mesh",
+        "SubTitle": "120L Capacity, Space-Saving Vertical Design, Rust-Resistant Steel Frame, Lockable Wheels, Ideal for Apartments & Small Spaces",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71+fINhkuNL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FH69W7MP",
+        "ParentAsin": "B0FS71NRG1",
+        "Price": 3999,
+        "ListPrice": 3999,
+        "Coupon": 0,
+        "SalesPrice": 3999,
+        "Brand": "STO STO",
+        "BuyboxSeller": "Ustorage",
+        "BuyboxSellerId": "A200ZQ9CSXFRFU",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1022,
+        "FbaDetetail": [
+          922,
+          "1-9:32",
+          "10-12:100"
+        ],
+        "PlatformFee": 600,
+        "Profit": 2377,
+        "ProfitRate": 59.44,
+        "OnlineDate": "2025-09-23",
+        "OnlineDays": 442,
+        "RatingsCount": 229,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            170,
+            "20261208"
+          ]
+        ],
+        "Rank": 97935,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.50,27.79,9.50"
+        ],
+        "Weight": 3828,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8274,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 25,
+        "ListingSalesVolumeOfMonth": 1141,
+        "ListingSalesOfDaily": 124975,
+        "ListingSalesOfMonth": 5703859,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Over the Door Basketball Hoop Laundry Basket,Wooden Basketball Laundry Hamper with Zipper,3 Balls and Pump for Kids Room,Dorm Rooms,Bathroom,Saving Space Storage and Organization (Black)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/814ani1od6L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GKXVR8JF",
+        "ParentAsin": "B0GKXNQ7P6",
+        "Price": 4999,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 4999,
+        "Brand": "sxemcx rrhh",
+        "BuyboxSeller": "LINGZHIWANG",
+        "BuyboxSellerId": "A3MHS23GQ9ZXYE",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 846,
+        "FbaDetetail": [
+          779,
+          "1-9:22",
+          "10-12:67"
+        ],
+        "PlatformFee": 750,
+        "Profit": 3403,
+        "ProfitRate": 68.07,
+        "OnlineDate": "2026-03-26",
+        "OnlineDays": 258,
+        "RatingsCount": 46,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            139,
+            "20261208"
+          ]
+        ],
+        "Rank": 69531,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "44.53,33.02,5.41"
+        ],
+        "Weight": 1665,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3779,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 37,
+        "ListingSalesVolumeOfMonth": 1118,
+        "ListingSalesOfDaily": 87838,
+        "ListingSalesOfMonth": 2654132,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Laundry Hamper with Wheels, 75L Rolling Laundry Basket with Lid",
+        "SubTitle": "Clothes Hampers for Laundry with Inner Bag, Dirty Clothes Hamper for Bedroom, Dorm, Bathroom, Laundry Room",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81-OGR-GhpL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DCW1MW8T",
+        "ParentAsin": "B0HSQVVWHB",
+        "Price": 2374,
+        "ListPrice": 2499,
+        "Coupon": 0,
+        "SalesPrice": 2374,
+        "Brand": "Wuevu",
+        "BuyboxSeller": "Bochang-us",
+        "BuyboxSellerId": "A19PWDAH58NQIY",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 758,
+        "FbaDetetail": [
+          703,
+          "1-9:18",
+          "10-12:55"
+        ],
+        "PlatformFee": 356,
+        "Profit": 1260,
+        "ProfitRate": 53.07,
+        "OnlineDate": "2024-10-07",
+        "OnlineDays": 793,
+        "RatingsCount": 630,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            112,
+            "20261205"
+          ]
+        ],
+        "Rank": 61534,
+        "Ratings": 4.2,
+        "SellerCount": 5,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.59,32.79,4.90"
+        ],
+        "Weight": 1261,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 19967,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 28,
+        "ListingSalesVolumeOfMonth": 1009,
+        "ListingSalesOfDaily": 53144,
+        "ListingSalesOfMonth": 1915082,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "100L Laundry Hamper with Lid, Large Clothes Hamper, Black",
+        "SubTitle": "Elegant bamboo appearance, Foot Loop, Removable Bag Easy to Lift and Carry, Bathroom, Bedroom, Laundry Room, Dorm",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71+8Ii63e8L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GYX63V4S",
+        "ParentAsin": "B0HNP1WCM6",
+        "Price": 1998,
+        "ListPrice": 1998,
+        "Coupon": 100,
+        "SalesPrice": 1898,
+        "Brand": "Hosynwin",
+        "BuyboxSeller": "Hosynwin",
+        "BuyboxSellerId": "A1BC9C67SQ1JP9",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 694,
+        "FbaDetetail": [
+          649,
+          "1-9:15",
+          "10-12:45"
+        ],
+        "PlatformFee": 300,
+        "Profit": 904,
+        "ProfitRate": 47.63,
+        "OnlineDate": "2026-06-29",
+        "OnlineDays": 163,
+        "RatingsCount": 177,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            147,
+            "20261203"
+          ]
+        ],
+        "Rank": 40162,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.90,32.28,3.81"
+        ],
+        "Weight": 1089,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4136,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 13,
+        "ListingSalesVolumeOfMonth": 1000,
+        "ListingSalesOfDaily": 14547,
+        "ListingSalesOfMonth": 1119000,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "2 Pack Large Laundry Baskets, Collapsible Laundry Hampers for Dorm,75L Each",
+        "SubTitle": "Freestanding, Waterproof, Laundry Bags with Reinforced Handles, Laundry Bins Easy Carry in Laundry Room Bathroom Bedroom",
+        "Photo": "https://m.media-amazon.com/images/I/71ACftxDLzL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DCFW169M",
+        "ParentAsin": "B0F218Z8QF",
+        "Price": 1119,
+        "ListPrice": 1599,
+        "Coupon": 0,
+        "SalesPrice": 1119,
+        "Brand": "BOOMIBOO",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "A14X31740CSPIR",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 716,
+        "FbaDetetail": [
+          666,
+          "1-9:16",
+          "10-12:50"
+        ],
+        "PlatformFee": 168,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2024-09-14",
+        "OnlineDays": 815,
+        "RatingsCount": 1825,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            169,
+            "20261208"
+          ]
+        ],
+        "Rank": 94685,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.91,32.11,4.39"
+        ],
+        "Weight": 699,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 19875,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 18,
+        "ListingSalesVolumeOfMonth": 998,
+        "ListingSalesOfDaily": 37782,
+        "ListingSalesOfMonth": 2094802,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "65L Woven Laundry Basket for Clothes, Large Rectangle Laundry Hampers with Beads Tassel, Nursery Storage Basket for Toys, Tall Dirty Clothes Hamper for Bedroom Aesthetic, Laundry Room Organization",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81e77uY+xiL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DT3TRHGR",
+        "ParentAsin": "B0DT3GK2WZ",
+        "Price": 2099,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2099,
+        "Brand": "WENMER",
+        "BuyboxSeller": "Wenmer Home Decor Direct",
+        "BuyboxSellerId": "A2YUKYUJYSDWPF",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 930,
+        "FbaDetetail": [
+          826,
+          "1-9:34",
+          "10-12:104"
+        ],
+        "PlatformFee": 315,
+        "Profit": 854,
+        "ProfitRate": 40.69,
+        "OnlineDate": "2025-02-18",
+        "OnlineDays": 659,
+        "RatingsCount": 682,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            107,
+            "20261205"
+          ]
+        ],
+        "Rank": 59341,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "34.59,28.80,12.29"
+        ],
+        "Weight": 1760,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 13149,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 25,
+        "ListingSalesVolumeOfMonth": 994,
+        "ListingSalesOfDaily": 64975,
+        "ListingSalesOfMonth": 2583406,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "42L (11 Gallon) Collapsible Laundry Basket with Handles, Foldable Plastic Hamper, Gray, 1 Pack",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61Xk9xSuWEL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FN7V424M",
+        "ParentAsin": "B0FZGP8PDD",
+        "Price": 2599,
+        "ListPrice": 2599,
+        "Coupon": 0,
+        "SalesPrice": 2599,
+        "Brand": "ZAUNFOOY",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "AMKMRFR85HJEM",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 1005,
+        "FbaDetetail": [
+          885,
+          "1-9:39",
+          "10-12:120"
+        ],
+        "PlatformFee": 390,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2025-10-09",
+        "OnlineDays": 425,
+        "RatingsCount": 314,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            122,
+            "20261208"
+          ]
+        ],
+        "Rank": 49427,
+        "Ratings": 4.2,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "43.99,34.01,9.50"
+        ],
+        "Weight": 1048,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 14715,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 25,
+        "ListingSalesVolumeOfMonth": 938,
+        "ListingSalesOfDaily": 107475,
+        "ListingSalesOfMonth": 4032462,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Kitstorack Laundry Basket Organizer, Laundry Hamper with Shelf & 2 Pull-Out Removable Bags, Dirty Clothes Hamper Organizer for Laundry Room Bathroom and Dorm, 2 x 11.8 gallons (44.5L)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81WFWllyD1L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CHFH3JLT",
+        "ParentAsin": "B0CMCSCZNK",
+        "Price": 4299,
+        "ListPrice": 4299,
+        "Coupon": 0,
+        "SalesPrice": 4299,
+        "Brand": "Kitstorack",
+        "BuyboxSeller": "Kitstorack",
+        "BuyboxSellerId": "A1YBWDCPCLEQIX",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1253,
+        "FbaDetetail": [
+          1042,
+          "1-9:69",
+          "10-12:211"
+        ],
+        "PlatformFee": 600,
+        "Profit": 2446,
+        "ProfitRate": 56.9,
+        "OnlineDate": "2023-10-25",
+        "OnlineDays": 1140,
+        "RatingsCount": 1498,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            140,
+            "20261208"
+          ]
+        ],
+        "Rank": 73435,
+        "Ratings": 4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.30,34.70,16.21"
+        ],
+        "Weight": 5511,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 14426,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 22,
+        "ListingSalesVolumeOfMonth": 915,
+        "ListingSalesOfDaily": 30778,
+        "ListingSalesOfMonth": 1280085,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Optish 50L Slim Laundry Hamper, Small Laundry Basket With Handles, Black Narrow Laundry Basket for Dorm, Bedroom, Living Room, Collapsible Laundry Hamper",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71cjiqBcmfL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GVXCNNW8",
+        "ParentAsin": "B0H5TYW6V9",
+        "Price": 1399,
+        "ListPrice": 1599,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "Optish",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "AZ3YVCDZ28S8U",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 600,
+        "FbaDetetail": [
+          573,
+          "1-9:9",
+          "10-12:27"
+        ],
+        "PlatformFee": 210,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-05-15",
+        "OnlineDays": 207,
+        "RatingsCount": 176,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            96,
+            "20261207"
+          ]
+        ],
+        "Rank": 48861,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "40.49,20.29,3.81"
+        ],
+        "Weight": 590,
+        "ExtraSavings": null,
+        "VariationASINCount": 11,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 7239,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 30,
+        "ListingSalesVolumeOfMonth": 915,
+        "ListingSalesOfDaily": 83940,
+        "ListingSalesOfMonth": 2560170,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "ClenClever 75L Large Blanket Storage Basket with Handles - White & Brown ",
+        "SubTitle": "Extra-large clothes storage bin. Soft cotton, foldable, washable.Holds blankets, pillows for living room, bedroom, dorm.",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/81CdqUQUNFL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GK92SQQ7",
+        "ParentAsin": "B0HRDZ1FTL",
+        "Price": 2798,
+        "ListPrice": 3599,
+        "Coupon": 0,
+        "SalesPrice": 2798,
+        "Brand": "ClenClever",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "AI979YV60MME9",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 978,
+        "FbaDetetail": [
+          868,
+          "1-9:36",
+          "10-12:110"
+        ],
+        "PlatformFee": 420,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-02-23",
+        "OnlineDays": 288,
+        "RatingsCount": 135,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            80,
+            "20261208"
+          ]
+        ],
+        "Rank": 40854,
+        "Ratings": 4.7,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "30.51,27.89,15.19"
+        ],
+        "Weight": 1252,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4393,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 24,
+        "ListingSalesVolumeOfMonth": 908,
+        "ListingSalesOfDaily": 131976,
+        "ListingSalesOfMonth": 4993092,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "EconoHome Laundry Basket - Large 2 Bushel Laundry Basket with Handles - Stackable Plastic Hamper for Dirty Clothes - Storage Bin & Organizer for Bathroom, Bedroom - White, 70.5L Capacity – Heavy Duty",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71sUupRiPGL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FH1WDCH1",
+        "ParentAsin": "B0FH9KRD95",
+        "Price": 5499,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 5499,
+        "Brand": "EconoHome",
+        "BuyboxSeller": "Green N Urban",
+        "BuyboxSellerId": "A2TV6GR2NMZ11P",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": false,
+        "FbaFee": 3227,
+        "FbaDetetail": [
+          2698,
+          "1-9:211",
+          "10-12:529"
+        ],
+        "PlatformFee": 825,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2025-08-01",
+        "OnlineDays": 495,
+        "RatingsCount": 318,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            87,
+            "20261209"
+          ],
+          [
+            "Laundry Baskets",
+            "3744381",
+            332,
+            "20261209"
+          ]
+        ],
+        "Rank": 44616,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "70.00,46.99,32.51"
+        ],
+        "Weight": -1,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 11416,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 19,
+        "ListingSalesVolumeOfMonth": 887,
+        "ListingSalesOfDaily": 87381,
+        "ListingSalesOfMonth": 4079313,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "GRANNY SAYS 3 Tiered Laundry Sorter, Narrow Hamper Cart with Wheels",
+        "SubTitle": "Sturdy 3 Tier Laundry Basket with Wheels, Vertical Grey Hamper Cart for Bedroom, Bathroom, Apartment",
+        "Photo": "https://m.media-amazon.com/images/I/61tWIXY7jlL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FCF9BZYS",
+        "ParentAsin": "B0HSRDFH7V",
+        "Price": 4599,
+        "ListPrice": 4599,
+        "Coupon": 0,
+        "SalesPrice": 4599,
+        "Brand": "GRANNY SAYS",
+        "BuyboxSeller": "GRANNY SAYS",
+        "BuyboxSellerId": "A1PUWG0XQSKW5L",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1003,
+        "FbaDetetail": [
+          914,
+          "1-9:29",
+          "10-12:89"
+        ],
+        "PlatformFee": 690,
+        "Profit": 2906,
+        "ProfitRate": 63.19,
+        "OnlineDate": "2025-09-08",
+        "OnlineDays": 457,
+        "RatingsCount": 375,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Laundry Hampers",
+            "695489011",
+            117,
+            "20261208"
+          ]
+        ],
+        "Rank": 62885,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.79,28.19,9.09"
+        ],
+        "Weight": 3701,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 9088,
+        "Season": null,
+        "EnergyLabel": null
+      }
+    ]
+  }
+}

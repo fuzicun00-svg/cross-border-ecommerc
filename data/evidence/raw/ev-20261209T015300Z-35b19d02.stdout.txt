@@ -1,0 +1,83 @@
+{
+  "RequestLeft": 24460,
+  "RequestConsumed": 5,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "RankRange": 6,
+    "ProductCount": 2582,
+    "VariationCount": 19410,
+    "MonthlySalesVolume": 4243342,
+    "MonthlySalesAmount": 9333860394,
+    "AvgPrice": 2752,
+    "AvgRating": 4.38,
+    "AvgRatingCount": 2066,
+    "NewListings3M": {
+      "ProductCount": 116,
+      "MonthlySalesVolume": 108729,
+      "MonthlySalesAmount": 102822838
+    },
+    "NewListings6M": {
+      "ProductCount": 320,
+      "MonthlySalesVolume": 320498,
+      "MonthlySalesAmount": 455718444
+    },
+    "NewListings12M": {
+      "ProductCount": 750,
+      "MonthlySalesVolume": 904239,
+      "MonthlySalesAmount": 1760244293
+    },
+    "OldListings12MPlus": {
+      "ProductCount": 1832,
+      "MonthlySalesVolume": 3339103,
+      "MonthlySalesAmount": 7573616101
+    },
+    "OldListings24MPlus": {
+      "ProductCount": 1266,
+      "MonthlySalesVolume": 2370340,
+      "MonthlySalesAmount": 5276775298
+    },
+    "Delivery": {
+      "FBA": {
+        "ProductCount": 2361,
+        "MonthlySalesVolume": 3800008,
+        "MonthlySalesAmount": 8854897892
+      },
+      "FBM": {
+        "ProductCount": 19,
+        "MonthlySalesVolume": 2302,
+        "MonthlySalesAmount": 11015704
+      },
+      "Other": {
+        "ProductCount": 202,
+        "MonthlySalesVolume": 441032,
+        "MonthlySalesAmount": 467946798
+      }
+    },
+    "AmazonOwned": {
+      "ProductCount": 72,
+      "MonthlySalesVolume": 28566,
+      "MonthlySalesAmount": 164655630
+    },
+    "TopBrands": [
+      {
+        "Brand": "YASONIC",
+        "ProductCount": 68,
+        "MonthlySalesVolume": 494598,
+        "MonthlySalesAmount": 1130591375
+      },
+      {
+        "Brand": "EUDELE",
+        "ProductCount": 35,
+        "MonthlySalesVolume": 322591,
+        "MonthlySalesAmount": 612945479
+      },
+      {
+        "Brand": "Moforoco",
+        "ProductCount": 35,
+        "MonthlySalesVolume": 322016,
+        "MonthlySalesAmount": 486728517
+      }
+    ]
+  }
+}

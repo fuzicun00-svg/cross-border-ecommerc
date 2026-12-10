@@ -1,0 +1,4166 @@
+{
+  "RequestLeft": 24870,
+  "RequestConsumed": 25,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "Page": 1,
+    "PageCount": 1,
+    "Products": [
+      {
+        "ListingSalesVolumeOfDaily": 594,
+        "ListingSalesVolumeOfMonth": 31070,
+        "ListingSalesOfDaily": 1068606,
+        "ListingSalesOfMonth": 55894930,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Winisok Waterproof Under Sink Mat 34“ x 22“, Silicone Mat, Dark Gray",
+        "SubTitle": "Raised Edge Traps Spills & Leaks, Shelf Liner, Cabinet Protector, for Kitchen, Bathroom, Boots, Pets, Home Essentials",
+        "Photo": "https://m.media-amazon.com/images/I/71NUnqiBWbL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CSPKSCP2",
+        "ParentAsin": "B0CX8SLD6N",
+        "Price": 1799,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1799,
+        "Brand": "Winisok",
+        "BuyboxSeller": "Winisok-US",
+        "BuyboxSellerId": "A226OEJT1064Z7",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 645,
+        "FbaDetetail": [
+          615,
+          "1-9:10",
+          "10-12:30"
+        ],
+        "PlatformFee": 270,
+        "Profit": 884,
+        "ProfitRate": 49.14,
+        "OnlineDate": "2024-03-02",
+        "OnlineDays": 1011,
+        "RatingsCount": 9002,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            2,
+            "00010101"
+          ]
+        ],
+        "Rank": 221,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "31.60,22.10,5.00"
+        ],
+        "Weight": 889,
+        "ExtraSavings": null,
+        "VariationASINCount": 63,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 331166,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 415,
+        "ListingSalesVolumeOfMonth": 18403,
+        "ListingSalesOfDaily": 663585,
+        "ListingSalesOfMonth": 29426397,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Waterproof Under Sink Mat 34“ x 22“, Silicone Mat Kitchen liner",
+        "SubTitle": "BPA-Free Silicone Tray with Raised Lip Protect Cabinets from Leaks, Versatile Home Organizer for Bathroom, Pets, Boots, Floor",
+        "Photo": "https://m.media-amazon.com/images/I/719SguKGBSL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09PRGXY3Y",
+        "ParentAsin": "B0DVPSSCMN",
+        "Price": 1599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1599,
+        "Brand": "SIKADEER",
+        "BuyboxSeller": "Qingfansk",
+        "BuyboxSellerId": "A2HXAKXDSPW4GB",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 671,
+        "FbaDetetail": [
+          629,
+          "1-9:14",
+          "10-12:42"
+        ],
+        "PlatformFee": 240,
+        "Profit": 688,
+        "ProfitRate": 43.03,
+        "OnlineDate": "2022-03-16",
+        "OnlineDays": 1728,
+        "RatingsCount": 11279,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            3,
+            "20261209"
+          ]
+        ],
+        "Rank": 424,
+        "Ratings": 4.7,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "30.40,23.19,7.01"
+        ],
+        "Weight": 980,
+        "ExtraSavings": null,
+        "VariationASINCount": 86,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 227237,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 111,
+        "ListingSalesVolumeOfMonth": 9605,
+        "ListingSalesOfDaily": 166389,
+        "ListingSalesOfMonth": 14397895,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "TigeJoy Under Sink Mats for Kitchen Waterproof 34“ x 22“, Cabinet Liner ",
+        "SubTitle": "Leak-Proof Silicone Mat Sink Protector, Kitchen Essentials Organizer and Storage,Boot or Shoe Tray, Pet Feeding Mat",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/81kWn6cxrUL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CLNXKPZF",
+        "ParentAsin": "B0CYQ2ZGQJ",
+        "Price": 1499,
+        "ListPrice": 1499,
+        "Coupon": 0,
+        "SalesPrice": 1499,
+        "Brand": "TigeJoy",
+        "BuyboxSeller": "TigeJoy",
+        "BuyboxSellerId": "ARWVJJWK1CK7L",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 660,
+        "FbaDetetail": [
+          624,
+          "1-9:12",
+          "10-12:36"
+        ],
+        "PlatformFee": 225,
+        "Profit": 614,
+        "ProfitRate": 40.96,
+        "OnlineDate": "2023-12-11",
+        "OnlineDays": 1093,
+        "RatingsCount": 3726,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            10,
+            "20261209"
+          ]
+        ],
+        "Rank": 2470,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "32.89,22.71,5.69"
+        ],
+        "Weight": 962,
+        "ExtraSavings": null,
+        "VariationASINCount": 67,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 74711,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 135,
+        "ListingSalesVolumeOfMonth": 7298,
+        "ListingSalesOfDaily": 229365,
+        "ListingSalesOfMonth": 12399302,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "FLATO Waterproof Under Sink Mat, 34“ x 22“, Dark Gray ",
+        "SubTitle": "Shelf Liner for Kitchen and Bathroom, Cabinet Protector, Organizers and Storage, Flexible Silicone Drip Tray",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/71JBQVgRhaL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D1QGKMY8",
+        "ParentAsin": "B0D7GTKLT6",
+        "Price": 1699,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1699,
+        "Brand": "FLATO",
+        "BuyboxSeller": "FLATO",
+        "BuyboxSellerId": "A4FR9CTW7RT8Z",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 664,
+        "FbaDetetail": [
+          629,
+          "1-9:11",
+          "10-12:35"
+        ],
+        "PlatformFee": 255,
+        "Profit": 780,
+        "ProfitRate": 45.91,
+        "OnlineDate": "2024-06-05",
+        "OnlineDays": 917,
+        "RatingsCount": 2900,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            9,
+            "20261208"
+          ]
+        ],
+        "Rank": 1927,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "30.81,22.00,6.10"
+        ],
+        "Weight": 921,
+        "ExtraSavings": null,
+        "VariationASINCount": 49,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 70684,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 163,
+        "ListingSalesVolumeOfMonth": 5605,
+        "ListingSalesOfDaily": 216627,
+        "ListingSalesOfMonth": 7449045,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat, Waterproof Silicone Cabinet Kitchen Liner,Dark Gray 28'X19'",
+        "SubTitle": "BPA-Free Raised-Edge Cabinet Protector & Leak Tray for Bathroom Cabinets, Boots, Pet Feeding Dog & Cat Mats, Dishwasher Safe",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71PpuoajJCL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H59YBFZ5",
+        "ParentAsin": "B0F382P6PY",
+        "Price": 1329,
+        "ListPrice": 1399,
+        "Coupon": 0,
+        "SalesPrice": 1329,
+        "Brand": "Aisslro",
+        "BuyboxSeller": "XIANNIAO01",
+        "BuyboxSellerId": "A2WZZJ6Y4YX2B7",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 605,
+        "FbaDetetail": [
+          584,
+          "1-9:7",
+          "10-12:21"
+        ],
+        "PlatformFee": 199,
+        "Profit": 525,
+        "ProfitRate": 39.5,
+        "OnlineDate": "2026-08-07",
+        "OnlineDays": 124,
+        "RatingsCount": 1968,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            8,
+            "20261208"
+          ]
+        ],
+        "Rank": 1716,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "20.50,18.21,6.60"
+        ],
+        "Weight": 712,
+        "ExtraSavings": null,
+        "VariationASINCount": 19,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 72802,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 54,
+        "ListingSalesVolumeOfMonth": 2919,
+        "ListingSalesOfDaily": 75546,
+        "ListingSalesOfMonth": 4083681,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "URMONA Under Sink Mat for Kitchen Waterproof, 34“ x 22“ Silicone Under Sink Mat for Shelf Liner Organizer, Cabinet Sink Protector Under Sink Liner for Bottom Kitchen, Bathroom(Light Grey)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81748Nh0ZDL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CYT44JRK",
+        "ParentAsin": "B0CYT9QNSQ",
+        "Price": 1399,
+        "ListPrice": 3999,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "URMONA",
+        "BuyboxSeller": "TONDA-US",
+        "BuyboxSellerId": "A3GSMHUL92ZQRS",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 822,
+        "FbaDetetail": [
+          759,
+          "1-9:20",
+          "10-12:63"
+        ],
+        "PlatformFee": 210,
+        "Profit": 367,
+        "ProfitRate": 26.23,
+        "OnlineDate": "2024-04-30",
+        "OnlineDays": 952,
+        "RatingsCount": 1181,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            21,
+            "00010101"
+          ]
+        ],
+        "Rank": 6176,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "35.10,25.4,8.31"
+        ],
+        "Weight": 830,
+        "ExtraSavings": null,
+        "VariationASINCount": 80,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 39854,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 51,
+        "ListingSalesVolumeOfMonth": 2342,
+        "ListingSalesOfDaily": 61149,
+        "ListingSalesOfMonth": 2808058,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mats 14“x22“ for Kitchen, Small Silicone Waterproof Liner, Sink Silicone Tray with Drain Hole, Cabinet and Counter Protector,Litter Mat, Pet Cat Food Bowl Mat",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71uvgBLs9GL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DNLYDFCF",
+        "ParentAsin": "B0D95G25Z3",
+        "Price": 1199,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1199,
+        "Brand": "MIFADFAO",
+        "BuyboxSeller": "Cabinet-Mat",
+        "BuyboxSellerId": "AIIRXHA7JBFKG",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 508,
+        "FbaDetetail": [
+          489,
+          "1-9:6",
+          "10-12:19"
+        ],
+        "PlatformFee": 180,
+        "Profit": 511,
+        "ProfitRate": 42.62,
+        "OnlineDate": "2025-01-23",
+        "OnlineDays": 684,
+        "RatingsCount": 889,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            25,
+            "00010101"
+          ]
+        ],
+        "Rank": 10012,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "29.39,19.51,3.91"
+        ],
+        "Weight": 349,
+        "ExtraSavings": null,
+        "VariationASINCount": 26,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 20688,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 45,
+        "ListingSalesVolumeOfMonth": 1920,
+        "ListingSalesOfDaily": 175275,
+        "ListingSalesOfMonth": 7478400,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "The Original Under Sink Mat - Silicone Waterproof mat, Trimmable, Easy to Clean, Kitchen cabinet liner, Under sink protector mats, Drip Tray with Lip - 34\" x 22\" or smaller",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61mMT7ERXuL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B08LTQB4DM",
+        "ParentAsin": "B0CV84QKS5",
+        "Price": 3895,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 3895,
+        "Brand": "Famous Dino",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "A16W1RDQ3PHD2N",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": false,
+        "FbaFee": 1353,
+        "FbaDetetail": [
+          1322,
+          "1-9:13",
+          "10-12:32"
+        ],
+        "PlatformFee": 584,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2020-10-26",
+        "OnlineDays": 2235,
+        "RatingsCount": 2675,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Kitchen Storage Accessories",
+            "3744031",
+            114,
+            "20261207"
+          ]
+        ],
+        "Rank": 7965,
+        "Ratings": 4.8,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "86.41,57.20,1.30"
+        ],
+        "Weight": 1216,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 21442,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 17,
+        "ListingSalesVolumeOfMonth": 1874,
+        "ListingSalesOfDaily": 22083,
+        "ListingSalesOfMonth": 2434326,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "22“ x 14“ Silicone Dog Food Mat Waterproof, 0.6“ Raised Edge(Gray)",
+        "SubTitle": "BPA-Free Pet Feeding Mat for Food and Water Bowls, Multi-purpose Silicone Mat for Floors, Kitchen and Bathroom Protection",
+        "Photo": "https://m.media-amazon.com/images/I/611WLflUnqL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GTTNPRT3",
+        "ParentAsin": "B0H36YPCFC",
+        "Price": 1299,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1299,
+        "Brand": "YINEYA",
+        "BuyboxSeller": "YINEYA",
+        "BuyboxSellerId": "A1VO6WY37QOBQW",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 503,
+        "FbaDetetail": [
+          489,
+          "1-9:4",
+          "10-12:14"
+        ],
+        "PlatformFee": 195,
+        "Profit": 601,
+        "ProfitRate": 46.27,
+        "OnlineDate": "2026-06-08",
+        "OnlineDays": 184,
+        "RatingsCount": 201,
+        "Category": [
+          "Pet Supplies",
+          "pet-supplies"
+        ],
+        "BsrCategory": [
+          [
+            "Cat Feeding Mats",
+            "14828690011",
+            15,
+            "20261209"
+          ]
+        ],
+        "Rank": 17476,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.09,6.81,6.10"
+        ],
+        "Weight": 440,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10325,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 47,
+        "ListingSalesVolumeOfMonth": 1826,
+        "ListingSalesOfDaily": 140953,
+        "ListingSalesOfMonth": 5476174,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mats for Kitchen Waterproof 34“x22“,Black",
+        "SubTitle": "Cut to Fit Design for Various Sizes, Leak-Proof Cabinet Protection,Durable Silicone Material,Versatile Home Use",
+        "Photo": "https://m.media-amazon.com/images/I/61Ca1F2eUjL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BTYD7V2M",
+        "ParentAsin": "B0D2ZHDD1N",
+        "Price": 2999,
+        "ListPrice": 3499,
+        "Coupon": 0,
+        "SalesPrice": 2999,
+        "Brand": "Wohbay",
+        "BuyboxSeller": "Wohbay",
+        "BuyboxSellerId": "AZ2WRX6RWIYV0",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 706,
+        "FbaDetetail": [
+          661,
+          "1-9:15",
+          "10-12:45"
+        ],
+        "PlatformFee": 450,
+        "Profit": 1843,
+        "ProfitRate": 61.45,
+        "OnlineDate": "2023-03-14",
+        "OnlineDays": 1365,
+        "RatingsCount": 2639,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            122,
+            "00010101"
+          ]
+        ],
+        "Rank": 7456,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "31.80,22.40,7.49"
+        ],
+        "Weight": 1238,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 27302,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 36,
+        "ListingSalesVolumeOfMonth": 1684,
+        "ListingSalesOfDaily": 17640,
+        "ListingSalesOfMonth": 825160,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "EC ELEGANTCHARM Kitchen Sink Caddy Sponge Holder Silicone Plastic Soap Holder Hanging Ajustable Strap Faucet Caddy with Drain Holes for Drying",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/51v-rh7h2pL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B07S1ZPRFJ",
+        "ParentAsin": "B0DBFXQCJ6",
+        "Price": 490,
+        "ListPrice": 490,
+        "Coupon": 0,
+        "SalesPrice": 490,
+        "Brand": "FINKNNI",
+        "BuyboxSeller": "qinqinzhekoudian",
+        "BuyboxSellerId": "A3U34U4GNCBACU",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 348,
+        "FbaDetetail": [
+          339,
+          "1-9:3",
+          "10-12:9"
+        ],
+        "PlatformFee": 74,
+        "Profit": 68,
+        "ProfitRate": 13.88,
+        "OnlineDate": "2019-06-24",
+        "OnlineDays": 2725,
+        "RatingsCount": 3155,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Kitchen Storage Accessories",
+            "3744031",
+            155,
+            "20261208"
+          ]
+        ],
+        "Rank": 9703,
+        "Ratings": 4.3,
+        "SellerCount": 9,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "15.39,10.31,6.50"
+        ],
+        "Weight": 91,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 18424,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 22,
+        "ListingSalesVolumeOfMonth": 1376,
+        "ListingSalesOfDaily": 33418,
+        "ListingSalesOfMonth": 2090144,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat 34“ x 22“, Silicone Under Sink Liner for Kitchen and Bathroom, Waterproof Cabinet Protector Drip Tray, Protects Cabinets from Leaks and Spills",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/7168SqWXGOL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GJS5QF19",
+        "ParentAsin": "B0HQG6ZX8Y",
+        "Price": 1519,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1519,
+        "Brand": "BOSOIIII",
+        "BuyboxSeller": "Bosoiii",
+        "BuyboxSellerId": "A2KIEOMWI0NWYU",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 654,
+        "FbaDetetail": [
+          629,
+          "1-9:8",
+          "10-12:25"
+        ],
+        "PlatformFee": 255,
+        "Profit": 610,
+        "ProfitRate": 40.16,
+        "OnlineDate": "2026-03-22",
+        "OnlineDays": 261,
+        "RatingsCount": 318,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            30,
+            "00010101"
+          ]
+        ],
+        "Rank": 13768,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "24.89,16.41,7.11"
+        ],
+        "Weight": 939,
+        "ExtraSavings": null,
+        "VariationASINCount": 18,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10554,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 24,
+        "ListingSalesVolumeOfMonth": 1215,
+        "ListingSalesOfDaily": 86376,
+        "ListingSalesOfMonth": 4372785,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Vangostella Heavy Duty Silicone Under Sink Mat for Kitchen Waterproof 34“ x 22“, Extra Thick Rubber Mat Drip Tray, Raised Edge Under Sink Liner, Prevent Drips, Leaks, Spills, Beige",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61No0fE+EoL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09WQJFMGP",
+        "ParentAsin": "B0DCBHJXFD",
+        "Price": 3599,
+        "ListPrice": 4199,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "Vangostella",
+        "BuyboxSeller": "Vangostella Home",
+        "BuyboxSellerId": "A1K9XJVW647MQB",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 818,
+        "FbaDetetail": [
+          759,
+          "1-9:19",
+          "10-12:59"
+        ],
+        "PlatformFee": 540,
+        "Profit": 2241,
+        "ProfitRate": 62.27,
+        "OnlineDate": "2022-03-30",
+        "OnlineDays": 1715,
+        "RatingsCount": 1063,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            33,
+            "00010101"
+          ]
+        ],
+        "Rank": 15702,
+        "Ratings": 4.8,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "33.78,29.90,6.91"
+        ],
+        "Weight": 1252,
+        "ExtraSavings": null,
+        "VariationASINCount": 57,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 12347,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 19,
+        "ListingSalesVolumeOfMonth": 1198,
+        "ListingSalesOfDaily": 43681,
+        "ListingSalesOfMonth": 2754202,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "TRZZ Waterproof Under Sink Mat, 34“x19“, Drip Tray Shelf Liner, Grey",
+        "SubTitle": "Silicone, Cabinet Protector, Home Organizer, for Kitchen, Bathroom, Multipurpose, Easy Clean, Leak Proof, Organizes Cabinets",
+        "Photo": "https://m.media-amazon.com/images/I/716h6eJHSRL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CXXVLK89",
+        "ParentAsin": "B0DB1YPVKL",
+        "Price": 2299,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2299,
+        "Brand": "TRZZ",
+        "BuyboxSeller": "TRZZ",
+        "BuyboxSellerId": "A2OA3NGV1X3QMI",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 652,
+        "FbaDetetail": [
+          629,
+          "1-9:8",
+          "10-12:23"
+        ],
+        "PlatformFee": 345,
+        "Profit": 1302,
+        "ProfitRate": 56.63,
+        "OnlineDate": "2024-05-10",
+        "OnlineDays": 942,
+        "RatingsCount": 2898,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            35,
+            "00010101"
+          ]
+        ],
+        "Rank": 17283,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "24.89,16.10,6.81"
+        ],
+        "Weight": 939,
+        "ExtraSavings": null,
+        "VariationASINCount": 33,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 28749,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 15,
+        "ListingSalesVolumeOfMonth": 638,
+        "ListingSalesOfDaily": 23985,
+        "ListingSalesOfMonth": 1020162,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "FORWOS Silicone Under Sink Mat, 34“x22“, Waterproof Cabinet Liner, Grey",
+        "SubTitle": "Shelf Liner, Cabinet Protector, Home Organizer, for Kitchen, Bathroom, Multipurpose, Leak Proof, Easy Clean, Drip Tray, Clean",
+        "Photo": "https://m.media-amazon.com/images/I/81dcYPUlODL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CF9XCMLT",
+        "ParentAsin": "B0DLNZ669G",
+        "Price": 1599,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1599,
+        "Brand": "FORWOS",
+        "BuyboxSeller": "FORWOS",
+        "BuyboxSellerId": "AFR1E7BSZLXZ0",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 646,
+        "FbaDetetail": [
+          624,
+          "1-9:7",
+          "10-12:22"
+        ],
+        "PlatformFee": 240,
+        "Profit": 713,
+        "ProfitRate": 44.59,
+        "OnlineDate": "2023-10-08",
+        "OnlineDays": 1157,
+        "RatingsCount": 2460,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            51,
+            "00010101"
+          ]
+        ],
+        "Rank": 27833,
+        "Ratings": 4.7,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "25.10,16.21,6.40"
+        ],
+        "Weight": 930,
+        "ExtraSavings": null,
+        "VariationASINCount": 38,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 20378,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 11,
+        "ListingSalesVolumeOfMonth": 616,
+        "ListingSalesOfDaily": 21769,
+        "ListingSalesOfMonth": 1219064,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lanstics Under Sink Waterproof Mat 24“ x 17“, Silicone Sink Mat, Dark Gray",
+        "SubTitle": "Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Bathroom, Boots, Pets Feeding",
+        "Photo": "https://m.media-amazon.com/images/I/51J7-Pcl4nL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GWHSV985",
+        "ParentAsin": "B0FHKSY7N8",
+        "Price": 2199,
+        "ListPrice": 0,
+        "Coupon": 220,
+        "SalesPrice": 1979,
+        "Brand": "Lanstics",
+        "BuyboxSeller": "Lanstics",
+        "BuyboxSellerId": "A3A0IL13H5WRFU",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 553,
+        "FbaDetetail": [
+          529,
+          "1-9:8",
+          "10-12:24"
+        ],
+        "PlatformFee": 297,
+        "Profit": 1129,
+        "ProfitRate": 57.05,
+        "OnlineDate": "2026-06-09",
+        "OnlineDays": 182,
+        "RatingsCount": 105,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            62,
+            "00010101"
+          ]
+        ],
+        "Rank": 34904,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "31.70,22.61,3.91"
+        ],
+        "Weight": 549,
+        "ExtraSavings": null,
+        "VariationASINCount": 13,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4520,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 7,
+        "ListingSalesVolumeOfMonth": 557,
+        "ListingSalesOfDaily": 9793,
+        "ListingSalesOfMonth": 779243,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Mateeylife Under Sink Mat Kitchen Waterproof, Silicone Sink Tray 22“X34“",
+        "SubTitle": "Under Sink Organizer Cabinet Shelf Protective Liner, Multi-use Silicone Mat for Boot Tray & Litter Mat, Dark Grey",
+        "Photo": "https://m.media-amazon.com/images/I/61KV-bEgjkL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GHY496Z4",
+        "ParentAsin": "B0GHXY8QLF",
+        "Price": 1399,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "MateeyLife",
+        "BuyboxSeller": "Redfly Direct",
+        "BuyboxSellerId": "A25HACPYQCNURX",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 607,
+        "FbaDetetail": [
+          584,
+          "1-9:7",
+          "10-12:23"
+        ],
+        "PlatformFee": 210,
+        "Profit": 582,
+        "ProfitRate": 41.6,
+        "OnlineDate": "2026-03-25",
+        "OnlineDays": 258,
+        "RatingsCount": 504,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            65,
+            "00010101"
+          ]
+        ],
+        "Rank": 39142,
+        "Ratings": 4.8,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "23.60,22.40,5.11"
+        ],
+        "Weight": 789,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5953,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 310,
+        "ListingSalesOfDaily": 21266,
+        "ListingSalesOfMonth": 470890,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lorvain Under Sink Waterproof Mat 34“ x 22“, Silicone Sink Mat, Dark Gray",
+        "SubTitle": "Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Kitchen, Boots, Pets",
+        "Photo": "https://m.media-amazon.com/images/I/71b1GNxg+UL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HLCM17K7",
+        "ParentAsin": "B0HLC9FPH7",
+        "Price": 1599,
+        "ListPrice": 0,
+        "Coupon": 80,
+        "SalesPrice": 1519,
+        "Brand": "Lorvain",
+        "BuyboxSeller": "Lorvain",
+        "BuyboxSellerId": "A1PQOM1UY5XKOO",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 696,
+        "FbaDetetail": [
+          649,
+          "1-9:15",
+          "10-12:47"
+        ],
+        "PlatformFee": 240,
+        "Profit": 583,
+        "ProfitRate": 38.38,
+        "OnlineDate": "2026-11-23",
+        "OnlineDays": 15,
+        "RatingsCount": 23,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            41,
+            "00010101"
+          ]
+        ],
+        "Rank": 19472,
+        "Ratings": 4.9,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "36.20,22.10,6.91"
+        ],
+        "Weight": 789,
+        "ExtraSavings": null,
+        "VariationASINCount": 22,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 544,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 5,
+        "ListingSalesVolumeOfMonth": 248,
+        "ListingSalesOfDaily": 18495,
+        "ListingSalesOfMonth": 917352,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "30“ x 16“ Under Sink Mat for Kitchen Under Sink Organizer",
+        "SubTitle": "Waterproof Raised Edge Silicone Mat Sink Protector Silicone Organizers Tray for Kitchen Bathroom",
+        "Photo": "https://m.media-amazon.com/images/I/71SkPdrQqEL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GWJ1YT5J",
+        "ParentAsin": "B0HJZKTXK2",
+        "Price": 3699,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3699,
+        "Brand": "Lanstics",
+        "BuyboxSeller": "Lanstics",
+        "BuyboxSellerId": "A3A0IL13H5WRFU",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 689,
+        "FbaDetetail": [
+          644,
+          "1-9:15",
+          "10-12:45"
+        ],
+        "PlatformFee": 555,
+        "Profit": 2455,
+        "ProfitRate": 66.37,
+        "OnlineDate": "2026-06-10",
+        "OnlineDays": 182,
+        "RatingsCount": 17,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            125,
+            "20261128"
+          ]
+        ],
+        "Rank": 72112,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "28.32,22.61,8.31"
+        ],
+        "Weight": 880,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1077,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 4,
+        "ListingSalesVolumeOfMonth": 208,
+        "ListingSalesOfDaily": 7196,
+        "ListingSalesOfMonth": 374192,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "34'x22' Silicone Shelf Liner Waterproof Under Sink Mat(Mauve Taupe)",
+        "SubTitle": "Durable Under Sink Organizer Tray with Raised Edge, Protects Bottom Cabinets & Shelves from Leaks & Cleaning Supplies",
+        "Photo": "https://m.media-amazon.com/images/I/71Kzw9yln2L._AC_SL1309_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HFVKT8DM",
+        "ParentAsin": "B0HKYSCKMW",
+        "Price": 1799,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1799,
+        "Brand": "JoySil",
+        "BuyboxSeller": "JoySil",
+        "BuyboxSellerId": "A1MFXN58YIZIZE",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 663,
+        "FbaDetetail": [
+          624,
+          "1-9:13",
+          "10-12:39"
+        ],
+        "PlatformFee": 255,
+        "Profit": 881,
+        "ProfitRate": 48.97,
+        "OnlineDate": "2026-09-27",
+        "OnlineDays": 73,
+        "RatingsCount": 24,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            140,
+            "20261208"
+          ]
+        ],
+        "Rank": 93268,
+        "Ratings": 4.4,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "34.42,22.81,5.82"
+        ],
+        "Weight": 943,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 797,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 9,
+        "ListingSalesVolumeOfMonth": 191,
+        "ListingSalesOfDaily": 29961,
+        "ListingSalesOfMonth": 635839,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lorvain Under Sink Silicone Mat 30“ x 16“, Waterproof Sink Mat, Dark Gray",
+        "SubTitle": "Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Bathroom, Boots, Pets Feeding",
+        "Photo": "https://m.media-amazon.com/images/I/71i6n8tR-hL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HLCMV5WJ",
+        "ParentAsin": "B0HLCX956H",
+        "Price": 3699,
+        "ListPrice": 0,
+        "Coupon": 370,
+        "SalesPrice": 3329,
+        "Brand": "Lorvain",
+        "BuyboxSeller": "Lorvain",
+        "BuyboxSellerId": "A1PQOM1UY5XKOO",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 853,
+        "FbaDetetail": [
+          778,
+          "1-9:24",
+          "10-12:75"
+        ],
+        "PlatformFee": 499,
+        "Profit": 1977,
+        "ProfitRate": 59.39,
+        "OnlineDate": "2026-11-13",
+        "OnlineDays": 26,
+        "RatingsCount": 7,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            84,
+            "20261209"
+          ]
+        ],
+        "Rank": 51352,
+        "Ratings": 4.3,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "30.61,25.70,11.20"
+        ],
+        "Weight": 1034,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 327,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 5,
+        "ListingSalesVolumeOfMonth": 189,
+        "ListingSalesOfDaily": 17570,
+        "ListingSalesOfMonth": 664146,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Kalolary Under Sink Mat 32'x22',Silicone Mat Cabinet Kitchen Liner",
+        "SubTitle": "Waterproof Silicone Kitchen Cabinet Protector Raised Edge Under Sink Organizer Tray for Kitchen Bathroom, Easy to Clean",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71eTc-r0Z8L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H94STYJL",
+        "ParentAsin": "B0HJCNJHHD",
+        "Price": 3699,
+        "ListPrice": 3699,
+        "Coupon": 185,
+        "SalesPrice": 3514,
+        "Brand": "Kalolary",
+        "BuyboxSeller": "TMLE",
+        "BuyboxSellerId": "ADHD2EM0RZF8I",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 669,
+        "FbaDetetail": [
+          637,
+          "1-9:10",
+          "10-12:32"
+        ],
+        "PlatformFee": 585,
+        "Profit": 2260,
+        "ProfitRate": 64.31,
+        "OnlineDate": "2026-08-11",
+        "OnlineDays": 120,
+        "RatingsCount": 18,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            187,
+            "20261128"
+          ]
+        ],
+        "Rank": 75586,
+        "Ratings": 3.8,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "32.00,21.01,5.59"
+        ],
+        "Weight": 880,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 678,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 175,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 244825,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "HvOvMvE Silicone Organizer Tray for Kitchen Sink and Bathroom, Dishwasher Tray, Versatile Bathroom and Drawer Organizer Trays, Non-Slip Countertop （Gray）",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/51Z7HurmjdL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CNKTLFP4",
+        "ParentAsin": "B0FDBKDBZD",
+        "Price": 1399,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "HvOvMvE",
+        "BuyboxSeller": "HvOvMvE",
+        "BuyboxSellerId": "A33SKXUJLV0F2S",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 469,
+        "FbaDetetail": [
+          457,
+          "1-9:4",
+          "10-12:12"
+        ],
+        "PlatformFee": 210,
+        "Profit": 720,
+        "ProfitRate": 51.47,
+        "OnlineDate": "2024-03-21",
+        "OnlineDays": 993,
+        "RatingsCount": 219,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            140,
+            "00010101"
+          ]
+        ],
+        "Rank": 84911,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "27.79,24.89,2.01"
+        ],
+        "Weight": 231,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2190,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 3,
+        "ListingSalesVolumeOfMonth": 166,
+        "ListingSalesOfDaily": 7497,
+        "ListingSalesOfMonth": 414834,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat with Holes for Pipes, Silicone Waterproof Liner, Cut to Size Under Sink Mat 34x22‘‘, Waterproof Under Sink Mat Protectors for Kitchen & Bathroom, with Measuring Tape and Ruler",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/717QS1CeLRL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GVDRFRZK",
+        "ParentAsin": "B0GVDRFRZK",
+        "Price": 2499,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2499,
+        "Brand": "Brizphex",
+        "BuyboxSeller": "huolaihuowang",
+        "BuyboxSellerId": "A31XYQM7FJ1JH6",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 653,
+        "FbaDetetail": [
+          624,
+          "1-9:9",
+          "10-12:29"
+        ],
+        "PlatformFee": 375,
+        "Profit": 1471,
+        "ProfitRate": 58.86,
+        "OnlineDate": "2026-04-16",
+        "OnlineDays": 237,
+        "RatingsCount": 24,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            145,
+            "20261205"
+          ]
+        ],
+        "Rank": 90779,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "31.22,21.51,5.08"
+        ],
+        "Weight": 998,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1020,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 3,
+        "ListingSalesVolumeOfMonth": 154,
+        "ListingSalesOfDaily": 5997,
+        "ListingSalesOfMonth": 307846,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sdpeia Under Sink Mat 22“×14“ Waterproof Silicone Cabinet Liner & Sink Protector for Kitchen & Bathroom, Multi-Purpose Organizers Tray for Pets, Laundry, Cat Litter Mat",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71-KZXejf2L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D4QWK17C",
+        "ParentAsin": "B0DM5DTF6V",
+        "Price": 1999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1999,
+        "Brand": "Sdpeia",
+        "BuyboxSeller": "SDPEIA STORE",
+        "BuyboxSellerId": "A2R5GIUFV15P8F",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 0,
+        "FbaDetetail": [
+          0,
+          "1-9:0",
+          "10-12:0"
+        ],
+        "PlatformFee": 300,
+        "Profit": 1799,
+        "ProfitRate": 89.99,
+        "OnlineDate": "2024-07-12",
+        "OnlineDays": 880,
+        "RatingsCount": 720,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            161,
+            "00010101"
+          ]
+        ],
+        "Rank": 101813,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": null,
+        "Weight": 422,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4307,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 149,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 367881,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Silicone Under Sink Mat, 36'x24' Sink Protector Mat, Light Grey",
+        "SubTitle": "Non-Slip Heat Resistant Kitchen Cupboard Liner, Storage Edge, Quick Cleaning, Kitchen Sink Organiser and Waterproof Mat",
+        "Photo": "https://m.media-amazon.com/images/I/71ZvpxwvmFL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H6NRVVFK",
+        "ParentAsin": "B0HQNC49VT",
+        "Price": 2599,
+        "ListPrice": 0,
+        "Coupon": 130,
+        "SalesPrice": 2469,
+        "Brand": "Rolcoassuns",
+        "BuyboxSeller": "EBANKU Offical",
+        "BuyboxSellerId": "A26338Q40X3F7Y",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 0,
+        "FbaDetetail": [
+          0,
+          "1-9:0",
+          "10-12:0"
+        ],
+        "PlatformFee": 390,
+        "Profit": 2179,
+        "ProfitRate": 88.25,
+        "OnlineDate": "2026-08-26",
+        "OnlineDays": 105,
+        "RatingsCount": 10,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            156,
+            "20261207"
+          ]
+        ],
+        "Rank": 95619,
+        "Ratings": 3.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": null,
+        "Weight": -1,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 489,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 3,
+        "ListingSalesVolumeOfMonth": 106,
+        "ListingSalesOfDaily": 11397,
+        "ListingSalesOfMonth": 402694,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat Waterproof for 36“ Cabinet, Kitchen Rubber Mat, Holds Over 3.3 Gallons Liquid, Carbon Cabinets Leak Protector, Bathroom Sink Line Drip Tray, Gray 35x22.5 inch",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61EdieJ-lCL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BD54LXFC",
+        "ParentAsin": "B09X6TFJY3",
+        "Price": 3799,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "CyrilRyan",
+        "BuyboxSeller": "CyrilRyan",
+        "BuyboxSellerId": "A2FGOT80GUDD4",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 811,
+        "FbaDetetail": [
+          762,
+          "1-9:16",
+          "10-12:49"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2418,
+        "ProfitRate": 63.65,
+        "OnlineDate": "2022-11-30",
+        "OnlineDays": 1470,
+        "RatingsCount": 141,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            165,
+            "20261205"
+          ]
+        ],
+        "Rank": 106213,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "33.78,22.10,7.70"
+        ],
+        "Weight": 1479,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 963,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 3,
+        "ListingSalesVolumeOfMonth": 97,
+        "ListingSalesOfDaily": 4587,
+        "ListingSalesOfMonth": 148313,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Heavy Duty Under Sink Mat for Kitchen Waterproof 34' x 22'",
+        "SubTitle": "Extra Thick 1000g Silicone Under Sink Tray with Raised Edges for Kitchen & Bathroom Cabinet Organizer and Sink Drip Tray",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71IsLqNY8pL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CZDJMQ64",
+        "ParentAsin": "B0CZDJMQ64",
+        "Price": 1699,
+        "ListPrice": 1699,
+        "Coupon": 170,
+        "SalesPrice": 1529,
+        "Brand": "Kitchen Trove",
+        "BuyboxSeller": "ENVIRONEST LLC",
+        "BuyboxSellerId": "AK483690LVL62",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 853,
+        "FbaDetetail": [
+          778,
+          "1-9:24",
+          "10-12:75"
+        ],
+        "PlatformFee": 255,
+        "Profit": 421,
+        "ProfitRate": 27.53,
+        "OnlineDate": "2024-07-22",
+        "OnlineDays": 870,
+        "RatingsCount": 192,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            223,
+            "20261208"
+          ]
+        ],
+        "Rank": 151390,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "40.21,32.79,6.71"
+        ],
+        "Weight": 971,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1360,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 3,
+        "ListingSalesVolumeOfMonth": 96,
+        "ListingSalesOfDaily": 5097,
+        "ListingSalesOfMonth": 163104,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Kitchen Sink Mat 28“ x 19“, SAZTEAY Waterproof Silicone Under Sink Tray, Under Sink Protector Mat for Bathroom and Kitchen Cabinets(Black)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71dTCwTKSeL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DDRY4FKR",
+        "ParentAsin": "B0CWGQ57NH",
+        "Price": 1699,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1699,
+        "Brand": "Sazteay",
+        "BuyboxSeller": "XIGANG STORE",
+        "BuyboxSellerId": "AE9J94AT2MJ6K",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 0,
+        "FbaDetetail": [
+          0,
+          "1-9:0",
+          "10-12:0"
+        ],
+        "PlatformFee": 255,
+        "Profit": 1544,
+        "ProfitRate": 90.88,
+        "OnlineDate": "2024-10-11",
+        "OnlineDays": 789,
+        "RatingsCount": 327,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            189,
+            "20261205"
+          ]
+        ],
+        "Rank": 128514,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": null,
+        "Weight": -1,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1078,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 1,
+        "ListingSalesVolumeOfMonth": 72,
+        "ListingSalesOfDaily": 2599,
+        "ListingSalesOfMonth": 187128,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Stone Faucet Mat for Kitchen Sink, Gery Circle, 23.2' x 3.9' x 0.47', 1Pcs",
+        "SubTitle": "Raised Airflow Silicone Sleeve, Instant-Dry Diatomaceous Stone Sink Protector Tray Around Faucet for Kitchen, Bathroom, RV",
+        "Photo": "https://m.media-amazon.com/images/I/710Z2PJNlJL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GZQ1FDDJ",
+        "ParentAsin": "B0GZQ2VJG9",
+        "Price": 2599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2599,
+        "Brand": "KitchifyMaers",
+        "BuyboxSeller": "Non-Stick Grill & Bake Accessories",
+        "BuyboxSellerId": "A2MN7GL0LVFABJ",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 549,
+        "FbaDetetail": [
+          534,
+          "1-9:5",
+          "10-12:15"
+        ],
+        "PlatformFee": 390,
+        "Profit": 1660,
+        "ProfitRate": 63.87,
+        "OnlineDate": "2026-07-12",
+        "OnlineDays": 150,
+        "RatingsCount": 51,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            258,
+            "20261208"
+          ]
+        ],
+        "Rank": 176035,
+        "Ratings": 4.1,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "34.29,14.91,3.40"
+        ],
+        "Weight": 458,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 580,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 61,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 97539,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "22“ x 19“ Under Sink Mat for Kitchen Waterproof Silicone Mat, Dark Gray",
+        "SubTitle": "Raised Edge Sink Mat Shelf Liner Silicone Cabinet Protector Under Sink Tray for Kitchen Bathroom Home",
+        "Photo": "https://m.media-amazon.com/images/I/71IudK3xEHL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HFWZWD71",
+        "ParentAsin": "B0HFX43V64",
+        "Price": 1599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1599,
+        "Brand": "Lanstics",
+        "BuyboxSeller": "Lanstics",
+        "BuyboxSellerId": "A3A0IL13H5WRFU",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 0,
+        "FbaDetetail": [
+          0,
+          "1-9:0",
+          "10-12:0"
+        ],
+        "PlatformFee": 240,
+        "Profit": 1359,
+        "ProfitRate": 84.99,
+        "OnlineDate": "2026-11-18",
+        "OnlineDays": 21,
+        "RatingsCount": 7,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            286,
+            "00010101"
+          ]
+        ],
+        "Rank": 197254,
+        "Ratings": 4.3,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": null,
+        "Weight": -1,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 140,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 43,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 51557,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "11in Silicone Tray，Kitchen Under Sink Tray, Non-Slip Striped Waterproof Drain Pad for Bathroom Counter Cabinet Storage",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/611jDVCWx0L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GVGYGBPP",
+        "ParentAsin": "B0GVGYGBPP",
+        "Price": 1199,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1199,
+        "Brand": "HLiikuikin",
+        "BuyboxSeller": "YUNHEDIANZI",
+        "BuyboxSellerId": "A2AOG6NK8NGJ9Z",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 455,
+        "FbaDetetail": [
+          443,
+          "1-9:4",
+          "10-12:12"
+        ],
+        "PlatformFee": 180,
+        "Profit": 564,
+        "ProfitRate": 47.04,
+        "OnlineDate": "2026-05-22",
+        "OnlineDays": 201,
+        "RatingsCount": 10,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            278,
+            "00010101"
+          ]
+        ],
+        "Rank": 193840,
+        "Ratings": 5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "28.09,24.89,2.11"
+        ],
+        "Weight": 272,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 384,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 43,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 85957,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat with Holes for Pipes, Gray Waterproof Liner,Cut to Size",
+        "SubTitle": "Silicone Material Under Sink Mat, Under Sink Tray for Kitchen & Bathroom, with Measuring Tape & Cutting Tool, 34 x 22 in",
+        "Photo": "https://m.media-amazon.com/images/I/7127CBYTGkL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HKDV713Y",
+        "ParentAsin": "B0HKDV713Y",
+        "Price": 1999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1999,
+        "Brand": "DANHMAO",
+        "BuyboxSeller": "SHENGZONG",
+        "BuyboxSellerId": "A1P7BFEUUMEHYB",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 649,
+        "FbaDetetail": [
+          629,
+          "1-9:6",
+          "10-12:20"
+        ],
+        "PlatformFee": 300,
+        "Profit": 1050,
+        "ProfitRate": 52.53,
+        "OnlineDate": "2026-11-04",
+        "OnlineDays": 35,
+        "RatingsCount": 0,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            208,
+            "00010101"
+          ]
+        ],
+        "Rank": 141869,
+        "Ratings": 0,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "23.22,16.10,6.20"
+        ],
+        "Weight": 912,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 81,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 33,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 38577,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Toaster Tray for Under Toaster, Silicone Countertop Crumb Catcher",
+        "SubTitle": "Heat-resistant toaster mat catches crumbs, waterproof for multi-scene storage, easy to clean",
+        "Photo": "https://m.media-amazon.com/images/I/61IJShXT8yL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H14MJ111",
+        "ParentAsin": "B0H14GTPB3",
+        "Price": 1299,
+        "ListPrice": 0,
+        "Coupon": 130,
+        "SalesPrice": 1169,
+        "Brand": "BRIWAYBY",
+        "BuyboxSeller": "BRIWAYBY",
+        "BuyboxSellerId": "A2OTUZQ5ZLCRK",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 0,
+        "FbaDetetail": [
+          0,
+          "1-9:0",
+          "10-12:0"
+        ],
+        "PlatformFee": 175,
+        "Profit": 994,
+        "ProfitRate": 85.03,
+        "OnlineDate": "1970-01-01",
+        "OnlineDays": -1,
+        "RatingsCount": 7,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            259,
+            "20261205"
+          ]
+        ],
+        "Rank": 186588,
+        "Ratings": 3.2,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": null,
+        "Weight": -1,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 191,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 32,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 121568,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat for 36“ Cabinet, Holds Over 3.3 Gallons, Silicone Waterproof Mat, Under Sink Liner Sink Cabinet Protector for Water Drips, Leaks, Spills Gray 35x22.5 inch",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61ZnO8U40DL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BCH5CHCY",
+        "ParentAsin": "B0BLV1MRQN",
+        "Price": 3799,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "DT",
+        "BuyboxSeller": "DTFastener",
+        "BuyboxSellerId": "AFFOD1SO2T6GI",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 809,
+        "FbaDetetail": [
+          762,
+          "1-9:15",
+          "10-12:47"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2420,
+        "ProfitRate": 63.7,
+        "OnlineDate": "2022-09-09",
+        "OnlineDays": 1552,
+        "RatingsCount": 112,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            307,
+            "20261205"
+          ]
+        ],
+        "Rank": 220276,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "33.60,22.20,7.39"
+        ],
+        "Weight": 1501,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 708,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 20,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 190000,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "YAMAZAKI Home 2-Tier Storage Basket, Under-Sink Storage, ABS Plastic, Black",
+        "SubTitle": "Two-tier sliding baskets organizer rack designed for pantry or under-sink storage. Sturdy organization.",
+        "Photo": "https://m.media-amazon.com/images/I/71lwcwjJOlL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0C773RK4D",
+        "ParentAsin": "B0D2WVQH82",
+        "Price": 9500,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 9500,
+        "Brand": "YAMAZAKI",
+        "BuyboxSeller": "Yamazaki Home",
+        "BuyboxSellerId": "A2AD90ZB08Y0WB",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": false,
+        "FbaFee": 1182,
+        "FbaDetetail": [
+          1135,
+          "1-9:47",
+          "10-12:118"
+        ],
+        "PlatformFee": 1425,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2024-04-21",
+        "OnlineDays": 962,
+        "RatingsCount": 113,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            296,
+            "20261205"
+          ]
+        ],
+        "Rank": 208266,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "46.00,32.51,16.00"
+        ],
+        "Weight": 2300,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 195,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 18,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 34020,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Foldable Sink Cover - Silicone Beauty Makeup Brush Cleaning Mat Tools Organizer with Hanging Loop - for Extra Space & Storage Saver - White",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/714pVXa72VL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0G64VXSPX",
+        "ParentAsin": "B0G64VXSPX",
+        "Price": 1890,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1890,
+        "Brand": "QUYLIXX",
+        "BuyboxSeller": "UrCove",
+        "BuyboxSellerId": "A1QGE511TVBG20",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 574,
+        "FbaDetetail": [
+          568,
+          "1-9:6",
+          "10-12:17"
+        ],
+        "PlatformFee": 284,
+        "Profit": 1032,
+        "ProfitRate": 54.6,
+        "OnlineDate": "2026-01-06",
+        "OnlineDays": 337,
+        "RatingsCount": 4,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            494,
+            "20261205"
+          ]
+        ],
+        "Rank": 407520,
+        "Ratings": 5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "40.13,26.67,1.91"
+        ],
+        "Weight": 680,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 167,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 13,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 9867,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "TXIN Sink Hanging Drain Basket, Double Sponge Sink Holder Silicone Kitchen Gadget Storage Organizer (Grey)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/51Yp4LQV2jL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B078MD3MQZ",
+        "ParentAsin": "B078MKN3PQ",
+        "Price": 759,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 759,
+        "Brand": "TXIN",
+        "BuyboxSeller": "TXIN-Online",
+        "BuyboxSellerId": "AC0XJ9Q9D0HYR",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 345,
+        "FbaDetetail": [
+          339,
+          "1-9:2",
+          "10-12:6"
+        ],
+        "PlatformFee": 114,
+        "Profit": 300,
+        "ProfitRate": 39.53,
+        "OnlineDate": "2018-02-09",
+        "OnlineDays": 3225,
+        "RatingsCount": 45,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            571,
+            "20261205"
+          ]
+        ],
+        "Rank": 466232,
+        "Ratings": 4.1,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "13.31,10.90,5.11"
+        ],
+        "Weight": 68,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 219,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 12,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "White Foldable Sink Cover, Silicone Makeup Mat for Sink with Draining Rack – Multipurpose Bathroom Sink Cover for Travel, Storage, and Countertop Protection",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/610mxkFrc3L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DK2RH4N3",
+        "ParentAsin": "B0DK2RH4N3",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "YABAHU",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 1106,
+        "FbaDetetail": [
+          1103,
+          "1-9:3",
+          "10-12:7"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2024-12-09",
+        "OnlineDays": 730,
+        "RatingsCount": 36,
+        "Category": [
+          "Beauty & Personal Care",
+          "beauty"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            745,
+            "20261128"
+          ],
+          [
+            "Makeup Brushes & Tools",
+            "11059391",
+            19119,
+            "20261128"
+          ]
+        ],
+        "Rank": 527612,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "54.61,5.08,5.08"
+        ],
+        "Weight": 612,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 85,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 12,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 25188,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Foldable Sink Cover - Silicone Beauty Makeup Brush Cleaning Mat Tools Organizer with Hanging Loop - for Extra Space & Storage Saver - White",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71+RYC-YPIL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DGQ9F5PR",
+        "ParentAsin": "B0DGQ9F5PR",
+        "Price": 2099,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2099,
+        "Brand": "MAQUITA",
+        "BuyboxSeller": "Haizing",
+        "BuyboxSellerId": "A33PBU4D08ZLIG",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 536,
+        "FbaDetetail": [
+          529,
+          "1-9:7",
+          "10-12:20"
+        ],
+        "PlatformFee": 315,
+        "Profit": 1248,
+        "ProfitRate": 59.46,
+        "OnlineDate": "2024-10-29",
+        "OnlineDays": 771,
+        "RatingsCount": 33,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            322,
+            "20261205"
+          ]
+        ],
+        "Rank": 238885,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "40.69,25.50,2.31"
+        ],
+        "Weight": 18,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 168,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 11,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 32648,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "MONVIE Bathroom Sink Cover Foldable Sink Cover : Silicone Beauty Makeup Brush Cleaning Mat Heat-Resistant Tools Organizer Bathroom Cover for Counter Space Storage Saver Must Haves - Pink",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/515yZ2YzedL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CSDD54BM",
+        "ParentAsin": "B0CSDJ9658",
+        "Price": 2968,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2968,
+        "Brand": "MONVIE",
+        "BuyboxSeller": "DAYANM",
+        "BuyboxSellerId": "A2LBH0J00X8U6K",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 577,
+        "FbaDetetail": [
+          568,
+          "1-9:9",
+          "10-12:28"
+        ],
+        "PlatformFee": 445,
+        "Profit": 1946,
+        "ProfitRate": 65.57,
+        "OnlineDate": "2024-01-20",
+        "OnlineDays": 1054,
+        "RatingsCount": 283,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            309,
+            "00010101"
+          ]
+        ],
+        "Rank": 219294,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.71,29.31,2.69"
+        ],
+        "Weight": 662,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 651,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 10,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 14990,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sink Cover for Makeup, 13.8 x 19.7 Inch Foldable Bathroom Sink Cover with Storage Bag, Silicone Vanity Mat, Heat-Resistant Brush Cleaning Pad, Space Saver Tray for Small Bathrooms, Black",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71zt60ODhEL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GHP5DHW4",
+        "ParentAsin": "B0GHP5DHW4",
+        "Price": 1499,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1499,
+        "Brand": "SpisoHdx",
+        "BuyboxSeller": "Spiso",
+        "BuyboxSellerId": "A1B25UU7TCPSOG",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 412,
+        "FbaDetetail": [
+          409,
+          "1-9:3",
+          "10-12:8"
+        ],
+        "PlatformFee": 225,
+        "Profit": 862,
+        "ProfitRate": 57.51,
+        "OnlineDate": "2026-03-05",
+        "OnlineDays": 279,
+        "RatingsCount": 6,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            330,
+            "20261128"
+          ]
+        ],
+        "Rank": 241189,
+        "Ratings": 2.8,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "38.1,5.08,5.08"
+        ],
+        "Weight": 227,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 163,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 10,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 16280,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Joie Over the sink double caddy",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/41ryXu+3etL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BCPQCG49",
+        "ParentAsin": "B0BCPQCG49",
+        "Price": 1628,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1628,
+        "Brand": "Joie",
+        "BuyboxSeller": "KLR Group",
+        "BuyboxSellerId": "A2E848P021VQHI",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 447,
+        "FbaDetetail": [
+          443,
+          "1-9:4",
+          "10-12:14"
+        ],
+        "PlatformFee": 244,
+        "Profit": 937,
+        "ProfitRate": 57.56,
+        "OnlineDate": "2022-09-08",
+        "OnlineDays": 1553,
+        "RatingsCount": 28,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            427,
+            "20261128"
+          ]
+        ],
+        "Rank": 359873,
+        "Ratings": 4.1,
+        "SellerCount": 6,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "20.32,15.75,5.08"
+        ],
+        "Weight": 136,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 140,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 1,
+        "ListingSalesVolumeOfMonth": 8,
+        "ListingSalesOfDaily": 2199,
+        "ListingSalesOfMonth": 17592,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat 34“ x 22“, Waterproof Silicone 4-in-1 Kit",
+        "SubTitle": "Food-grade silicone, FDA-compliant, 0.7'' raised lip, leakproof, non-slip base, compass cutter for pipes, kitchen, bathroom",
+        "Photo": "https://m.media-amazon.com/images/I/81dBODaVTfL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HK73Z6N4",
+        "ParentAsin": "B0HK73Z6N4",
+        "Price": 2199,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2199,
+        "Brand": "ZMJH",
+        "BuyboxSeller": "Combi-er",
+        "BuyboxSellerId": "A16K09SOSFJPUC",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 593,
+        "FbaDetetail": [
+          567,
+          "1-9:9",
+          "10-12:26"
+        ],
+        "PlatformFee": 330,
+        "Profit": 1276,
+        "ProfitRate": 58.03,
+        "OnlineDate": "2026-10-19",
+        "OnlineDays": 51,
+        "RatingsCount": 11,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            251,
+            "20261205"
+          ]
+        ],
+        "Rank": 171311,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "33.99,22.86,3.99"
+        ],
+        "Weight": 1043,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 7,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Waterproof Under Sink Mat 34“x22“ with 4 Pcs Clear Plastic Storage Bins, Kitchen Bathroom Under Sink Organizer Set, Cabinet Shelf Liner Protection Mat for Pantry Apartment Home Organization Essentials",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81-W2D1pjDL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H1BPS76V",
+        "ParentAsin": "B0H1BPS76V",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "EHME EHME EHME",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 1406,
+        "FbaDetetail": [
+          1369,
+          "1-9:37",
+          "10-12:92"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-07-16",
+        "OnlineDays": 146,
+        "RatingsCount": 14,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            536,
+            "20261205"
+          ]
+        ],
+        "Rank": 435728,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "30.00,29.39,21.21"
+        ],
+        "Weight": 2572,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 499,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mats for Kitchen Waterproof, 34“ × 22“ Silicone Under Sink Liner Drip Tray, Cabinet Protector Mat for Drips, Leaks, Spills, Fits 36‘‘ Standard Bathroom Cabinets",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/812D3h99rRL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CJJSP7P7",
+        "ParentAsin": "B0CJJQTCY8",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "Sheepping",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 815,
+        "FbaDetetail": [
+          780,
+          "1-9:35",
+          "10-12:108"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2023-11-06",
+        "OnlineDays": 1129,
+        "RatingsCount": 299,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            527,
+            "20261128"
+          ]
+        ],
+        "Rank": 400997,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "32.28,31.90,12.40"
+        ],
+        "Weight": 1461,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 319,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 3145,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Cute Flower Silicone Sink Hole Cover Drain Stopper, Pop Up Bathroom Sink Overflow Hole Decor Plug Cover, Fits 22-24mm Drain Holes Pack of 6",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/51QeJyRq3jL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H88MQD4D",
+        "ParentAsin": "B0H88MQD4D",
+        "Price": 629,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 629,
+        "Brand": "ARFUKA",
+        "BuyboxSeller": "Sonnenlicht-US",
+        "BuyboxSellerId": "A3HD7EGZEA9WME",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 315,
+        "FbaDetetail": [
+          315,
+          "1-9:0",
+          "10-12:1"
+        ],
+        "PlatformFee": 94,
+        "Profit": 220,
+        "ProfitRate": 34.98,
+        "OnlineDate": "2026-08-20",
+        "OnlineDays": 111,
+        "RatingsCount": 3,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            392,
+            "20261128"
+          ]
+        ],
+        "Rank": 295546,
+        "Ratings": 5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "10.01,8.00,2.01"
+        ],
+        "Weight": 50,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 25,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat for Kitchen Waterproof 34“x22“, Kitchen Cabinet Liner, Shelf Liner for Cabinets, Silicone Mat, Under Sink Liner",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81yCGnSHm2L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F27N2LYM",
+        "ParentAsin": "B0F27N2LYM",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "Omega Home",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 633,
+        "FbaDetetail": [
+          624,
+          "1-9:9",
+          "10-12:27"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2025-05-07",
+        "OnlineDays": 581,
+        "RatingsCount": 37,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            1028,
+            "20261128"
+          ]
+        ],
+        "Rank": 678440,
+        "Ratings": 4.9,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "31.75,22.86,4.45"
+        ],
+        "Weight": 953,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 72,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat for [34” x 22”] Cabinet, Silicone Waterproof Mat, Kitchen Cabinet Liner Holds Over 2.2 Gallons, Cabinet Protector, Under Sink Tray for Drips, Leaks, Spills (Grey)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/618f6JcDeVL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CKQWBR7Z",
+        "ParentAsin": "B0CKQWBR7Z",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "UrbAmerican",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 634,
+        "FbaDetetail": [
+          624,
+          "1-9:10",
+          "10-12:31"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2025-05-08",
+        "OnlineDays": 580,
+        "RatingsCount": 17,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            810,
+            "20260822"
+          ]
+        ],
+        "Rank": 581893,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "32.21,21.49,5.31"
+        ],
+        "Weight": 971,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 145,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Waterproof Under Sink Mat 31” x 22”, Multipurpose Shelf Liner & Drip Tray for Kitchen, Cabinet Protector for Home Organizers and Storage",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/51x-ZEO9SzL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GR579YH5",
+        "ParentAsin": "B0GR579YH5",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "Criamolo",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 620,
+        "FbaDetetail": [
+          610,
+          "1-9:10",
+          "10-12:32"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-04-08",
+        "OnlineDays": 245,
+        "RatingsCount": 4,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            1427,
+            "20261107"
+          ]
+        ],
+        "Rank": 1030752,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "31.70,22.61,5.21"
+        ],
+        "Weight": 880,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 41,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 9495,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "HDFAZHM 34“ x 22“ Large Under Sink Mats for Kitchen, Under Sink Organizer",
+        "SubTitle": "Under-Sink Mat Organizers, Shelf Liner and Cabinet Protector, Flexible Silicone Drip Tray Pet Food Mats for Floor Bathroom",
+        "Photo": "https://m.media-amazon.com/images/I/6186qlOy6YL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FNNGKYX1",
+        "ParentAsin": "B0FYGWX2MK",
+        "Price": 1899,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1899,
+        "Brand": "HDFAZHM",
+        "BuyboxSeller": "HDFAZHM",
+        "BuyboxSellerId": "A1MJPZ49MRB0TN",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 624,
+        "FbaDetetail": [
+          610,
+          "1-9:14",
+          "10-12:44"
+        ],
+        "PlatformFee": 285,
+        "Profit": 990,
+        "ProfitRate": 52.13,
+        "OnlineDate": "2025-11-07",
+        "OnlineDays": 397,
+        "RatingsCount": 15,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            348,
+            "00010101"
+          ]
+        ],
+        "Rank": 259766,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "32.00,21.84,7.37"
+        ],
+        "Weight": 862,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 73,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Waterproof Under Sink Mat 34“ x 22“ x 0.8“, Extra Thick Silicone Cabinet Liner, Rubber Protector for Kitchen and Bathroom, Keeps Cabinets Clean, Dry, and Organized (Black)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71+lPXDIj2L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CF9VW9X6",
+        "ParentAsin": "B0DM61SG2N",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "FORWOS",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 625,
+        "FbaDetetail": [
+          585,
+          "1-9:13",
+          "10-12:40"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2023-10-18",
+        "OnlineDays": 1148,
+        "RatingsCount": 162,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            680,
+            "20261128"
+          ]
+        ],
+        "Rank": 483571,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "31.80,22.81,6.50"
+        ],
+        "Weight": 1270,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 60,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 2745,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "6Pcs Flower Sink Hole Cover Drain Stopper Bathroom Overflow Plug Set",
+        "SubTitle": "Soft Surface Rinses Clean; Fits Common Basin Openings; Raised Knob Allows Removal for Wiping Dirt",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/611SSxla7SL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HPNB5JR7",
+        "ParentAsin": "B0HPNB5JR7",
+        "Price": 549,
+        "ListPrice": 549,
+        "Coupon": 0,
+        "SalesPrice": 549,
+        "Brand": "CXHEmaoy",
+        "BuyboxSeller": "Cenxinco",
+        "BuyboxSellerId": "A3PG6NP5FOIML1",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 249,
+        "FbaDetetail": [
+          248,
+          "1-9:0",
+          "10-12:1"
+        ],
+        "PlatformFee": 97,
+        "Profit": 203,
+        "ProfitRate": 36.98,
+        "OnlineDate": "2026-11-23",
+        "OnlineDays": 15,
+        "RatingsCount": 0,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            451,
+            "20261130"
+          ]
+        ],
+        "Rank": 364740,
+        "Ratings": 0,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "11.51,8.51,1.50"
+        ],
+        "Weight": 36,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat for Kitchen: 34“ x 22“ Waterproof Silicone Material – Easy Clean & Raised Lip – Stops Spills/Leaks – Sink Protector for Kitchen Organizers & Storage",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61kA2jmMQ+L._AC_SL1200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GHV8NZS9",
+        "ParentAsin": "B0GHV8NZS9",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "AQVGJQ",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 617,
+        "FbaDetetail": [
+          610,
+          "1-9:7",
+          "10-12:23"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-02-03",
+        "OnlineDays": 309,
+        "RatingsCount": 2,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            1431,
+            "20261128"
+          ]
+        ],
+        "Rank": 938207,
+        "Ratings": 3.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "30.48,22.86,3.81"
+        ],
+        "Weight": 907,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 44,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Kitchen Vista Under Sink Mat for kitchen and bathroom Cabinets 34’’ x 22’’ ",
+        "SubTitle": " Silicone Sink Cabinet Protector with Drain Hole,Flexible Sink Drip Tray | Under Sink Organizers and Storage, Grey",
+        "Photo": "https://m.media-amazon.com/images/I/71EIvDuxhVL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0C8WJ6ZWY",
+        "ParentAsin": "B0C8WJ6ZWY",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "Generic",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 598,
+        "FbaDetetail": [
+          584,
+          "1-9:14",
+          "10-12:44"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2023-07-29",
+        "OnlineDays": 1229,
+        "RatingsCount": 105,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            806,
+            "20261010"
+          ]
+        ],
+        "Rank": 633456,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "30.71,27.10,6.30"
+        ],
+        "Weight": 1211,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 69,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 9490,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Makeup Sink Cover, Foldable Silicone Vanity Mat 13.8 x 19.7 Inch Gray",
+        "SubTitle": "Foldable heat-resistant silicone vanity tray with storage bag, space saver mat for small bathroom makeup brush cleaning",
+        "Photo": "https://m.media-amazon.com/images/I/71XYlhLYYGL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H3DCPHKF",
+        "ParentAsin": "B0H3DCPHKF",
+        "Price": 1898,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1898,
+        "Brand": "SpisoHdx",
+        "BuyboxSeller": "Spiso",
+        "BuyboxSellerId": "A1B25UU7TCPSOG",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 356,
+        "FbaDetetail": [
+          353,
+          "1-9:1",
+          "10-12:3"
+        ],
+        "PlatformFee": 285,
+        "Profit": 1257,
+        "ProfitRate": 66.23,
+        "OnlineDate": "2026-07-15",
+        "OnlineDays": 147,
+        "RatingsCount": 4,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            467,
+            "20261121"
+          ]
+        ],
+        "Rank": 635085,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "38.1,5.08,1.80"
+        ],
+        "Weight": 227,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 75,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Aerkersun Kitchen Under Sink Mat, 20 x16 Inch Waterproof Dog Cat Feeding Mat with Non-Slip Bottom, Leak-Proof Edges, Easy to Clean(Grey)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61xk-FoXW5L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D5DND765",
+        "ParentAsin": "B0D5DND765",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "Aerkersun",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 376,
+        "FbaDetetail": [
+          366,
+          "1-9:3",
+          "10-12:10"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2024-07-10",
+        "OnlineDays": 882,
+        "RatingsCount": 90,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            451,
+            "20261121"
+          ]
+        ],
+        "Rank": 433664,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "43.41,5.51,4.90"
+        ],
+        "Weight": 249,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 951,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Bathroom Sink Cover for Counter Space,Foldable RV Sink Cover,Heat-Resistant Silicone Makeup Brush Cleaner Mat with Reinforced Steel Rod Frame,21.7x16.9 Inch Sink Covers with Hanging Loop",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61fm0xzbJDL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DXPWPPPQ",
+        "ParentAsin": "B0DXPWPPPQ",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "DHBEIOOCM",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 576,
+        "FbaDetetail": [
+          568,
+          "1-9:8",
+          "10-12:25"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2025-02-28",
+        "OnlineDays": 649,
+        "RatingsCount": 13,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            984,
+            "20260905"
+          ]
+        ],
+        "Rank": 646702,
+        "Ratings": 5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.28,28.09,2.59"
+        ],
+        "Weight": 649,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 62,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 10995,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat 34“ x 22“ Silicone Cabinet Liner, Light Gray",
+        "SubTitle": "Waterproof, Raised Lip, Non-Slip, Drip Tray for Leaks, Flexible Design",
+        "Photo": "https://m.media-amazon.com/images/I/513WQxk+WPL._AC_SL1254_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HNN9B9QS",
+        "ParentAsin": "B0HNNC8QKN",
+        "Price": 2199,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2199,
+        "Brand": "EVERYSTOW",
+        "BuyboxSeller": "EVERYSTOW",
+        "BuyboxSellerId": "A15GVONGFP0JR7",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 615,
+        "FbaDetetail": [
+          615,
+          "1-9:0",
+          "10-12:0"
+        ],
+        "PlatformFee": 330,
+        "Profit": 1254,
+        "ProfitRate": 57.03,
+        "OnlineDate": "1970-01-01",
+        "OnlineDays": -1,
+        "RatingsCount": 0,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            282,
+            "20261205"
+          ]
+        ],
+        "Rank": 195573,
+        "Ratings": 0,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": null,
+        "Weight": 898,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sdpeia Under Sink Mat 22”×22” Waterproof Silicone Cabinet Liner & Sink Protector for Kitchen & Bathroom, Multi-Purpose Organizers Tray for Pets, Laundry, Cat Litter Mat, Khaki",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61JMeDb2-OL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D4QYGJWY",
+        "ParentAsin": "B0D4QYGJWY",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "Sdpeia",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 595,
+        "FbaDetetail": [
+          584,
+          "1-9:11",
+          "10-12:32"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2024-07-19",
+        "OnlineDays": 873,
+        "RatingsCount": 7,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            904,
+            "20261107"
+          ]
+        ],
+        "Rank": 693548,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "32.99,23.70,4.90"
+        ],
+        "Weight": 649,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4008,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Yuanice Ultra Thick Sink Mat Waterproof for Kitchen and Bathroom, 34''x22'' Silicone Under Cabinet Liner Kitchen Cabinet Mat for Bathroom, Under Sink Organizer Drip Tray Mat for Leak Spills, Black",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71kFWlzIpmL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D4QW4GY5",
+        "ParentAsin": "B0D4R4JV46",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "Yuanice",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 750,
+        "FbaDetetail": [
+          703,
+          "1-9:15",
+          "10-12:47"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2024-09-20",
+        "OnlineDays": 810,
+        "RatingsCount": 239,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            473,
+            "20260912"
+          ]
+        ],
+        "Rank": 437567,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "31.60,22.40,7.80"
+        ],
+        "Weight": 1216,
+        "ExtraSavings": null,
+        "VariationASINCount": 1,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 70,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat for Kitchen Waterproof, 34“ x 22“ Silicone Under Sink Liner, Up to 3.3 Gallons Liquid, Kitchen Bathroom Cabinet Mat-Fits 36inch Standard Cabinet Under Sink Drip Tray, Light Gray",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61nz9m4h4GL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CDYPM4B5",
+        "ParentAsin": "B0CSB9G27X",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "True Zen Casa",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 670,
+        "FbaDetetail": [
+          662,
+          "1-9:8",
+          "10-12:24"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2024-03-06",
+        "OnlineDays": 1008,
+        "RatingsCount": 42,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            1540,
+            "20261128"
+          ]
+        ],
+        "Rank": 1012201,
+        "Ratings": 4.9,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "25.30,16.10,6.81"
+        ],
+        "Weight": 1329,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 60,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 5,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 9995,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Winisok Waterproof Under Sink Mat -31” x 22” Cabinet Liner for Kitchen & Bathroom, Shelf Protector Silicone Under Sink Tray, Kitchen Cabinet Organizers and Storage Sink Drip Tray, Dark Gray",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81MWMh15xOL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CSSKQ56Z",
+        "ParentAsin": "B0CSSKQ56Z",
+        "Price": 1999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1999,
+        "Brand": "Winisok",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "A226OEJT1064Z7",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 619,
+        "FbaDetetail": [
+          610,
+          "1-9:9",
+          "10-12:28"
+        ],
+        "PlatformFee": 30,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2024-03-02",
+        "OnlineDays": 1012,
+        "RatingsCount": 162,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Kitchen Storage Accessories",
+            "3744031",
+            3656,
+            "20260417"
+          ]
+        ],
+        "Rank": 364435,
+        "Ratings": 4.8,
+        "SellerCount": 4,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "32.00,20.50,5.11"
+        ],
+        "Weight": 830,
+        "ExtraSavings": null,
+        "VariationASINCount": 47,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 78,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": -1,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": -1,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Adjustable Silicone Sink Caddy Organizer Sponge Holder Under Shelf Storage Rack Multi Purpose Bathroom Laundry Home Accessory （Green）",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/7151R2fu-QL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H4ZWNKXN",
+        "ParentAsin": "B0H5134XK5",
+        "Price": 366,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 366,
+        "Brand": "Generic",
+        "BuyboxSeller": "Vannysha",
+        "BuyboxSellerId": "AQL29MB7OYZEC",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 341,
+        "FbaDetetail": [
+          339,
+          "1-9:2",
+          "10-12:6"
+        ],
+        "PlatformFee": 55,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-07-20",
+        "OnlineDays": 142,
+        "RatingsCount": 2,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            395,
+            "00010101"
+          ]
+        ],
+        "Rank": 242913,
+        "Ratings": 2.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "15.80,8.99,4.88"
+        ],
+        "Weight": 86,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5,
+        "Season": null,
+        "EnergyLabel": null
+      }
+    ]
+  }
+}

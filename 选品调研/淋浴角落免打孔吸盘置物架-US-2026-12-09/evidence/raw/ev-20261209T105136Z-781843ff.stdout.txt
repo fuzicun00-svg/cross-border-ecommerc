@@ -1,0 +1,91 @@
+{
+  "RequestLeft": 24100,
+  "RequestConsumed": 5,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "CustomerSay": "Customers find the shower caddy works great, is easy to install, and appreciate its capacity to hold shampoos and conditioners. They like its appearance, sturdiness, and quality, with one customer noting its heavy-duty construction. The wall attachment receives mixed feedback - while some say it adheres well to tiles, others report it doesn’t stick for long.",
+    "Details": [
+      {
+        "Keyword": "quality",
+        "Content": "Customers love the quality of the shower caddy, finding it as advertised.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 21,
+        "Positive": 20,
+        "Negative": 1,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "sturdiness",
+        "Content": "Customers find the shower caddy sturdy, with multiple reviews noting its strong hold and stable shelves.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 35,
+        "Positive": 32,
+        "Negative": 3,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "suction",
+        "Content": "Customers praise the shower caddy’s strong suction, noting that it adheres well to tiles and feels very sturdy.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 29,
+        "Positive": 24,
+        "Negative": 5,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "appearance",
+        "Content": "Customers like the appearance of the shower caddy.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 21,
+        "Positive": 21,
+        "Negative": 0,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "capacity",
+        "Content": "Customers appreciate the caddy’s capacity, as it easily holds shampoos, conditioners, and other shower supplies, with one customer noting it can support a Samsung S10+ with a thick case.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 19,
+        "Positive": 18,
+        "Negative": 1,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "easy to install",
+        "Content": "Customers find the shower caddy easy to install and mount, with one customer noting that no tools are needed.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 20,
+        "Positive": 19,
+        "Negative": 1,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "functionality",
+        "Content": "Customers find that the shower caddy works great, with one customer noting it will not disappoint or fail them.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 66,
+        "Positive": 56,
+        "Negative": 10,
+        "UpdateTime": "2026-11-28"
+      },
+      {
+        "Keyword": "wall attachment",
+        "Content": "Customers have mixed experiences with the shower caddy’s wall attachment: while some report it stays firmly mounted and adheres well to tiles, others mention that it doesn’t stick to the wall for very long.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 38,
+        "Positive": 24,
+        "Negative": 14,
+        "UpdateTime": "2026-11-28"
+      }
+    ]
+  }
+}

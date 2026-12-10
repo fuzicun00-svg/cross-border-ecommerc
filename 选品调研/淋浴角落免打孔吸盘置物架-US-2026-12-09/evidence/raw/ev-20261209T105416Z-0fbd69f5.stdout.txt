@@ -1,0 +1,4550 @@
+{
+  "RequestLeft": 23510,
+  "RequestConsumed": 5,
+  "Code": 0,
+  "Message": "Success",
+  "Data": [
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第3页，第38/48位",
+      "SearchPositionDate": "2026-11-07 14:49",
+      "Keyword": {
+        "Keyword": "suction accessory cups bathroom",
+        "KeywordCNName": "吸盘配件 浴室",
+        "Images": [
+          "https://m.media-amazon.com/images/I/61RRPiZiZ4L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71NEsRgJNhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RPDYxcOCL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61Kba9SVp2L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51NEf1FV39L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/519Zy5c832L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61pUKsX+FRL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81EPGqqLxVL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51uGy0K4QqL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51ujOjTh8yL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B08ZS7MV1K",
+          "B0DFLZ5FX4",
+          "B0FKMV8B8G",
+          "B0BXJF5H48",
+          "B092RDJ77H",
+          "B09N72S1K5",
+          "B0CJHXQ4NS",
+          "B0FBM4FN46",
+          "B08J87DHXG",
+          "B09VX8483V"
+        ],
+        "Update": "20261103",
+        "Rank": 1243743,
+        "SearchVolume": 105,
+        "SearchVolumeTrend": [
+          202606,
+          0,
+          202607,
+          761,
+          202608,
+          76,
+          202609,
+          301,
+          202610,
+          296
+        ],
+        "SearchRankTrend": [
+          202606,
+          1014218,
+          202607,
+          603818,
+          202608,
+          982905,
+          202609,
+          857536,
+          202610,
+          862592
+        ],
+        "ClickOf90D": 1268,
+        "SalesVolumeOf90D": 198,
+        "WordCount": 4,
+        "SearchConversionRateD90": 5.72,
+        "ClickConversionRateD90": 15.62,
+        "SearchConversionRate": 5.92,
+        "ProductCount": 108075,
+        "RankChangeOfWeekly": -473371,
+        "Cpc": 114,
+        "CpcRange": [
+          76,
+          134
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          289.47,
+          0,
+          0
+        ],
+        "ShareClickRate": 60.34,
+        "ShareConversionRate": 42.86,
+        "Top3asin": [
+          "B08ZS7MV1K,31.03%,19.05%",
+          "B0BXJF5H48,18.97%,19.05%",
+          "B0FKMV8B8G,10.34%,4.76%"
+        ],
+        "Top3Brand": [
+          "Pawfly",
+          "crayBG",
+          "Biaungdo"
+        ],
+        "Top3Category": [
+          "Home Improvement",
+          "Kitchen",
+          "Home"
+        ],
+        "Season": "7月, 9月, 10月",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 42.86,
+        "AvgPrice": 13.37,
+        "CpcStorm": 1.14,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 198,
+        "ViewMonopoly": 60.34,
+        "NinetyClickTotal": 1268,
+        "NinetyClickShare": 15.62
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 100,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告"
+      ],
+      "AdPosition": "第2页，第2/58位",
+      "AdPositionDate": "2026-11-24 07:24",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "adhesive soap holder for shower",
+        "KeywordCNName": "淋浴用粘性肥皂架",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71xqMPyVFuL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71KunJ6ZRrL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/615sSJWezzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61kGa8Xmv7L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/617n+0sNOVL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/719OmTJ6XCL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71YMt2s4+RL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B082H9SJPW",
+          "B0C6G7HZCF",
+          "B086V5K51W",
+          "B09SQ22XT6",
+          "B0DNDV2NNP",
+          "B0BLSCY6PR",
+          "B0CJ56M8D4",
+          "B0D1BZJSX4",
+          "B01C60CAE0",
+          "B0D7C7FMCX"
+        ],
+        "Update": "20261125",
+        "Rank": 1545015,
+        "SearchVolume": 77,
+        "SearchVolumeTrend": [
+          202610,
+          217
+        ],
+        "SearchRankTrend": [
+          202610,
+          906141
+        ],
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 30231,
+        "RankChangeOfWeekly": 156131,
+        "Cpc": 102,
+        "CpcRange": [
+          54,
+          127
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 26.41,
+        "ShareConversionRate": 18.75,
+        "Top3asin": [
+          "B082H9SJPW,11.32%,6.25%",
+          "B086V5K51W,9.43%,6.25%",
+          "B09SQ22XT6,5.66%,6.25%"
+        ],
+        "Top3Brand": [
+          "Nieifi",
+          "LUEXBOX",
+          "Rainspire"
+        ],
+        "Top3Category": [
+          "Home",
+          "Home Improvement",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 18.75,
+        "AvgPrice": 13.36,
+        "CpcStorm": 1.02,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 26.41,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告"
+      ],
+      "AdPosition": "第2页，第1/58位",
+      "AdPositionDate": "2026-11-01 03:55",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "suction cup bar soap holder shower",
+        "KeywordCNName": "吸盘块肥皂架淋浴",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71Z8-eReTpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81vVemqTKmL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71j-mfp3efL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51Xn6Ho1GaL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61AWiKHHOlL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81PFLFcsqkL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81TAgSpvGzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RKUQSflgL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/610dHRFzBaL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71xqMPyVFuL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B084X6QMKT",
+          "B0FHF3XVB4",
+          "B0G3PZ8M6K",
+          "B07WDV5ZKD",
+          "B000PR9FFE",
+          "B0G3Q5Y2QR",
+          "B0DLYV7Q8L",
+          "B0F4KC5SFF",
+          "B0GS1NDJJW",
+          "B082H9SJPW"
+        ],
+        "Update": "20261125",
+        "Rank": 1887414,
+        "SearchVolume": 51,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 6,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 26134,
+        "RankChangeOfWeekly": -240093,
+        "Cpc": 167,
+        "CpcRange": [
+          100,
+          185
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 27.27,
+        "ShareConversionRate": 31.25,
+        "Top3asin": [
+          "B0FHF3XVB4,11.36%,6.25%",
+          "B084X6QMKT,9.09%,12.50%",
+          "B0D93ZB4GC,6.82%,12.50%"
+        ],
+        "Top3Brand": [
+          "HASKO Accessories",
+          "LEVERLOC",
+          "Cinola"
+        ],
+        "Top3Category": [
+          "Home",
+          "",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 31.25,
+        "AvgPrice": 13.26,
+        "CpcStorm": 1.67,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 27.27,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告"
+      ],
+      "AdPosition": "第3页，第1/60位",
+      "AdPositionDate": "2026-11-01 04:24",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "adhesive soap dish no drilling",
+        "KeywordCNName": "粘合肥皂盘，无钻孔",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71xqMPyVFuL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/617n+0sNOVL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/719OmTJ6XCL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51M5hO3eQOL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71KunJ6ZRrL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81vVemqTKmL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/718j8RO07WL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RKUQSflgL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61+ZEqv8KbL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61PFVFaSiPL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B082H9SJPW",
+          "B0DNDV2NNP",
+          "B01C60CAE0",
+          "B0B1HGQ2M4",
+          "B0C6G7HZCF",
+          "B0FHF3XVB4",
+          "B0FNWG2JFJ",
+          "B0F4KC5SFF",
+          "B09B15MM3Y",
+          "B09SQ2SB79"
+        ],
+        "Update": "20261027",
+        "Rank": 1540097,
+        "SearchVolume": 27,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 6477,
+        "RankChangeOfWeekly": -69107,
+        "Cpc": 73,
+        "CpcRange": [
+          38,
+          93
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 29.17,
+        "ShareConversionRate": 26.66,
+        "Top3asin": [
+          "B082H9SJPW,10.42%,13.33%",
+          "B0FHF3XVB4,10.42%,0.00%",
+          "B0DNDV2NNP,8.33%,13.33%"
+        ],
+        "Top3Brand": [
+          "Nieifi",
+          "zeawec",
+          "HASKO Accessories"
+        ],
+        "Top3Category": [
+          "Home",
+          "",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 26.66,
+        "AvgPrice": 14.55,
+        "CpcStorm": 0.73,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 29.17,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化优质词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "SP广告"
+      ],
+      "AdPosition": "第2页，第17/57位",
+      "AdPositionDate": "2026-10-12 04:05",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "metal floating shelves bathroom",
+        "KeywordCNName": "金属浮动架 浴室",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71NczObyhsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71j21mlbACL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71vSaFT4NPL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71YkFuFqFQL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/8180n13MjmL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ZTQGYHOAL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71L+hQe31-L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/41YcpogQP-L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61YRD4Wti+L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81SUaiWJf-L._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0BKY9TVLM",
+          "B0DDX7C918",
+          "B0D1KBRD5J",
+          "B09LTRZZK4",
+          "B07XKZS1R3",
+          "B0BPB177XM",
+          "B0CB2PZW5R",
+          "B08GYJPSXR",
+          "B0F4K4JBLT",
+          "B094FPRBQ6"
+        ],
+        "Update": "20261020",
+        "Rank": 1429293,
+        "SearchVolume": 10,
+        "SearchVolumeTrend": [
+          202607,
+          0
+        ],
+        "SearchRankTrend": [
+          202607,
+          1199335
+        ],
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 46790,
+        "RankChangeOfWeekly": 149618,
+        "Cpc": 67,
+        "CpcRange": [
+          40,
+          84
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 27.44,
+        "ShareConversionRate": 100,
+        "Top3asin": [
+          "B0DDX7C918,9.80%,50.00%",
+          "B0BKY9TVLM,9.80%,0.00%",
+          "B09LTRZZK4,7.84%,50.00%"
+        ],
+        "Top3Brand": [
+          "WOPITUES",
+          "AMADA HOMEFURNISHING",
+          "DIY CARTEL"
+        ],
+        "Top3Category": [
+          "Furniture",
+          "Home",
+          "Biss"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 100,
+        "AvgPrice": 28.34,
+        "CpcStorm": 0.67,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 27.44,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第2页，第34/48位",
+      "SearchPositionDate": "2026-11-17 00:43",
+      "Keyword": {
+        "Keyword": "shelves bathroom wall",
+        "KeywordCNName": "浴室墙架",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81n65wvg3BL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81lPJ7fGFKL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81W3LjSN7GL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71KdBL330vL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/91DbD2b3DIL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81vcpoC1YwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61R2mvFwgtL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81wHUjKBjmL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71pF9xUzVGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71j21mlbACL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0CP27Z2PR",
+          "B0BWMLC9BJ",
+          "B09T2TKBL5",
+          "B0CJQWNQ6P",
+          "B094FPRBQ6",
+          "B0DT5V24MS",
+          "B0DZX2R9Q6",
+          "B088ZYNX1J",
+          "B09YV7B6YW",
+          "B0DDX7C918"
+        ],
+        "Update": "20261110",
+        "Rank": 1683254,
+        "SearchVolume": 18,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 3,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 136025,
+        "RankChangeOfWeekly": 307486,
+        "Cpc": 80,
+        "CpcRange": [
+          45,
+          117
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 18.61,
+        "ShareConversionRate": 0,
+        "Top3asin": [
+          "B09T2TKBL5,6.98%,0.00%",
+          "B0CSSHRY2Z,6.98%,0.00%",
+          "B094FPRBQ6,4.65%,0.00%"
+        ],
+        "Top3Brand": [
+          "BAYKA",
+          "Galood",
+          "AMADA HOMEFURNISHING"
+        ],
+        "Top3Category": [
+          "Furniture",
+          "Home",
+          "Home Improvement"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 0,
+        "AvgPrice": 29.47,
+        "CpcStorm": 0.8,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 18.61,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告"
+      ],
+      "AdPosition": "第1页，第16/60位",
+      "AdPositionDate": "2026-10-19 05:54",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "adhesive wall shelves no drilling",
+        "KeywordCNName": "粘贴墙面搁板，无需钻孔",
+        "Images": [
+          "https://m.media-amazon.com/images/I/61Qt3cxRD5L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61KW5uQKWSL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71sobmf5TXL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/615+4TZ8WCL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ZzzxRSE-L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71+cFvkp+ML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81UoAyonkLL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71DfWgDxeFL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71KTDuGDBgL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61aYCmz4A5L._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B07S7LM9KJ",
+          "B0FLPHN5J9",
+          "B0CY191BXN",
+          "B0CC2GK9TH",
+          "B09CHFKC82",
+          "B088BFCTW1",
+          "B0DLH283NF",
+          "B0GVT5HQ7G",
+          "B0GF71BV8P",
+          "B0BD4NL5WX"
+        ],
+        "Update": "20261020",
+        "Rank": 1532920,
+        "SearchVolume": 13,
+        "SearchVolumeTrend": [
+          202608,
+          0
+        ],
+        "SearchRankTrend": [
+          202608,
+          1157553
+        ],
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 54253,
+        "RankChangeOfWeekly": 216374,
+        "Cpc": 64,
+        "CpcRange": [
+          44,
+          75
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 27.66,
+        "ShareConversionRate": 0,
+        "Top3asin": [
+          "B07S7LM9KJ,12.77%,0.00%",
+          "B0GF71BV8P,8.51%,0.00%",
+          "B0DLH283NF,6.38%,0.00%"
+        ],
+        "Top3Brand": [
+          "OAPRIRE",
+          "Laoyello",
+          "QsQueen"
+        ],
+        "Top3Category": [
+          "Furniture",
+          "Home",
+          "Home Improvement"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 0,
+        "AvgPrice": 26.9,
+        "CpcStorm": 0.64,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 27.66,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "SP广告"
+      ],
+      "AdPosition": "第3页，第39/70位",
+      "AdPositionDate": "2026-11-08 06:52",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "heavy duty suction shower caddy",
+        "KeywordCNName": "重型吸力淋浴架",
+        "Images": [
+          "https://m.media-amazon.com/images/I/7108ksYkSEL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71c2BqFc8sL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71XQxdgheIL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71awR+AFRrL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ZME0VKHvL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71XjTLpmuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71vM0yR+CgL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61qxTWV75XL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71awR+AFRrL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71R11ryBTcL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0GC6W68J1",
+          "B09687GWCL",
+          "B0F1TP6F2N",
+          "B0FF9TC3D2",
+          "B09QCC6FZL",
+          "B07L2W9VQ1",
+          "B0D1C443WZ",
+          "B0H8D4NFGB",
+          "B0FF9TC3D2",
+          "B0GCLMV2WM"
+        ],
+        "Update": "20261103",
+        "Rank": 1403650,
+        "SearchVolume": 26,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 1433,
+        "RankChangeOfWeekly": 547619,
+        "Cpc": 92,
+        "CpcRange": [
+          62,
+          115
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 45.1,
+        "ShareConversionRate": 0,
+        "Top3asin": [
+          "B0GC6W68J1,25.49%,0.00%",
+          "B0BLSCY6PR,13.73%,0.00%",
+          "B0D1C6DC81,5.88%,0.00%"
+        ],
+        "Top3Brand": [
+          "JOTPE",
+          "TAILI",
+          "EUDELE"
+        ],
+        "Top3Category": [
+          "Home",
+          "",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 0,
+        "AvgPrice": 21.54,
+        "CpcStorm": 0.92,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 45.1,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第3页，第47/48位",
+      "SearchPositionDate": "2026-10-30 04:25",
+      "Keyword": {
+        "Keyword": "tension pole shower caddy organizer",
+        "KeywordCNName": "张力杆淋浴架整理器",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71UmT0NkjBL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71f7My20nTL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71UmT0NkjBL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/7130SDewjYL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81SC1GqQ7RL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/718F8z7xAIL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71CQ4x7MiYL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71cN8Cb3iwL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0CRRC7QN9",
+          "B0GMTGMY66",
+          "B0DPML1HD7",
+          "B0GMTGMY66",
+          "B0CRRC7QN9",
+          "B0F3XSNSGF",
+          "B0DQ534XG6",
+          "B0GGZ8ZKWJ",
+          "B0FR8NTNV1",
+          "B07XLLLFBB"
+        ],
+        "Update": "20261020",
+        "Rank": 1922625,
+        "SearchVolume": 2,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 5336,
+        "RankChangeOfWeekly": 77375,
+        "Cpc": 90,
+        "CpcRange": [
+          76,
+          121
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 26.31,
+        "ShareConversionRate": 0,
+        "Top3asin": [
+          "B0F1JWCHRM,10.53%,0.00%",
+          "B0CZTVWGHY,7.89%,0.00%",
+          "B0GMTGMY66,7.89%,0.00%"
+        ],
+        "Top3Brand": [
+          "HAMITOR",
+          "shuang qing",
+          "HuggieGems"
+        ],
+        "Top3Category": [
+          "Home",
+          "",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 0,
+        "AvgPrice": 35.03,
+        "CpcStorm": 0.9,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 26.31,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第1页，第45/52位",
+      "SearchPositionDate": "2026-11-01 22:05",
+      "Keyword": {
+        "Keyword": "adhesive shower shelves no drill",
+        "KeywordCNName": "免钻孔粘贴式浴室置物架",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81RrYhjWl8L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Id+DavrnL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71jacDsqbsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Id+DavrnL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/711Sl9OpsGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Kw2OAXrSL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0D1BZJSX4",
+          "B0CCP1968N",
+          "B0CJ56M8D4",
+          "B0D1BZJSX4",
+          "B0CJ56M8D4",
+          "B0GFCW85CK",
+          "B0CXT9YZ24",
+          "B0GFCW85CK",
+          "B0H4VKQ6ZN",
+          "B0GKD2PMGM"
+        ],
+        "Update": "20261020",
+        "Rank": 1882308,
+        "SearchVolume": 4,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 34826,
+        "RankChangeOfWeekly": 117692,
+        "Cpc": 99,
+        "CpcRange": [
+          74,
+          118
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 47.37,
+        "ShareConversionRate": 50,
+        "Top3asin": [
+          "B0BLSCY6PR,23.68%,30.00%",
+          "B0GFCW85CK,13.16%,0.00%",
+          "B0CCP1968N,10.53%,20.00%"
+        ],
+        "Top3Brand": [
+          "EUDELE",
+          "zeawec",
+          "WOWBOX"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 50,
+        "AvgPrice": 21.75,
+        "CpcStorm": 0.99,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 47.37,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "SP广告",
+        "自然流量"
+      ],
+      "AdPosition": "第1页，第42/85位",
+      "AdPositionDate": "2026-11-01 07:28",
+      "SearchPosition": "第2页，第13/48位",
+      "SearchPositionDate": "2026-11-17 08:18",
+      "Keyword": {
+        "Keyword": "￼shower shelves",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81avopKnWRL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/711Sl9OpsGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Id+DavrnL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81NifidIWHL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/612Q4gPDvML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71jacDsqbsL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0GCMVLG75",
+          "B0BLSCY6PR",
+          "B0H4VKQ6ZN",
+          "B0GFCW85CK",
+          "B0D1BZJSX4",
+          "B0DPPP1DXF",
+          "B0FR8NVTX7",
+          "B0GMTGMY66",
+          "B0CJ56M8D4",
+          "B0CXT9YZ24"
+        ],
+        "Update": "20261110",
+        "Rank": 1773947,
+        "SearchVolume": 10,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 2,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 117100,
+        "RankChangeOfWeekly": -108040,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 34.16,
+        "ShareConversionRate": 40,
+        "Top3asin": [
+          "B0BLSCY6PR,12.20%,20.00%",
+          "B0GFCW85CK,12.20%,0.00%",
+          "B0GCN5SJY5,9.76%,20.00%"
+        ],
+        "Top3Brand": [
+          "YASONIC",
+          "zeawec",
+          "EUDELE"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 40,
+        "AvgPrice": 28.98,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 34.16,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化优质词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第3页，第45/48位",
+      "SearchPositionDate": "2026-11-08 11:27",
+      "Keyword": {
+        "Keyword": "adhesive bathroom shelves no drill",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71b7ybgKvDL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/618SAaFIRxL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81RrYhjWl8L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71dhAR-V6VL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71C6kInVA0L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61Qt3cxRD5L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/715IsqN1djL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RO3EjQqqL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0GCMWK8SL",
+          "B0H2LNGMJ2",
+          "B0CCP1968N",
+          "B0FL7Q4PSM",
+          "B06ZYH411W",
+          "B07S7LM9KJ",
+          "B0BLSCY6PR",
+          "B0FY3889QP",
+          "B0CDKQQBZ3",
+          "B0CJ56M8D4"
+        ],
+        "Update": "20261103",
+        "Rank": 1509412,
+        "SearchVolume": 65,
+        "SearchVolumeTrend": [
+          202610,
+          0
+        ],
+        "SearchRankTrend": [
+          202610,
+          1035386
+        ],
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 166403,
+        "RankChangeOfWeekly": -464416,
+        "Cpc": 73,
+        "CpcRange": [
+          47,
+          90
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 29.78,
+        "ShareConversionRate": 50,
+        "Top3asin": [
+          "B0D1BZJSX4,14.89%,50.00%",
+          "B07S7LM9KJ,8.51%,0.00%",
+          "B0CCP1968N,6.38%,0.00%"
+        ],
+        "Top3Brand": [
+          "YASONIC",
+          "OAPRIRE",
+          "Nieifi"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          "Home Improvement"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,痛点词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 50,
+        "AvgPrice": 20.35,
+        "CpcStorm": 0.73,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 29.78,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "视频广告"
+      ],
+      "AdPosition": "第1页，第59/59位",
+      "AdPositionDate": "2026-10-28 05:09",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "konsilee corner shower caddy",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/61ZGB5aSxfL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61U0vPyQYQL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/6117yHq0S+L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71McAk9AAUL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61GFCPVR8gL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/91oeVB3mjTL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71fg625x90L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71R11ryBTcL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71dZh30DrHL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0H4WFJSN7",
+          "B0HBLCWVK3",
+          "B0HBL8HR5J",
+          "B0GCMVLG75",
+          "B0GMTGMY66",
+          "B0G58CC6T7",
+          "B07WTCXHWR",
+          "B0G4QQR2Y2",
+          "B0GCLMV2WM",
+          "B0DK6L3MFP"
+        ],
+        "Update": "20261110",
+        "Rank": 1991110,
+        "SearchVolume": 19,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 1613,
+        "RankChangeOfWeekly": -403290,
+        "Cpc": 107,
+        "CpcRange": [
+          75,
+          124
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 83.33,
+        "ShareConversionRate": 50,
+        "Top3asin": [
+          "B0H4WFJSN7,58.33%,50.00%",
+          "B0HBLCWVK3,19.44%,0.00%",
+          "B0HBL8HR5J,5.56%,0.00%"
+        ],
+        "Top3Brand": [
+          "Konsilee",
+          "AKTECKE",
+          "LAUNGBORF"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          "Home Improvement"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,品牌词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 50,
+        "AvgPrice": 28.92,
+        "CpcStorm": 1.07,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 83.33,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第2页，第30/48位",
+      "SearchPositionDate": "2026-11-22 06:30",
+      "Keyword": {
+        "Keyword": "bathroom sticky shelf",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/61nK5bUSerL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81QegavzdhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71rQpoCiFNL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61hZMlAcbuL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81LdUJfF8oL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81UoAyonkLL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51Tkk6g+yhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61HyFvatc5L._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0DLTDLBL5",
+          "B09MFDXZHJ",
+          "B0BLSCY6PR",
+          "B0G4QYHPW9",
+          "B0CJ56M8D4",
+          "B07C757SSY",
+          "B09S26V4LD",
+          "B0DLH283NF",
+          "B0CGHVZ3FN",
+          "B0FL3PQ7BK"
+        ],
+        "Update": "20261117",
+        "Rank": 1387854,
+        "SearchVolume": 35,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 3,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 4249,
+        "RankChangeOfWeekly": 269023,
+        "Cpc": 100,
+        "CpcRange": [
+          75,
+          125
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 38.89,
+        "ShareConversionRate": 31.82,
+        "Top3asin": [
+          "B0CGHVZ3FN,24.07%,31.82%",
+          "B0D3QDNT6D,7.41%,0.00%",
+          "B0DLH283NF,7.41%,0.00%"
+        ],
+        "Top3Brand": [
+          "Lsnisni",
+          "HAOBAOBEI",
+          "Kawfle"
+        ],
+        "Top3Category": [
+          "Home",
+          "Home Improvement",
+          "Furniture"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 31.82,
+        "AvgPrice": 19.82,
+        "CpcStorm": 1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 38.89,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化优质词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "SP广告"
+      ],
+      "AdPosition": "第3页，第7/74位",
+      "AdPositionDate": "2026-10-29 07:53",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "pet shower holder",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71h6nLksuTL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Yeabi3+NL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61rUndAClNL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/714TZsS+txL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61IrpcSL5oL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Vu4wKHVvL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/719GN1bAdQL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71f5uvBdDOL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71S2xWt66ML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71D3MEy3cPL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0HJ4K6BYV",
+          "B0HH4ZCD5V",
+          "B0HHF8VSMN",
+          "B0HHDT3PWM",
+          "B0HCP2THL4",
+          "B0HN6R133G",
+          "B0HKW8C35N",
+          "B0HH72PK32",
+          "B0HGX13J1D",
+          "B0HJLTHQJG"
+        ],
+        "Update": "20261117",
+        "Rank": 1650476,
+        "SearchVolume": 77,
+        "SearchVolumeTrend": [
+          202608,
+          68852,
+          202609,
+          2504,
+          202610,
+          111
+        ],
+        "SearchRankTrend": [
+          202608,
+          34036,
+          202609,
+          459609,
+          202610,
+          964007
+        ],
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 3,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 26915,
+        "RankChangeOfWeekly": -609557,
+        "Cpc": 56,
+        "CpcRange": [
+          42,
+          62
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          -99.84,
+          0,
+          0
+        ],
+        "ShareClickRate": 34.79,
+        "ShareConversionRate": 42.86,
+        "Top3asin": [
+          "B0HH4ZCD5V,15.22%,14.29%",
+          "B0HHDT3PWM,10.87%,0.00%",
+          "B0HCP2THL4,8.70%,28.57%"
+        ],
+        "Top3Brand": [
+          "LOOCAO",
+          "VJY",
+          "MJTLCZF"
+        ],
+        "Top3Category": [
+          "Pet Products",
+          "Home Improvement",
+          ""
+        ],
+        "Season": "8月",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 42.86,
+        "AvgPrice": 39.99,
+        "CpcStorm": 0.56,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 34.79,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第3页，第7/51位",
+      "SearchPositionDate": "2026-11-17 00:38",
+      "Keyword": {
+        "Keyword": "rustproof shower caddy hanging",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/61qwWJv1ypL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/713yQuEN0pL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/6100Z02kJyL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71wVMiVoozL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/610Nit2Zk0L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71R6ym4yGeL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71gReDmYwlL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61WLYnU9NcL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71CdK0Y5L5L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71EBgozkdeL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0B914ZFCY",
+          "B0BNH6Q3XV",
+          "B0CGJ2DJJ1",
+          "B0DLW9YSWT",
+          "B0F5QBPKMM",
+          "B0C9ZD3YHL",
+          "B0CY2PDHHV",
+          "B09GPDZYZD",
+          "B0FWR7C2VK",
+          "B0H6F8BGGQ"
+        ],
+        "Update": "20261110",
+        "Rank": 1682295,
+        "SearchVolume": 13,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 2739,
+        "RankChangeOfWeekly": 317705,
+        "Cpc": 69,
+        "CpcRange": [
+          51,
+          79
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 39.53,
+        "ShareConversionRate": 45.45,
+        "Top3asin": [
+          "B0B914ZFCY,18.60%,9.09%",
+          "B0BNH6Q3XV,11.63%,18.18%",
+          "B0CY2PDHHV,9.30%,18.18%"
+        ],
+        "Top3Brand": [
+          "YASONIC",
+          "Joqixon",
+          "MSAICOE"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词,痛点词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 45.45,
+        "AvgPrice": 26.82,
+        "CpcStorm": 0.69,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 39.53,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告"
+      ],
+      "AdPosition": "第1页，第9/59位",
+      "AdPositionDate": "2026-10-19 06:18",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "carbon steel bathroom organizer",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81DS7CBNHdL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71B2dDtpy1L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/718-M-3r-BL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71rH4KnYp3L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81GwWzJms5L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71U4lv7ChwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71FAEgUzNsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81avopKnWRL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81DS7CBNHdL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71L-7hlYIvL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0HBC5JNR1",
+          "B0HK7XSJ21",
+          "B0HK7YQG67",
+          "B0HLS3R8P8",
+          "B0GD7CF2KB",
+          "B0CPPVH7KF",
+          "B0FYLYCM5X",
+          "B0GCMVLG75",
+          "B0HBBVWHDG",
+          "B0H29FVHVR"
+        ],
+        "Update": "20261117",
+        "Rank": 1632457,
+        "SearchVolume": 68,
+        "SearchVolumeTrend": [
+          202609,
+          598
+        ],
+        "SearchRankTrend": [
+          202609,
+          691774
+        ],
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 30237,
+        "RankChangeOfWeekly": -9481,
+        "Cpc": 81,
+        "CpcRange": [
+          61,
+          101
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 58.7,
+        "ShareConversionRate": 0,
+        "Top3asin": [
+          "B0HLS3R8P8,26.09%,0.00%",
+          "B0HBC5JNR1,23.91%,0.00%",
+          "B0HFRM1KLF,8.70%,0.00%"
+        ],
+        "Top3Brand": [
+          "BICHUEN",
+          "NESTORA",
+          "SUNTALONWELL"
+        ],
+        "Top3Category": [
+          "Furniture",
+          "Home",
+          "Home Improvement"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 0,
+        "AvgPrice": 29.22,
+        "CpcStorm": 0.81,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 58.7,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告"
+      ],
+      "AdPosition": "第1页，第12/61位",
+      "AdPositionDate": "2026-11-11 01:24",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "shower floating shelf",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81QegavzdhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RO3EjQqqL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RO3EjQqqL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ZME0VKHvL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81UoAyonkLL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/719YI42q-LL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/711Sl9OpsGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Id+DavrnL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B09MFDXZHJ",
+          "B0BLSCY6PR",
+          "B0CDKQQBZ3",
+          "B0CDKQQBZ3",
+          "B09QCC6FZL",
+          "B0DLH283NF",
+          "B0D1BZJSX4",
+          "B09Z2XJ34K",
+          "B0H4VKQ6ZN",
+          "B0GFCW85CK"
+        ],
+        "Update": "20261110",
+        "Rank": 1953316,
+        "SearchVolume": 6,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 3,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 3559,
+        "RankChangeOfWeekly": 46684,
+        "Cpc": 101,
+        "CpcRange": [
+          76,
+          126
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 35.14,
+        "ShareConversionRate": 25,
+        "Top3asin": [
+          "B09QCC6FZL,16.22%,25.00%",
+          "B0GJZYRWCL,10.81%,0.00%",
+          "B0GFCW85CK,8.11%,0.00%"
+        ],
+        "Top3Brand": [
+          "YASONIC",
+          "zeawec",
+          "Fikoksol"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 25,
+        "AvgPrice": 24.77,
+        "CpcStorm": 1.01,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 35.14,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化优质词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告"
+      ],
+      "AdPosition": "第1页，第7/57位",
+      "AdPositionDate": "2026-11-10 05:41",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "shower head basket organizer",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/61qwWJv1ypL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/713yQuEN0pL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61WLYnU9NcL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/6100Z02kJyL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71R6ym4yGeL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71gReDmYwlL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/718GZKF2ywL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71PuG+CYVtL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/610Nit2Zk0L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71wVMiVoozL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0B914ZFCY",
+          "B0BNH6Q3XV",
+          "B09GPDZYZD",
+          "B0CGJ2DJJ1",
+          "B0C9ZD3YHL",
+          "B0CY2PDHHV",
+          "B0FDGCDHPG",
+          "B0FNBRL12K",
+          "B0F5QBPKMM",
+          "B0DLW9YSWT"
+        ],
+        "Update": "20261117",
+        "Rank": 1406362,
+        "SearchVolume": 33,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 2121,
+        "RankChangeOfWeekly": -203380,
+        "Cpc": 91,
+        "CpcRange": [
+          71,
+          120
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 31.48,
+        "ShareConversionRate": 50,
+        "Top3asin": [
+          "B0B914ZFCY,12.96%,8.33%",
+          "B0BNH6Q3XV,11.11%,25.00%",
+          "B09GPDZYZD,7.41%,16.67%"
+        ],
+        "Top3Brand": [
+          "Joqixon",
+          "YASONIC",
+          "Epicano"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 50,
+        "AvgPrice": 24.07,
+        "CpcStorm": 0.91,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 31.48,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 100,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第2页，第14/48位",
+      "SearchPositionDate": "2026-11-25 12:36",
+      "Keyword": {
+        "Keyword": "hook with suction cup",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71NEsRgJNhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81EPGqqLxVL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81dePNX5BzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71BI7YeID4L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Lc77tpYbL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Eh04-WCcS._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61s+FC4B3sL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51Lj0oVWquL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81f7nDYGW0L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71+rERjPjEL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0DFLZ5FX4",
+          "B0FBM4FN46",
+          "B09C5JJKY7",
+          "B08K3N2XCK",
+          "B09PV1F8PR",
+          "B08GRZ3H3C",
+          "B09G9HMN5L",
+          "B0F24J97MS",
+          "B0GHV6S7QL",
+          "B0GD7R74V3"
+        ],
+        "Update": "20261125",
+        "Rank": 1870512,
+        "SearchVolume": 11,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 9989,
+        "RankChangeOfWeekly": 129488,
+        "Cpc": 91,
+        "CpcRange": [
+          68,
+          114
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 31.82,
+        "ShareConversionRate": 31.58,
+        "Top3asin": [
+          "B0DFLZ5FX4,20.45%,15.79%",
+          "B09C5JJKY7,6.82%,5.26%",
+          "B08GRZ3H3C,4.55%,10.53%"
+        ],
+        "Top3Brand": [
+          "KORCCI",
+          "VIS'V",
+          "Hviiso"
+        ],
+        "Top3Category": [
+          "Home Improvement",
+          "Home",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 31.58,
+        "AvgPrice": 11.84,
+        "CpcStorm": 0.91,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 31.82,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第3页，第33/48位",
+      "SearchPositionDate": "2026-10-30 22:09",
+      "Keyword": {
+        "Keyword": "recessed shower niche shelves",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/719YI42q-LL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71z1A46AGIL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/817xXPzGrsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Ly4bw2pML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/619A3zQoD-L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61Jd9lWBpxL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51QXVcSqBZL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61r6TAAIEfL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B09Z2XJ34K",
+          "B0BLSCY6PR",
+          "B0D1BZJSX4",
+          "B0CJ56M8D4",
+          "B0GCN5SJY5",
+          "B0FX98XWYM",
+          "B0BKJZPSMD",
+          "B0BYS7VR1Q",
+          "B004Q0I8U4",
+          "B0GL6KWTL1"
+        ],
+        "Update": "20261027",
+        "Rank": 1271963,
+        "SearchVolume": 61,
+        "SearchVolumeTrend": [
+          202610,
+          0
+        ],
+        "SearchRankTrend": [
+          202610,
+          1130902
+        ],
+        "ClickOf90D": 128,
+        "SalesVolumeOf90D": 4,
+        "WordCount": 4,
+        "SearchConversionRateD90": 0.18,
+        "ClickConversionRateD90": 3.13,
+        "SearchConversionRate": 0.29,
+        "ProductCount": 23045,
+        "RankChangeOfWeekly": -581679,
+        "Cpc": 140,
+        "CpcRange": [
+          106,
+          173
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 42.37,
+        "ShareConversionRate": 33.34,
+        "Top3asin": [
+          "B09Z2XJ34K,18.64%,16.67%",
+          "B0CDKQQBZ3,13.56%,0.00%",
+          "B0BLSCY6PR,10.17%,16.67%"
+        ],
+        "Top3Brand": [
+          "Kitsure",
+          "EUDELE",
+          "YASONIC"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          "Home Improvement"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 33.34,
+        "AvgPrice": 62.31,
+        "CpcStorm": 1.4,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 4,
+        "ViewMonopoly": 42.37,
+        "NinetyClickTotal": 128,
+        "NinetyClickShare": 3.13
+      }
+    },
+    {
+      "KeywordType": [
+        "转化优质词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "自然流量"
+      ],
+      "AdPosition": "第2页，第8/59位",
+      "AdPositionDate": "2026-11-03 04:01",
+      "SearchPosition": "第3页，第39/48位",
+      "SearchPositionDate": "2026-11-03 04:01",
+      "Keyword": {
+        "Keyword": "floating shower shelf",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81QegavzdhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/719YI42q-LL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/719YI42q-LL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RO3EjQqqL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/817xXPzGrsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/711Sl9OpsGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71U4lv7ChwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RO3EjQqqL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B09MFDXZHJ",
+          "B09Z2XJ34K",
+          "B0CJ56M8D4",
+          "B09Z2XJ34K",
+          "B0CDKQQBZ3",
+          "B0GCN5SJY5",
+          "B0H4VKQ6ZN",
+          "B0CPPVH7KF",
+          "B0CDKQQBZ3",
+          "B0BLSCY6PR"
+        ],
+        "Update": "20261027",
+        "Rank": 1808609,
+        "SearchVolume": 11,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 3,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 40352,
+        "RankChangeOfWeekly": 191391,
+        "Cpc": 91,
+        "CpcRange": [
+          62,
+          115
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 21.96,
+        "ShareConversionRate": 28.58,
+        "Top3asin": [
+          "B08GYJPSXR,7.32%,14.29%",
+          "B0CXT9YZ24,7.32%,14.29%",
+          "B0GFCW85CK,7.32%,0.00%"
+        ],
+        "Top3Brand": [
+          "YASONIC",
+          "JQK",
+          "Kitsure"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          "Home Improvement"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 28.58,
+        "AvgPrice": 25.87,
+        "CpcStorm": 0.91,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 21.96,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "SP广告",
+        "自然流量"
+      ],
+      "AdPosition": "第2页，第24/64位",
+      "AdPositionDate": "2026-11-17 04:09",
+      "SearchPosition": "第2页，第26/53位",
+      "SearchPositionDate": "2026-11-17 04:09",
+      "Keyword": {
+        "Keyword": "soap and shampoo holder for shower",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/816zXTOYbWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61qwWJv1ypL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/711Sl9OpsGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/713dKUWyT2L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/7184mZ9IlSL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/6100Z02kJyL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71R6ym4yGeL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/616D3GFyOrL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ZME0VKHvL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0CRL16CR6",
+          "B0B914ZFCY",
+          "B0BLSCY6PR",
+          "B0H4VKQ6ZN",
+          "B0CLZVQK2W",
+          "B0B9S97J6Z",
+          "B0CGJ2DJJ1",
+          "B0C9ZD3YHL",
+          "B01KZ9HZTE",
+          "B09QCC6FZL"
+        ],
+        "Update": "20261110",
+        "Rank": 1724277,
+        "SearchVolume": 18,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 6,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 36293,
+        "RankChangeOfWeekly": 195737,
+        "Cpc": 130,
+        "CpcRange": [
+          99,
+          145
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 23.8,
+        "ShareConversionRate": 9.09,
+        "Top3asin": [
+          "B0CRL16CR6,9.52%,0.00%",
+          "B0B914ZFCY,7.14%,9.09%",
+          "B0DFWFD796,7.14%,0.00%"
+        ],
+        "Top3Brand": [
+          "OMAIRA",
+          "Cabo Deseado",
+          "LEVERLOC"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 9.09,
+        "AvgPrice": 23.02,
+        "CpcStorm": 1.3,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 23.8,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "视频广告"
+      ],
+      "AdPosition": "第1页，第57/57位",
+      "AdPositionDate": "2026-11-07 20:42",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "no drilling bathroom suction storage box",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71jxsd+zjuL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61AMfh7Z3AL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81KM8Uv0-xL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71+M8tRL-HL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/7172IPLvOJL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81eOxOIQ4-L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71xsMk56BML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71jxsd+zjuL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71awR+AFRrL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71bh21U8LoL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0G42W4MT6",
+          "B0DSGBQ5V3",
+          "B0DNQ5DCW8",
+          "B0FN3SW3GX",
+          "B0BNT8D1VL",
+          "B0GTFD5WL9",
+          "B0FKZ3BZ4R",
+          "B0GT9BHPMN",
+          "B0FF9TC3D2",
+          "B0GPWNVBRK"
+        ],
+        "Update": "20261110",
+        "Rank": 1472347,
+        "SearchVolume": 222,
+        "SearchVolumeTrend": [
+          202609,
+          557,
+          202610,
+          513
+        ],
+        "SearchRankTrend": [
+          202609,
+          714732,
+          202610,
+          743721
+        ],
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 6,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 1016,
+        "RankChangeOfWeekly": -165543,
+        "Cpc": 35,
+        "CpcRange": [
+          32,
+          38
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 55.09,
+        "ShareConversionRate": 0,
+        "Top3asin": [
+          "B0G42W4MT6,30.61%,0.00%",
+          "B0BLSCY6PR,12.24%,0.00%",
+          "B0FKZ3BZ4R,12.24%,0.00%"
+        ],
+        "Top3Brand": [
+          "QPHYFXF",
+          "XPZKAIYUE",
+          "EUDELE"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 0,
+        "AvgPrice": 20.4,
+        "CpcStorm": 0.35,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 55.09,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 100,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第1页，第47/48位",
+      "SearchPositionDate": "2026-12-09 13:20",
+      "Keyword": {
+        "Keyword": "corner shelf for shower wall no drill",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71G3etWouaL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OEYX0su9L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ZME0VKHvL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71FJYTtIBQL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/817xXPzGrsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81Y-qsZPnsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71+5BjedXbL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61INuypUZGS._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/91oeVB3mjTL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B09V17QVT6",
+          "B0CMJ8H7ZD",
+          "B09QCC6FZL",
+          "B0DBZWJM5V",
+          "B0GCN5SJY5",
+          "B0FG2QLKVD",
+          "B0BLSCY6PR",
+          "B0GJZYRWCL",
+          "B0936JLD3B",
+          "B07WTCXHWR"
+        ],
+        "Update": "20261110",
+        "Rank": 1431738,
+        "SearchVolume": 22,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 7,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 18726,
+        "RankChangeOfWeekly": 479778,
+        "Cpc": 85,
+        "CpcRange": [
+          69,
+          105
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 24,
+        "ShareConversionRate": 11.11,
+        "Top3asin": [
+          "B0FG2QLKVD,12.00%,0.00%",
+          "B0GJZYRWCL,6.00%,11.11%",
+          "B0CMJ8H7ZD,6.00%,0.00%"
+        ],
+        "Top3Brand": [
+          "VOLPONE",
+          "Bakzon",
+          "Fikoksol"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,痛点词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 11.11,
+        "AvgPrice": 25.2,
+        "CpcStorm": 0.85,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 24,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第3页，第43/48位",
+      "SearchPositionDate": "2026-11-09 00:11",
+      "Keyword": {
+        "Keyword": "soap dish for shower suction cup",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71Z8-eReTpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61AWiKHHOlL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81PFLFcsqkL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ZME0VKHvL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81WRM+Wv2YL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61r3eSWMz6L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81TAgSpvGzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51Xn6Ho1GaL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61I6xj9cSGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RKUQSflgL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B084X6QMKT",
+          "B000PR9FFE",
+          "B0G3Q5Y2QR",
+          "B09QCC6FZL",
+          "B0GVN3KXVB",
+          "B06X16W56S",
+          "B0DLYV7Q8L",
+          "B07WDV5ZKD",
+          "B08T5Z5SFM",
+          "B0F4KC5SFF"
+        ],
+        "Update": "20261117",
+        "Rank": 1902960,
+        "SearchVolume": 43,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 6,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 2770,
+        "RankChangeOfWeekly": 51607,
+        "Cpc": 157,
+        "CpcRange": [
+          101,
+          183
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 25,
+        "ShareConversionRate": 11.11,
+        "Top3asin": [
+          "B07WDV5ZKD,10.00%,11.11%",
+          "B000PR9FFE,7.50%,0.00%",
+          "B0FHF3XVB4,7.50%,0.00%"
+        ],
+        "Top3Brand": [
+          "HASKO Accessories",
+          "LEVERLOC",
+          "Cinola"
+        ],
+        "Top3Category": [
+          "Home",
+          "",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 11.11,
+        "AvgPrice": 12.17,
+        "CpcStorm": 1.57,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 25,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "自然流量"
+      ],
+      "AdPosition": "第2页，第11/73位",
+      "AdPositionDate": "2026-11-04 05:49",
+      "SearchPosition": "第2页，第44/51位",
+      "SearchPositionDate": "2026-11-04 05:49",
+      "Keyword": {
+        "Keyword": "adhesive shower caddy organizer",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71jacDsqbsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71U4lv7ChwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71U4lv7ChwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RO3EjQqqL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/711Sl9OpsGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81QegavzdhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/7184mZ9IlSL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0CXT9YZ24",
+          "B0BLSCY6PR",
+          "B0CPPVH7KF",
+          "B0CPPVH7KF",
+          "B0CDKQQBZ3",
+          "B0H4VKQ6ZN",
+          "B0D1BZJSX4",
+          "B0CJ56M8D4",
+          "B09MFDXZHJ",
+          "B0B9S97J6Z"
+        ],
+        "Update": "20261103",
+        "Rank": 1901837,
+        "SearchVolume": 5,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 3267,
+        "RankChangeOfWeekly": 98163,
+        "Cpc": 96,
+        "CpcRange": [
+          81,
+          121
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 32.43,
+        "ShareConversionRate": 25,
+        "Top3asin": [
+          "B0D1BZJSX4,13.51%,8.33%",
+          "B0BLSCY6PR,10.81%,0.00%",
+          "B0CXT9YZ24,8.11%,16.67%"
+        ],
+        "Top3Brand": [
+          "YASONIC",
+          "EUDELE",
+          "Nieifi"
+        ],
+        "Top3Category": [
+          "Home",
+          "",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 25,
+        "AvgPrice": 17.11,
+        "CpcStorm": 0.96,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 32.43,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "SP广告"
+      ],
+      "AdPosition": "第3页，第6/67位",
+      "AdPositionDate": "2026-10-24 02:49",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "corner tension pole shower organizer",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/612Q4gPDvML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71CQ4x7MiYL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/718F8z7xAIL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71f7My20nTL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71cN8Cb3iwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71UmT0NkjBL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71-yXcLCN8L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71nnj-gmr4L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61ax7ihSXRL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0FR8NVTX7",
+          "B0GMTGMY66",
+          "B0FR8NTNV1",
+          "B0GGZ8ZKWJ",
+          "B0DPML1HD7",
+          "B07XLLLFBB",
+          "B0CRRC7QN9",
+          "B0GZZ3VM69",
+          "B0DSBM7RQL",
+          "B0GSQNTX5G"
+        ],
+        "Update": "20261027",
+        "Rank": 1352264,
+        "SearchVolume": 23,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 3736,
+        "RankChangeOfWeekly": -124796,
+        "Cpc": 92,
+        "CpcRange": [
+          69,
+          115
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 27.27,
+        "ShareConversionRate": 28.58,
+        "Top3asin": [
+          "B0FR8NTNV1,9.09%,14.29%",
+          "B0GMTGMY66,9.09%,14.29%",
+          "B0CZTVWGHY,9.09%,0.00%"
+        ],
+        "Top3Brand": [
+          "HAMITOR",
+          "SEIRIONE",
+          "Foukus"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "核心词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 28.58,
+        "AvgPrice": 35.3,
+        "CpcStorm": 0.92,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 27.27,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "SP广告",
+        "自然流量"
+      ],
+      "AdPosition": "第1页，第8/60位",
+      "AdPositionDate": "2026-10-26 06:22",
+      "SearchPosition": "第2页，第27/48位",
+      "SearchPositionDate": "2026-10-26 06:22",
+      "Keyword": {
+        "Keyword": "rustproof shower caddy stainless steel",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71R11ryBTcL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71cN8Cb3iwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71R11ryBTcL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71U4lv7ChwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81xezrjIwiL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61H0NBEHx1L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/811rTOGoxcL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71zAIqOPa2L._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0BLSCY6PR",
+          "B0GCLMV2WM",
+          "B07XLLLFBB",
+          "B0GCLMV2WM",
+          "B0D1BZJSX4",
+          "B0CPPVH7KF",
+          "B07J5FQTGZ",
+          "B0F5QBPKMM",
+          "B0CJ56M8D4",
+          "B082W6S9L8"
+        ],
+        "Update": "20261020",
+        "Rank": 1624829,
+        "SearchVolume": 12,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 6332,
+        "RankChangeOfWeekly": -161588,
+        "Cpc": 103,
+        "CpcRange": [
+          86,
+          115
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 28.89,
+        "ShareConversionRate": 18.75,
+        "Top3asin": [
+          "B0BLSCY6PR,15.56%,6.25%",
+          "B0CPPVH7KF,8.89%,12.50%",
+          "B07J5FQTGZ,4.44%,0.00%"
+        ],
+        "Top3Brand": [
+          "YASONIC",
+          "EUDELE",
+          "NESOMI"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词,痛点词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 18.75,
+        "AvgPrice": 26.24,
+        "CpcStorm": 1.03,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 28.89,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "自然流量"
+      ],
+      "AdPosition": "第1页，第13/54位",
+      "AdPositionDate": "2026-11-16 09:13",
+      "SearchPosition": "第2页，第2/48位",
+      "SearchPositionDate": "2026-11-16 09:13",
+      "Keyword": {
+        "Keyword": "no fall shower caddy",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/61fdJN5vceL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61ax7ihSXRL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71jacDsqbsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71CQ4x7MiYL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/713yQuEN0pL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Id+DavrnL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/712y1Sm1Y7L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/817xXPzGrsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71EqgW5ukZL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B071WMZ72R",
+          "B0GSQNTX5G",
+          "B0CXT9YZ24",
+          "B0FR8NTNV1",
+          "B0BLSCY6PR",
+          "B0BNH6Q3XV",
+          "B0GFCW85CK",
+          "B0HFVC7QB3",
+          "B0GCN5SJY5",
+          "B0D1C6J36J"
+        ],
+        "Update": "20261110",
+        "Rank": 1639294,
+        "SearchVolume": 21,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 1434,
+        "RankChangeOfWeekly": 360706,
+        "Cpc": 93,
+        "CpcRange": [
+          70,
+          116
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 22.73,
+        "ShareConversionRate": 16.67,
+        "Top3asin": [
+          "B0BLSCY6PR,11.36%,0.00%",
+          "B0D1BZJSX4,6.82%,0.00%",
+          "B0CHFC8BCX,4.55%,16.67%"
+        ],
+        "Top3Brand": [
+          "EUDELE",
+          "YASONIC",
+          "Aitatty"
+        ],
+        "Top3Category": [
+          "Home",
+          "Home Improvement",
+          "Toys"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "痛点词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 16.67,
+        "AvgPrice": 27.27,
+        "CpcStorm": 0.93,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 22.73,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第1页，第31/51位",
+      "SearchPositionDate": "2026-10-21 01:22",
+      "Keyword": {
+        "Keyword": "shower shelves that don't fall",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81WRM+Wv2YL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/612Q4gPDvML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81QegavzdhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61fZ6sTCz8L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81eYKL4usJL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71f7My20nTL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71awR+AFRrL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61ax7ihSXRL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0D1BZJSX4",
+          "B0GVN3KXVB",
+          "B0FR8NVTX7",
+          "B0GMTGMY66",
+          "B09MFDXZHJ",
+          "B0CHFC8BCX",
+          "B0CZTVWGHY",
+          "B0DPML1HD7",
+          "B0FF9TC3D2",
+          "B0GSQNTX5G"
+        ],
+        "Update": "20261027",
+        "Rank": 1969238,
+        "SearchVolume": 9,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 1342,
+        "RankChangeOfWeekly": -343244,
+        "Cpc": 89,
+        "CpcRange": [
+          67,
+          111
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 36.83,
+        "ShareConversionRate": 25,
+        "Top3asin": [
+          "B0D1BZJSX4,21.05%,0.00%",
+          "B0BLSCY6PR,7.89%,25.00%",
+          "B0FG2QLKVD,7.89%,0.00%"
+        ],
+        "Top3Brand": [
+          "YASONIC",
+          "EUDELE",
+          "Voldra"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,痛点词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 25,
+        "AvgPrice": 24.39,
+        "CpcStorm": 0.89,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 36.83,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "自然流量"
+      ],
+      "AdPosition": "第1页，第16/57位",
+      "AdPositionDate": "2026-11-04 04:43",
+      "SearchPosition": "第2页，第20/48位",
+      "SearchPositionDate": "2026-11-04 04:43",
+      "Keyword": {
+        "Keyword": "bathroom shower organizer shelf",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81QegavzdhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71U4lv7ChwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ns75IRAnL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RO3EjQqqL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/612Q4gPDvML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Id+DavrnL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B09MFDXZHJ",
+          "B0CPPVH7KF",
+          "B0BLSCY6PR",
+          "B0GMTGMY66",
+          "B0D1BZJSX4",
+          "B0H28MC1FN",
+          "B0CDKQQBZ3",
+          "B0FR8NVTX7",
+          "B0GFCW85CK",
+          "B0CJ56M8D4"
+        ],
+        "Update": "20261103",
+        "Rank": 1856531,
+        "SearchVolume": 6,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 5815,
+        "RankChangeOfWeekly": 143469,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 31.57,
+        "ShareConversionRate": 28.58,
+        "Top3asin": [
+          "B09MFDXZHJ,18.42%,14.29%",
+          "B0CPPVH7KF,7.89%,0.00%",
+          "B0H28MC1FN,5.26%,14.29%"
+        ],
+        "Top3Brand": [
+          "Moforoco",
+          "YASONIC",
+          "NESOMI"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          "Home Improvement"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 28.58,
+        "AvgPrice": 24.44,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 31.57,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "自然流量"
+      ],
+      "AdPosition": "第3页，第26/61位",
+      "AdPositionDate": "2026-11-08 07:43",
+      "SearchPosition": "第2页，第21/48位",
+      "SearchPositionDate": "2026-11-08 07:43",
+      "Keyword": {
+        "Keyword": "shower shelf for organizing",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81QegavzdhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71R11ryBTcL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71U4lv7ChwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71-KixXA83L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61fZ6sTCz8L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71-KixXA83L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ay6ip6FIL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B09MFDXZHJ",
+          "B0GCLMV2WM",
+          "B0CPPVH7KF",
+          "B0DGS5WCY9",
+          "B0CHFC8BCX",
+          "B0BLSCY6PR",
+          "B0D1BZJSX4",
+          "B0DGS5WCY9",
+          "B0GMTGMY66",
+          "B0CNC3S6VB"
+        ],
+        "Update": "20261103",
+        "Rank": 1413525,
+        "SearchVolume": 11,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 98207,
+        "RankChangeOfWeekly": 586475,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 39.22,
+        "ShareConversionRate": 15.38,
+        "Top3asin": [
+          "B09MFDXZHJ,15.69%,7.69%",
+          "B0BLSCY6PR,15.69%,7.69%",
+          "B0DGS5WCY9,7.84%,0.00%"
+        ],
+        "Top3Brand": [
+          "EUDELE",
+          "Moforoco",
+          "Veken"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 15.38,
+        "AvgPrice": 22.83,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 39.22,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第2页，第27/48位",
+      "SearchPositionDate": "2026-11-10 21:40",
+      "Keyword": {
+        "Keyword": "bathroom shelves for walls",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81n65wvg3BL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71j21mlbACL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71KdBL330vL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81n65wvg3BL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/715u6hgQUVL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81cvczxxg9L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61R2mvFwgtL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81lPJ7fGFKL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71pF9xUzVGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/8102psLhf5L._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0CP27Z2PR",
+          "B0DDX7C918",
+          "B0CJQWNQ6P",
+          "B0CP27Z2PR",
+          "B082CMK8TW",
+          "B094FPRBQ6",
+          "B0DZX2R9Q6",
+          "B0BWMLC9BJ",
+          "B09YV7B6YW",
+          "B0DT5V24MS"
+        ],
+        "Update": "20261125",
+        "Rank": 1987908,
+        "SearchVolume": 18,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 31880,
+        "RankChangeOfWeekly": -118545,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 26.84,
+        "ShareConversionRate": 16.67,
+        "Top3asin": [
+          "B094FR56M6,9.76%,16.67%",
+          "B0DT5V24MS,9.76%,0.00%",
+          "B0H69XCYSH,7.32%,0.00%"
+        ],
+        "Top3Brand": [
+          "BAYKA",
+          "QEEIG",
+          "Galood"
+        ],
+        "Top3Category": [
+          "Furniture",
+          "Home",
+          "Home Improvement"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 16.67,
+        "AvgPrice": 32.08,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 26.84,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化优质词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第3页，第47/48位",
+      "SearchPositionDate": "2026-11-20 18:45",
+      "Keyword": {
+        "Keyword": "corner rack for shower",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/612Q4gPDvML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71cN8Cb3iwL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71CQ4x7MiYL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71UmT0NkjBL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ZME0VKHvL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81eYKL4usJL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71f7My20nTL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81NifidIWHL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/812MlLTfboL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0FR8NVTX7",
+          "B0GMTGMY66",
+          "B07XLLLFBB",
+          "B0FR8NTNV1",
+          "B0CRRC7QN9",
+          "B09QCC6FZL",
+          "B0CZTVWGHY",
+          "B0DPML1HD7",
+          "B0DPPP1DXF",
+          "B0DJNZBTQ1"
+        ],
+        "Update": "20261125",
+        "Rank": 1522040,
+        "SearchVolume": 56,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 4,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 3934,
+        "RankChangeOfWeekly": -423194,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 31.48,
+        "ShareConversionRate": 44.44,
+        "Top3asin": [
+          "B0F1JWCHRM,12.96%,11.11%",
+          "B0FR8NVTX7,9.26%,33.33%",
+          "B0CZTVWGHY,9.26%,0.00%"
+        ],
+        "Top3Brand": [
+          "Aitatty",
+          "shuang qing",
+          "HuggieGems"
+        ],
+        "Top3Category": [
+          "Home",
+          "Electronics",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 44.44,
+        "AvgPrice": 27.64,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 31.48,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "SP广告"
+      ],
+      "AdPosition": "第3页，第6/71位",
+      "AdPositionDate": "2026-11-16 08:03",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "corner shower caddy for bathroom",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/612Q4gPDvML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OEYX0su9L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/617edhxUOcL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71UmT0NkjBL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/812MlLTfboL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61n6W7KKUPL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71as5L+XqTL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81NifidIWHL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71CQ4x7MiYL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0FR8NVTX7",
+          "B0CMJ8H7ZD",
+          "B002PF4PJA",
+          "B0CRRC7QN9",
+          "B0DJNZBTQ1",
+          "B0GMTGMY66",
+          "B0HD1PRFJM",
+          "B0F1JWCHRM",
+          "B0DPPP1DXF",
+          "B0FR8NTNV1"
+        ],
+        "Update": "20261110",
+        "Rank": 1625235,
+        "SearchVolume": 14,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 29497,
+        "RankChangeOfWeekly": 374765,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 31.81,
+        "ShareConversionRate": 23.08,
+        "Top3asin": [
+          "B0F1JWCHRM,11.36%,0.00%",
+          "B0H3NFD4TB,11.36%,0.00%",
+          "B0CMJ8H7ZD,9.09%,23.08%"
+        ],
+        "Top3Brand": [
+          "HAMITOR",
+          "shuang qing",
+          "Sakugi"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 23.08,
+        "AvgPrice": 30.71,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 31.81,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第3页，第24/50位",
+      "SearchPositionDate": "2026-11-15 06:30",
+      "Keyword": {
+        "Keyword": "corner shower caddy for toiletries",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/612Q4gPDvML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OEYX0su9L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/712y1Sm1Y7L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81NifidIWHL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/812MlLTfboL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71-KixXA83L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61fZ6sTCz8L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71CQ4x7MiYL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/718F8z7xAIL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0FR8NVTX7",
+          "B0CMJ8H7ZD",
+          "B0GMTGMY66",
+          "B0HFVC7QB3",
+          "B0DPPP1DXF",
+          "B0DJNZBTQ1",
+          "B0DGS5WCY9",
+          "B0CHFC8BCX",
+          "B0FR8NTNV1",
+          "B0GGZ8ZKWJ"
+        ],
+        "Update": "20261110",
+        "Rank": 1460709,
+        "SearchVolume": 17,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 3660,
+        "RankChangeOfWeekly": 539291,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 32.65,
+        "ShareConversionRate": 35.29,
+        "Top3asin": [
+          "B0FR8NVTX7,14.29%,17.65%",
+          "B0CMJ8H7ZD,10.20%,11.76%",
+          "B0BLSCY6PR,8.16%,5.88%"
+        ],
+        "Top3Brand": [
+          "Aitatty",
+          "HAMITOR",
+          "Sakugi"
+        ],
+        "Top3Category": [
+          "Home",
+          "Home Improvement",
+          "Baby"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 35.29,
+        "AvgPrice": 29.14,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 32.65,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告"
+      ],
+      "AdPosition": "第1页，第16/58位",
+      "AdPositionDate": "2026-11-10 23:04",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "rust free shower caddy tension pole",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/612Q4gPDvML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71sCy+xfqYL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61pUxCwwKnL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61MmkMCDcVL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81O+HVjGLxL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/712y1Sm1Y7L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71CQ4x7MiYL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61x7yONBfAL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81iIDrtlqyL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61xDWJVhTfL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0FR8NVTX7",
+          "B0HNJKSJZ9",
+          "B0GSVHP25P",
+          "B0H7B78GQX",
+          "B0DK6RHVGK",
+          "B0HFVC7QB3",
+          "B0FR8NTNV1",
+          "B0H3NFD4TB",
+          "B08346G71S",
+          "B0CQY5T148"
+        ],
+        "Update": "20261110",
+        "Rank": 1901241,
+        "SearchVolume": 6,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 6,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 1302,
+        "RankChangeOfWeekly": 98759,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 34.21,
+        "ShareConversionRate": 22.22,
+        "Top3asin": [
+          "B0GMTGMY66,15.79%,11.11%",
+          "B0FR8NVTX7,10.53%,0.00%",
+          "B07XLLLFBB,7.89%,11.11%"
+        ],
+        "Top3Brand": [
+          "HAMITOR",
+          "SEIRIONE",
+          "Aitatty"
+        ],
+        "Top3Category": [
+          "Home",
+          "",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "痛点词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 22.22,
+        "AvgPrice": 36.45,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 34.21,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "自然流量"
+      ],
+      "AdPosition": "第1页，第15/56位",
+      "AdPositionDate": "2026-11-10 23:11",
+      "SearchPosition": "第3页，第37/48位",
+      "SearchPositionDate": "2026-11-10 23:11",
+      "Keyword": {
+        "Keyword": "shower bathroom caddy",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/61qwWJv1ypL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/711Sl9OpsGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/713yQuEN0pL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71IU1AS4EPL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/713yQuEN0pL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81QegavzdhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/6100Z02kJyL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Id+DavrnL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81Aq-arAl8L._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0B914ZFCY",
+          "B0BLSCY6PR",
+          "B0H4VKQ6ZN",
+          "B0BNH6Q3XV",
+          "B0CJJKMCBF",
+          "B0BNH6Q3XV",
+          "B09MFDXZHJ",
+          "B0CGJ2DJJ1",
+          "B0GFCW85CK",
+          "B0CMJ8H7ZD"
+        ],
+        "Update": "20261110",
+        "Rank": 1902658,
+        "SearchVolume": 6,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 3,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 7913,
+        "RankChangeOfWeekly": 97342,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 42.1,
+        "ShareConversionRate": 37.5,
+        "Top3asin": [
+          "B0B914ZFCY,26.32%,25.00%",
+          "B0BNH6Q3XV,7.89%,12.50%",
+          "B0BLSCY6PR,7.89%,0.00%"
+        ],
+        "Top3Brand": [
+          "Joqixon",
+          "YASONIC",
+          "EUDELE"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 37.5,
+        "AvgPrice": 22.44,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 42.1,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "自然流量"
+      ],
+      "AdPosition": "第3页，第23/57位",
+      "AdPositionDate": "2026-11-10 03:30",
+      "SearchPosition": "第2页，第17/48位",
+      "SearchPositionDate": "2026-11-21 23:22",
+      "Keyword": {
+        "Keyword": "shower shelves organizer",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/711Sl9OpsGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81OsSg5jKpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61fZ6sTCz8L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71-KixXA83L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81NifidIWHL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Id+DavrnL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71mac4nG7FL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71LedcNsuzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81QegavzdhL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0H4VKQ6ZN",
+          "B0BLSCY6PR",
+          "B0CJ56M8D4",
+          "B0CHFC8BCX",
+          "B0DGS5WCY9",
+          "B0DPPP1DXF",
+          "B0GFCW85CK",
+          "B0GMTGMY66",
+          "B0D1BZJSX4",
+          "B09MFDXZHJ"
+        ],
+        "Update": "20261117",
+        "Rank": 1306686,
+        "SearchVolume": 51,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 3,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 6547,
+        "RankChangeOfWeekly": -398793,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 34.48,
+        "ShareConversionRate": 31.25,
+        "Top3asin": [
+          "B0BLSCY6PR,17.24%,6.25%",
+          "B09QCC6FZL,8.62%,12.50%",
+          "B0H4VKQ6ZN,8.62%,12.50%"
+        ],
+        "Top3Brand": [
+          "EUDELE",
+          "YASONIC",
+          "HAMITOR"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 31.25,
+        "AvgPrice": 23.01,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 34.48,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 33,
+      "SearchConversionRate": 67,
+      "ShowType": "广告位,自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告",
+        "自然流量"
+      ],
+      "AdPosition": "第2页，第7/61位",
+      "AdPositionDate": "2026-11-24 06:48",
+      "SearchPosition": "第3页，第26/50位",
+      "SearchPositionDate": "2026-11-24 06:48",
+      "Keyword": {
+        "Keyword": "suction cup soap dispenser holder",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81oKO6hvSvL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71xqMPyVFuL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Z8-eReTpL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51Xn6Ho1GaL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61AWiKHHOlL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71DoNZ4-mML._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RKUQSflgL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/711Sl9OpsGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71vewJMiapL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71j-mfp3efL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0FHG11XS6",
+          "B082H9SJPW",
+          "B084X6QMKT",
+          "B07WDV5ZKD",
+          "B000PR9FFE",
+          "B0FK9ZCZ9V",
+          "B0F4KC5SFF",
+          "B0H4VKQ6ZN",
+          "B0H329MGV7",
+          "B0G3PZ8M6K"
+        ],
+        "Update": "20261117",
+        "Rank": 1693571,
+        "SearchVolume": 33,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 2209,
+        "RankChangeOfWeekly": -327459,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 40,
+        "ShareConversionRate": 12.5,
+        "Top3asin": [
+          "B0F4KC5SFF,15.56%,0.00%",
+          "B082H9SJPW,13.33%,6.25%",
+          "B07WDV5ZKD,11.11%,6.25%"
+        ],
+        "Top3Brand": [
+          "LEVERLOC",
+          "Cinola",
+          "Nieifi"
+        ],
+        "Top3Category": [
+          "Home",
+          "Biss",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 12.5,
+        "AvgPrice": 16.47,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 40,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "自然位",
+      "ShowShare": -1,
+      "PositionType": [
+        "自然流量"
+      ],
+      "AdPosition": null,
+      "AdPositionDate": null,
+      "SearchPosition": "第3页，第13/48位",
+      "SearchPositionDate": "2026-11-10 05:42",
+      "Keyword": {
+        "Keyword": "suction cup[ hooks",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71NEsRgJNhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81EPGqqLxVL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71+rERjPjEL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81dePNX5BzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71jA7xiqGHL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81f7nDYGW0L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71+fZszbbiL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71qu6WxhrrL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61-RJQlsEvL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71xDQX0xKcL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0DFLZ5FX4",
+          "B0FBM4FN46",
+          "B0GD7R74V3",
+          "B09C5JJKY7",
+          "B01FGWVEKG",
+          "B0GHV6S7QL",
+          "B09XM3ZD6R",
+          "B0D9NMBBKH",
+          "B093WP89YR",
+          "B0951NCR9Z"
+        ],
+        "Update": "20261110",
+        "Rank": 1204160,
+        "SearchVolume": 10,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 3,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 10323,
+        "RankChangeOfWeekly": 795840,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 36.66,
+        "ShareConversionRate": 34.48,
+        "Top3asin": [
+          "B0DFLZ5FX4,18.33%,20.69%",
+          "B0FBM4FN46,10.00%,10.34%",
+          "B0GD7R74V3,8.33%,3.45%"
+        ],
+        "Top3Brand": [
+          "KORCCI",
+          "Scaups",
+          "Antimbee"
+        ],
+        "Top3Category": [
+          "Home Improvement",
+          "Home",
+          "Office Products"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 34.48,
+        "AvgPrice": 11.7,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 36.66,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化优质词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 0,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "SP广告"
+      ],
+      "AdPosition": "第2页，第63/64位",
+      "AdPositionDate": "2026-11-18 06:18",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "￼suction cups",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/71NEsRgJNhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81+P5+aR7AL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81EPGqqLxVL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61RRPiZiZ4L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81fd3svrAXL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61c1ROSc6-L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81dePNX5BzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61lozMU52eL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/614rjRVDFQL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71BI7YeID4L._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0DFLZ5FX4",
+          "B0DXPN8NM6",
+          "B0FBM4FN46",
+          "B08ZS7MV1K",
+          "B0H9M3M2HD",
+          "B07TSMLHSK",
+          "B09C5JJKY7",
+          "B000KWTXZ6",
+          "B0H25LCS52",
+          "B08K3N2XCK"
+        ],
+        "Update": "20261117",
+        "Rank": 1778836,
+        "SearchVolume": 13,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 2,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 1756,
+        "RankChangeOfWeekly": 221164,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 30.23,
+        "ShareConversionRate": 41.67,
+        "Top3asin": [
+          "B0DFLZ5FX4,18.60%,16.67%",
+          "B0CNH254FC,6.98%,8.33%",
+          "B0H25LCS52,4.65%,16.67%"
+        ],
+        "Top3Brand": [
+          "KORCCI",
+          "AccEncyc",
+          "Seesii"
+        ],
+        "Top3Category": [
+          "Home Improvement",
+          "Biss",
+          "Home"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "核心词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 41.67,
+        "AvgPrice": 22.05,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 30.23,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "精准流量词",
+        "精准长尾词",
+        "转化优质词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 100,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "品牌广告"
+      ],
+      "AdPosition": "第1页，第13/70位",
+      "AdPositionDate": "2026-11-25 03:37",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "corner wall mounted shower shelves",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/817xXPzGrsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81GwWzJms5L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ZME0VKHvL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81Aq-arAl8L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71fg625x90L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71qo5eAZRdL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71YjoNKFUsL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71G3etWouaL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81NifidIWHL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0GCN5SJY5",
+          "B0GD7CF2KB",
+          "B09QCC6FZL",
+          "B0BLSCY6PR",
+          "B0CMJ8H7ZD",
+          "B0G4QQR2Y2",
+          "B0B81LSL6Q",
+          "B0BB7PBPC3",
+          "B09V17QVT6",
+          "B0DPPP1DXF"
+        ],
+        "Update": "20261125",
+        "Rank": 1304578,
+        "SearchVolume": 20,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 5,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": -9999,
+        "ProductCount": 2847,
+        "RankChangeOfWeekly": 695422,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 30.16,
+        "ShareConversionRate": 38.45,
+        "Top3asin": [
+          "B0CMJ8H7ZD,12.70%,7.69%",
+          "B0GCN5SJY5,9.52%,15.38%",
+          "B0GD7CF2KB,7.94%,15.38%"
+        ],
+        "Top3Brand": [
+          "YASONIC",
+          "Sakugi",
+          "Veken"
+        ],
+        "Top3Category": [
+          "Home",
+          "Furniture",
+          ""
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 38.45,
+        "AvgPrice": 25.87,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 30.16,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化流失词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 100,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "SP广告"
+      ],
+      "AdPosition": "第2页，第58/60位",
+      "AdPositionDate": "2026-12-01 06:57",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "heavy duty suction cup hooks for inside shower",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/81dePNX5BzL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71Eh04-WCcS._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81Y375h9-RL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71UhnAgeh6L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71NEsRgJNhL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71ySnf2gsHL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61CK8bskZcL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71nE-Odh97L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/81f8hqG03pL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71iEQrkq-0L._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B09C5JJKY7",
+          "B08GRZ3H3C",
+          "B0GVDMC946",
+          "B08T1YNLDX",
+          "B0DFLZ5FX4",
+          "B0DNLSFNHD",
+          "B07JLPR5PJ",
+          "B01MR6FH6O",
+          "B07NB4XY2L",
+          "B0GGYQNCBY"
+        ],
+        "Update": "20261125",
+        "Rank": 1752049,
+        "SearchVolume": 15,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 8,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 4493,
+        "RankChangeOfWeekly": 247951,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 34.04,
+        "ShareConversionRate": 20,
+        "Top3asin": [
+          "B09C5JJKY7,23.40%,0.00%",
+          "B0DFLZ5FX4,6.38%,10.00%",
+          "B08GRZ3H3C,4.26%,10.00%"
+        ],
+        "Top3Brand": [
+          "Antimbee",
+          "VIS'V",
+          "KORCCI"
+        ],
+        "Top3Category": [
+          "Home Improvement",
+          "Home",
+          "Office Products"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词,属性词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 20,
+        "AvgPrice": 12.31,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 34.04,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    },
+    {
+      "KeywordType": [
+        "转化平稳词"
+      ],
+      "OrganicTrafficRatio": 0,
+      "SearchConversionRate": 100,
+      "ShowType": "广告位",
+      "ShowShare": -1,
+      "PositionType": [
+        "SP广告"
+      ],
+      "AdPosition": "第2页，第11/57位",
+      "AdPositionDate": "2026-12-01 01:52",
+      "SearchPosition": null,
+      "SearchPositionDate": null,
+      "Keyword": {
+        "Keyword": "shower grip handle",
+        "KeywordCNName": "",
+        "Images": [
+          "https://m.media-amazon.com/images/I/61y4vkK27-L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61eV4WkbPGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/41QvAJgYCCL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/51J8DXee2bL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/71-Tb-KmAGL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61KfRCckp2L._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61ARHf84mWL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/712b8JCCxNL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/518VREA8kNL._AC_UL320_.jpg",
+          "https://m.media-amazon.com/images/I/61VUwzYlfAL._AC_UL320_.jpg"
+        ],
+        "ImagesFromAsin": [
+          "B0CVXMZNMS",
+          "B0CBVW9S29",
+          "B0C4N4J4HQ",
+          "B0BX3TQN6Y",
+          "B0GZ3Y8N8Y",
+          "B0G5NZN51X",
+          "B0CVXCS834",
+          "B0006FHB5Q",
+          "B0CP38K767",
+          "B0C4KHWB9Q"
+        ],
+        "Update": "20261125",
+        "Rank": 1694143,
+        "SearchVolume": 18,
+        "SearchVolumeTrend": null,
+        "SearchRankTrend": null,
+        "ClickOf90D": -1,
+        "SalesVolumeOf90D": 0,
+        "WordCount": 3,
+        "SearchConversionRateD90": -1,
+        "ClickConversionRateD90": -1,
+        "SearchConversionRate": 0,
+        "ProductCount": 17804,
+        "RankChangeOfWeekly": 305857,
+        "Cpc": 0,
+        "CpcRange": [
+          0,
+          0
+        ],
+        "SearchVolumeGrowthRateTrend": [
+          0,
+          0,
+          0
+        ],
+        "ShareClickRate": 48.99,
+        "ShareConversionRate": 50,
+        "Top3asin": [
+          "B0GZ3Y8N8Y,18.37%,10.00%",
+          "B0CVXMZNMS,16.33%,20.00%",
+          "B0CBVW9S29,14.29%,20.00%"
+        ],
+        "Top3Brand": [
+          "LEVERLOC",
+          "TAILI",
+          "HACLIPPER"
+        ],
+        "Top3Category": [
+          "Home Improvement",
+          "Biss",
+          "Home"
+        ],
+        "Season": "均衡",
+        "Department": null,
+        "KeywordCategory": "场景词",
+        "TheoreticalACOSD90": -1,
+        "BuyMonopoly": 50,
+        "AvgPrice": 26.67,
+        "CpcStorm": -1,
+        "NinetySearchVolume": 0,
+        "NinetyBuyVolume": 0,
+        "ViewMonopoly": 48.99,
+        "NinetyClickTotal": 0,
+        "NinetyClickShare": 0
+      }
+    }
+  ]
+}

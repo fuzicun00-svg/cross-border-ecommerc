@@ -1,0 +1,41 @@
+{
+  "RequestLeft": 24490,
+  "RequestConsumed": 5,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "CustomerSay": "Customers find the shower caddy to be of good quality and consider the price perfect. However, the adhesion receives mixed feedback, with some customers reporting that the adhesive is very strong while others say it doesn’t adhere to the wall.",
+    "Details": [
+      {
+        "Keyword": "value for money",
+        "Content": "Customers find the shower caddy to be good value for money.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 7,
+        "Positive": 5,
+        "Negative": 2,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "adhesion",
+        "Content": "Customers have mixed experiences with the shower caddy’s adhesion: while some find the adhesive very strong and say it holds up well, others report that it doesn’t stay attached to the shower wall.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 10,
+        "Positive": 3,
+        "Negative": 7,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "quality",
+        "Content": "Customers find the shower caddy to be a great product.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 8,
+        "Positive": 7,
+        "Negative": 1,
+        "UpdateTime": "2026-12-04"
+      }
+    ]
+  }
+}

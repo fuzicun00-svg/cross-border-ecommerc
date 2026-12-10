@@ -1,0 +1,468 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: AMZ01 · 美国站家居选品 · 数据基准 2026-12-09
+      - navigation "报告操作" [ref=e6]:
+        - link "报告" [ref=e7] [cursor=pointer]:
+          - /url: ./选品调研报告.md
+          - text: 报告
+          - generic [aria-hidden] [ref=e8]: ↗
+        - button "导出当前候选" [ref=e9] [cursor=pointer]:
+          - generic [aria-hidden] [ref=e10]: ↓
+          - text: 导出当前候选
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - heading "角落吸盘淋浴置物架：新品 51 天，估算 686 件/月" [level=1] [ref=e13]
+        - paragraph [ref=e14]: Home & Kitchen › Shower Caddies（85969011） · Amazon US · 30 日销量为数据商估算
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - generic [ref=e17]: 决策结论
+            - strong [ref=e18]: 打样验证 · 暂缓备货
+          - generic [ref=e20]:
+            - generic [ref=e21]: 对标焦点
+            - strong [ref=e22]: Mustorn · $31.99 · 3.6 星 / 110 条
+          - generic [ref=e23]:
+            - generic [ref=e24]: 费用后毛利（非净利）
+            - strong [ref=e25]: 59.55% · $19.05 / 套
+        - paragraph [ref=e26]: 混合类目筛选第 4 / 101 · 排名分 55.76 / 100 · 不代表盈利或成功概率
+      - img "Mustorn 双件装角落吸盘淋浴置物架商品图" [ref=e27]
+  - region "市场速览" [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - heading "市场速览" [level=2] [ref=e32]
+          - paragraph [ref=e33]: Shower Caddies 节点范围较宽，包含多种安装形态；月销与销售额均为估算。
+        - generic [ref=e34]: Sorftime 快照 · 2026-12-09
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - strong [ref=e37]: 4,243,342
+          - text: 节点月销（件）
+          - generic [ref=e38]: Shower Caddies · 估算
+        - generic [ref=e39]:
+          - strong [ref=e40]: $93.34M
+          - text: 节点月销售额
+          - generic [ref=e41]: 均价 $27.52 · 估算
+        - generic [ref=e42]:
+          - strong [ref=e43]: "-7.44%"
+          - text: 滚动 12 月同比
+          - generic [ref=e44]: 5,627,202 vs 6,079,497 件
+        - generic [ref=e45]:
+          - strong [ref=e46]: "-16.80%"
+          - text: 最近 6 个月同比
+          - generic [ref=e47]: 2026 同期销量 3,078,982 件
+        - generic [ref=e48]:
+          - strong [ref=e49]: 57.17%
+          - text: Top 10 品牌集中度
+          - generic [ref=e50]: 最新完整月：2026-11
+        - generic [ref=e51]:
+          - strong [ref=e52]: 2.56%
+          - text: 近 3 月新品销量占比
+          - generic [ref=e53]: 116 款 · 108,729 件
+  - region "类目销量趋势" [ref=e54]:
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - heading "类目销量趋势" [level=2] [ref=e58]
+          - paragraph [ref=e59]: 24 个完整月份；2026 年 12 月未纳入，同比比较采用同月区间。
+        - generic [ref=e60]: 估算销量 · 非 Amazon 报告订单
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - img "Shower Caddies 类目 24 个月估算销量趋势柱状图" [ref=e64]
+          - generic [aria-hidden] [ref=e65]:
+            - generic [ref=e66]: 2024-12 至 2025-12
+            - generic [ref=e68]: 2026-01 至 2026-11
+        - complementary [ref=e70]:
+          - heading "读数提示" [level=3] [ref=e71]
+          - paragraph [ref=e72]:
+            - strong [ref=e73]: "-16.80% · 3,078,982 vs 3,700,708 件"
+            - text: 最近 6 个月同比，按 2026-06 至 2026-11 对比 2025 同期。
+          - paragraph [ref=e74]:
+            - strong [ref=e75]: "-7.44% · 5,627,202 vs 6,079,497 件"
+            - text: 滚动 12 个月同比，按 2025-12 至 2026-11 对比前 12 个完整月。
+          - paragraph [ref=e76]: 该节点并非“角落吸盘置物架”专属市场。下一步需复查目标 ASIN 的近 30 / 90 天趋势和变体关系。
+  - region "目标单品与利润门槛" [ref=e77]:
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - heading "目标单品与利润门槛" [level=2] [ref=e81]
+          - paragraph [ref=e82]: 平台费后数值尚未扣采购、头程、广告、退货和固定费用。
+        - generic [ref=e83]: 仅支持打样 / 询价
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - img "Mustorn 角落吸盘淋浴置物架" [ref=e87]
+            - generic [ref=e88]:
+              - heading "2 Pack Corner Shower Caddy Suction Cup with Towel Bar & Hooks, Gray" [level=3] [ref=e89]
+              - paragraph [ref=e90]: B0HF43SC3H · Mustorn
+              - paragraph [ref=e91]: 2-pack corner suction-cup shower organizer, aluminum, towel bar and hooks
+              - link "查看 Amazon 商品" [ref=e92] [cursor=pointer]:
+                - /url: https://www.amazon.com/dp/B0HF43SC3H
+                - text: 查看 Amazon 商品 ↗
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - strong [ref=e95]: "686"
+              - text: 近 30 日估算销量
+            - generic [ref=e96]:
+              - strong [ref=e97]: 3.6 / 110
+              - text: 星级 / 评价数
+            - generic [ref=e98]:
+              - strong [ref=e99]: "#4 · 55.76"
+              - text: 混合池排名 / 分数
+        - generic [ref=e100]:
+          - heading "单套费用情景（USD）" [level=3] [ref=e101]
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - term [ref=e104]: 成交价
+              - definition [ref=e105]: $31.99
+            - generic [ref=e106]:
+              - term [ref=e107]: Referral（15%）
+              - definition [ref=e108]: −$4.80
+            - generic [ref=e109]:
+              - term [ref=e110]: 广告（TACoS 20%）
+              - definition [ref=e111]: −$6.40
+            - generic [ref=e112]:
+              - term [ref=e113]: FBA 费用
+              - definition [ref=e114]: −$8.14
+            - generic [ref=e115]:
+              - term [ref=e116]: 其他预留
+              - definition [ref=e117]: −$1.00
+            - generic [ref=e118]:
+              - term [ref=e119]: 目标贡献（15%）
+              - definition [ref=e120]: −$4.80
+            - generic [ref=e121]:
+              - term [ref=e122]: 到仓成本上限（保守向下取整）
+              - definition [ref=e123]: ≤ $6.85
+          - paragraph [ref=e124]: 精确反推 $6.86；展示上限向下取整至美分。
+          - generic [ref=e125]: 未取得供应商书面两件套报价。若实测到仓成本高于上限，先放弃该 SKU 或重做轻量化组合，不以 59.55% 平台费后毛利率代替净利。
+  - region "验证闸门" [ref=e126]:
+    - generic [ref=e127]:
+      - generic [ref=e129]:
+        - heading "验证闸门" [level=2] [ref=e130]
+        - paragraph [ref=e131]: “未知”保持为缺口，不按通过处理。
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - heading "产品与市场" [level=3] [ref=e134]
+          - generic [ref=e135]:
+            - generic [ref=e136]: 需求趋势
+            - generic [ref=e137]:
+              - generic [ref=e138]: 待复查
+              - text: 类目近 12 个月同比为负；目标 ASIN 年龄短，不能外推为稳定月速。
+          - generic [ref=e139]:
+            - generic [ref=e140]: 吸附体验
+            - generic [ref=e141]:
+              - generic [ref=e142]: 弱信号
+              - text: CustomerSay 仅 10 条粘附提及（7 负 / 3 正）；低星原始评论未返回数据。
+          - generic [ref=e143]:
+            - generic [ref=e144]: 样品测试
+            - generic [ref=e145]:
+              - generic [ref=e146]: 未执行
+              - text: 瓷砖、玻璃、纹理墙面分别测安装、承重、滑移与反复取放。
+        - generic [ref=e147]:
+          - heading "投入与合规" [level=3] [ref=e148]
+          - generic [ref=e149]:
+            - generic [ref=e150]: 供应成本
+            - generic [ref=e151]:
+              - generic [ref=e152]: 缺报价
+              - text: 两家书面报价、MOQ、箱规与交期均待确认；到仓成本门槛 $6.85 / 套。
+          - generic [ref=e153]:
+            - generic [ref=e154]: 专利清查
+            - generic [ref=e155]:
+              - generic [ref=e156]: 未验证
+              - text: 关键词检索 19 项需人工复核；尚无图搜、法律状态及权利要求比对。
+          - generic [ref=e157]:
+            - generic [ref=e158]: 预算
+            - generic [ref=e159]:
+              - generic [ref=e160]: 未提供
+              - text: 需按 MOQ、样品、广告测试和周转资金核对首单承受度。
+  - region "候选池全排序" [ref=e161]:
+    - generic [ref=e162]:
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - heading "候选池全排序" [level=2] [ref=e165]
+          - paragraph [ref=e166]: Top 100 类目商品 + 90 日新品筛选结果去重；混合类目，不等于同规格竞品榜。
+        - generic [ref=e167]: 101 个 ASIN
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - generic [ref=e170]: 搜索 ASIN / 品牌 / 标题
+          - searchbox "搜索 ASIN / 品牌 / 标题" [ref=e171]
+        - generic [ref=e172]:
+          - generic [ref=e173]: 显示范围
+          - combobox "显示范围" [ref=e174]:
+            - option "前 20" [selected]
+            - option "前 50"
+            - option "全部 101"
+        - generic [ref=e175]:
+          - generic [ref=e176]: 最低分数
+          - combobox "最低分数" [ref=e177]:
+            - option "全部" [selected]
+            - option "50 分"
+            - option "55 分"
+        - generic [ref=e178]: 显示 20 / 101 个候选
+      - generic "候选池表格，可横向滚动" [ref=e179]:
+        - table [ref=e180]:
+          - rowgroup [ref=e181]:
+            - row [ref=e182]:
+              - columnheader "排名 ↕" [ref=e183]:
+                - button "排名 ↕" [ref=e184] [cursor=pointer]
+              - columnheader "ASIN / 品牌 ↕" [ref=e185]:
+                - button "ASIN / 品牌 ↕" [ref=e186] [cursor=pointer]
+              - columnheader "商品标题 ↕" [ref=e187]:
+                - button "商品标题 ↕" [ref=e188] [cursor=pointer]
+              - columnheader "价格 ↕" [ref=e189]:
+                - button "价格 ↕" [ref=e190] [cursor=pointer]
+              - columnheader "月销估算 ↕" [ref=e191]:
+                - button "月销估算 ↕" [ref=e192] [cursor=pointer]
+              - columnheader "星级 ↕" [ref=e193]:
+                - button "星级 ↕" [ref=e194] [cursor=pointer]
+              - columnheader "评价数 ↕" [ref=e195]:
+                - button "评价数 ↕" [ref=e196] [cursor=pointer]
+              - columnheader "上架天数 ↕" [ref=e197]:
+                - button "上架天数 ↕" [ref=e198] [cursor=pointer]
+              - columnheader "综合分 ↕" [ref=e199]:
+                - button "综合分 ↕" [ref=e200] [cursor=pointer]
+          - rowgroup [ref=e201]:
+            - row [ref=e202]:
+              - cell "1" [ref=e203]
+              - cell [ref=e204]:
+                - strong [ref=e205]: B0GWQMBBGJ
+                - text: Yorshvil
+              - cell "9 Pack Shower Caddy Adhesive Replacement, Strong Waterproof Transparent Adhesive Strips, No Drilling Shower Shelf Adhesive Hooks for Bathroom Shelves, Corner Basket, Soap Holder & Kitchen Racks" [ref=e206]
+              - cell "$5.49" [ref=e207]
+              - cell "2,848" [ref=e208]
+              - cell "4.4" [ref=e209]
+              - cell "185" [ref=e210]
+              - cell "233" [ref=e211]
+              - cell "57.87" [ref=e212]
+            - row [ref=e213]:
+              - cell "2" [ref=e214]
+              - cell [ref=e215]:
+                - strong [ref=e216]: B0G4QQR2Y2
+                - text: Veken
+              - cell "Veken Corner Shower Caddy 3-Pack, Advanced Rustproof Design&Stable Storage" [ref=e217]
+              - cell "$17.99" [ref=e218]
+              - cell "14,962" [ref=e219]
+              - cell "4.4" [ref=e220]
+              - cell "1,417" [ref=e221]
+              - cell "320" [ref=e222]
+              - cell "56.48" [ref=e223]
+            - row [ref=e224]:
+              - cell "3" [ref=e225]
+              - cell [ref=e226]:
+                - strong [ref=e227]: B0C1G78CY2
+                - text: EUDELE
+              - cell "Shower Caddy 2 Pack,Adhesive Shower Organizer for Bathroom Storage&Home Decor&Kitchen organizers and storage,No Drilling,Large Capacity,Rustproof Stainless Steel Bathroom Organizer,Bathroom Decor Sets" [ref=e228]
+              - cell "$14.99" [ref=e229]
+              - cell "40,192" [ref=e230]
+              - cell "4.5" [ref=e231]
+              - cell "2,381" [ref=e232]
+              - cell "1,345" [ref=e233]
+              - cell "56.29" [ref=e234]
+            - row [ref=e235]:
+              - cell "4" [ref=e236]
+              - cell "B0HF43SC3H Mustorn 样品方向" [ref=e237]:
+                - strong [ref=e238]: B0HF43SC3H
+                - text: Mustorn
+                - generic [ref=e239]: 样品方向
+              - cell "2 Pack Corner Shower Caddy Suction Cup with Towel Bar & Hooks, Gray" [ref=e240]
+              - cell "$31.99" [ref=e241]
+              - cell "686" [ref=e242]
+              - cell "3.6" [ref=e243]
+              - cell "110" [ref=e244]
+              - cell "51" [ref=e245]
+              - cell "55.76" [ref=e246]
+            - row [ref=e247]:
+              - cell "5" [ref=e248]
+              - cell [ref=e249]:
+                - strong [ref=e250]: B0FF9TC3D2
+                - text: Voldra
+              - cell "Voldra Shower Caddy Suction Cup, 2 Pack Shower Shelves for Inside Shower No Drilling, Aluminum Suction Showers Organizer with Towel Bar & Hooks Removable Bathroom Shelf Storage Rack(Gray)" [ref=e251]
+              - cell "$31.99" [ref=e252]
+              - cell "2,613" [ref=e253]
+              - cell "4.1" [ref=e254]
+              - cell "814" [ref=e255]
+              - cell "477" [ref=e256]
+              - cell "55.66" [ref=e257]
+            - row [ref=e258]:
+              - cell "6" [ref=e259]
+              - cell [ref=e260]:
+                - strong [ref=e261]: B0FMY17ZG5
+                - text: JOTPE
+              - cell "JOTPE Shower Caddy Suction Cup, No Drill Shower Shelves for Bath, 2 Pack" [ref=e262]
+              - cell "$28.49" [ref=e263]
+              - cell "1,818" [ref=e264]
+              - cell "4.5" [ref=e265]
+              - cell "293" [ref=e266]
+              - cell "450" [ref=e267]
+              - cell "55.61" [ref=e268]
+            - row [ref=e269]:
+              - cell "7" [ref=e270]
+              - cell [ref=e271]:
+                - strong [ref=e272]: B0G572NXY9
+                - text: Voldra
+              - cell "Voldra Corner Shower Caddy Suction Cup, Aluminum Corner Shower Shelves for Wall No Drilling, Large Suction Cup Shower Organizer with Towel Bar & Hooks Removable Bathroom Storage Rack(2 Pack-Gray)" [ref=e273]
+              - cell "$32.99" [ref=e274]
+              - cell "2,982" [ref=e275]
+              - cell "3.7" [ref=e276]
+              - cell "1,164" [ref=e277]
+              - cell "345" [ref=e278]
+              - cell "55.21" [ref=e279]
+            - row [ref=e280]:
+              - cell "8" [ref=e281]
+              - cell [ref=e282]:
+                - strong [ref=e283]: B0GY46JDW1
+                - text: VOLPONE
+              - cell "VOLPONE Corner Shower Caddy Suction Cup, 2 Pack Shower Shelves No Drilling, Showers Organizer Storage with Towel Bar & Removable Hooks, Bathroom Shower Shelf Rack for Inside Showers" [ref=e284]
+              - cell "$26.99" [ref=e285]
+              - cell "1,115" [ref=e286]
+              - cell "3.6" [ref=e287]
+              - cell "284" [ref=e288]
+              - cell "208" [ref=e289]
+              - cell "55.09" [ref=e290]
+            - row [ref=e291]:
+              - cell "9" [ref=e292]
+              - cell [ref=e293]:
+                - strong [ref=e294]: B0FBRH789D
+                - text: YASONIC
+              - cell "YASONIC 9-Pack Shower Caddy Adhesive Replacement - Transparent Shower Adhesive Strips, No Drilling Hooks for Bath Storage Shelves, Kitchen Racks, Basket & Soap Holder" [ref=e295]
+              - cell "$9.99" [ref=e296]
+              - cell "4,864" [ref=e297]
+              - cell "4.6" [ref=e298]
+              - cell "1,095" [ref=e299]
+              - cell "509" [ref=e300]
+              - cell "54.63" [ref=e301]
+            - row [ref=e302]:
+              - cell "10" [ref=e303]
+              - cell [ref=e304]:
+                - strong [ref=e305]: B0HFVC7QB3
+                - text: HAMITOR
+              - cell "HAMITOR Shower Caddy Tension Pole 4-Tier Corner Storage Bathroom Essentials" [ref=e306]
+              - cell "$29.98" [ref=e307]
+              - cell "2,569" [ref=e308]
+              - cell "4.6" [ref=e309]
+              - cell "79" [ref=e310]
+              - cell "104" [ref=e311]
+              - cell "54.22" [ref=e312]
+            - row [ref=e313]:
+              - cell "11" [ref=e314]
+              - cell [ref=e315]:
+                - strong [ref=e316]: B0FR8NVTX7
+                - text: Aitatty
+              - 'cell "Adjustable Shower Caddy Tension Pole: Rustproof Corner Bathroom Shelves" [ref=e317]'
+              - cell "$37.99" [ref=e318]
+              - cell "8,527" [ref=e319]
+              - cell "4.4" [ref=e320]
+              - cell "1,144" [ref=e321]
+              - cell "253" [ref=e322]
+              - cell "54.19" [ref=e323]
+            - row [ref=e324]:
+              - cell "12" [ref=e325]
+              - cell [ref=e326]:
+                - strong [ref=e327]: B0BL1BB3ZT
+                - text: HopeFire
+              - cell "8 Pack Shower Caddy Adhesive for Replacement, Strong Transparent Adhesive for Shower Caddy Sticky Pads, No Drilling for Corner Shelf Basket, Bathroom Storage Shelves, Kitchen Racks and Soap Holder" [ref=e328]
+              - cell "$9.99" [ref=e329]
+              - cell "1,558" [ref=e330]
+              - cell "4.4" [ref=e331]
+              - cell "1,061" [ref=e332]
+              - cell "1,478" [ref=e333]
+              - cell "53.99" [ref=e334]
+            - row [ref=e335]:
+              - cell "13" [ref=e336]
+              - cell [ref=e337]:
+                - strong [ref=e338]: B0FNBRL12K
+                - text: MSAICOE
+              - cell "MSAICOE Adjustable Shower Caddy Hanging for Handheld Showerheads - Never Rust Shower Hanging Organizer, Upgraded Bathroom Shower Rack with Soap Basket, Hooks and Toothbrush Holder (Silver)" [ref=e339]
+              - cell "$25.99" [ref=e340]
+              - cell "1,522" [ref=e341]
+              - cell "4.5" [ref=e342]
+              - cell "312" [ref=e343]
+              - cell "413" [ref=e344]
+              - cell "53.84" [ref=e345]
+            - row [ref=e346]:
+              - cell "14" [ref=e347]
+              - cell [ref=e348]:
+                - strong [ref=e349]: B0H3NFD4TB
+                - text: HAMITOR
+              - cell "HAMITOR Shower Caddy Tension Pole, 4-Tier No Drill Corner Shower Organizer" [ref=e350]
+              - cell "$39.99" [ref=e351]
+              - cell "2,507" [ref=e352]
+              - cell "4.3" [ref=e353]
+              - cell "317" [ref=e354]
+              - cell "167" [ref=e355]
+              - cell "53.60" [ref=e356]
+            - row [ref=e357]:
+              - cell "15" [ref=e358]
+              - cell [ref=e359]:
+                - strong [ref=e360]: B0GWHW85FB
+                - text: CISIREE
+              - cell "CISIREE 360° Rotating Tension Pole Caddy – 4-Tier Corner Shower Organizer, Height Adjustable 33“–124“, Space-Saving for Bathroom, Kitchen Counter, Cabinet Gaps & Bathtub (black)" [ref=e361]
+              - cell "$52.98" [ref=e362]
+              - cell "909" [ref=e363]
+              - cell "4.6" [ref=e364]
+              - cell "97" [ref=e365]
+              - cell "187" [ref=e366]
+              - cell "53.48" [ref=e367]
+            - row [ref=e368]:
+              - cell "16" [ref=e369]
+              - cell [ref=e370]:
+                - strong [ref=e371]: B0CGHVZ3FN
+                - text: Lsnisni
+              - cell "Lsnisni 14 Pack Shower Caddy Adhesive Replacement, Strong Adhesive Hooks, Waterproof Shower Adhesive Strips, No Drilling, for Bathroom Storage Shelves and Kitchen Racks" [ref=e372]
+              - cell "$7.98" [ref=e373]
+              - cell "12,803" [ref=e374]
+              - cell "4.6" [ref=e375]
+              - cell "4,117" [ref=e376]
+              - cell "1,173" [ref=e377]
+              - cell "53.28" [ref=e378]
+            - row [ref=e379]:
+              - cell "17" [ref=e380]
+              - cell [ref=e381]:
+                - strong [ref=e382]: B0GSQNTX5G
+                - text: YASONIC
+              - cell "YASONIC Corner Shower Caddy Tension Pole, Adjustable Shower Shelves, Rust-Resistant Shower Organizer, No-Drill 3-Step Installation, Bathroom Shelves for Renters & Family, Black" [ref=e383]
+              - cell "$39.99" [ref=e384]
+              - cell "2,230" [ref=e385]
+              - cell "4.6" [ref=e386]
+              - cell "372" [ref=e387]
+              - cell "217" [ref=e388]
+              - cell "53.27" [ref=e389]
+            - row [ref=e390]:
+              - cell "18" [ref=e391]
+              - cell [ref=e392]:
+                - strong [ref=e393]: B0CGJ2DJJ1
+                - text: AKTECKE
+              - cell "Hanging Shower Caddy Over Showerhead - Rustproof No Drill Shower Organizer" [ref=e394]
+              - cell "$24.99" [ref=e395]
+              - cell "5,164" [ref=e396]
+              - cell "4.5" [ref=e397]
+              - cell "2,922" [ref=e398]
+              - cell "1,176" [ref=e399]
+              - cell "53.14" [ref=e400]
+            - row [ref=e401]:
+              - cell "19" [ref=e402]
+              - cell [ref=e403]:
+                - strong [ref=e404]: B0HNJKSJZ9
+                - text: HAMITOR
+              - cell "HAMITORCornerShowerCaddyTensionPole,4TierRust-ResistantOrganizer" [ref=e405]
+              - cell "$29.99" [ref=e406]
+              - cell "7,613" [ref=e407]
+              - cell "4.5" [ref=e408]
+              - cell "615" [ref=e409]
+              - cell "50" [ref=e410]
+              - cell "53.08" [ref=e411]
+            - row [ref=e412]:
+              - cell "20" [ref=e413]
+              - cell [ref=e414]:
+                - strong [ref=e415]: B0B914ZFCY
+                - text: Joqixon
+              - cell "Joqixon Upgraded Extended Length Shower Organizer with Hooks, Rustproof Shampoo Soap Holder, Large Hanging Bathroom Caddy" [ref=e416]
+              - cell "$16.99" [ref=e417]
+              - cell "14,061" [ref=e418]
+              - cell "4.4" [ref=e419]
+              - cell "4,492" [ref=e420]
+              - cell "1,559" [ref=e421]
+              - cell "53.01" [ref=e422]
+      - paragraph [ref=e423]: 综合分按六维相对模型计算，不是销量预测或盈利承诺。月销为数据商估算；利润字段缺失的候选以中性分 50 参与排序，并在 CSV 标记。
+  - generic [ref=e424]:
+    - generic [ref=e425]: 证据台账 7 条记录，完整性校验通过 · 估算项已标注
+    - generic [ref=e426]: 报告与原始证据见同目录文件

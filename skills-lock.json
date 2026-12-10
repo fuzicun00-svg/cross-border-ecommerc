@@ -1,0 +1,93 @@
+{
+  "skills": {
+    "audit-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "2e27b9561bf88ca3a4b085aa235668e05c7e2584d2c6b929f5b1af71a5d240d5",
+      "installMode": "copy",
+      "skillPath": "skills/audit-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "commit-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "4a9d82bedb1b821e35ef633e6a5c4493cc6b94114bcb96ceca586acf585fc86a",
+      "installMode": "copy",
+      "skillPath": "skills/commit-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "help-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "213d2ef68555a34ee734f7fcb91c752286d946f2add37b3222945e9d971f7af2",
+      "installMode": "copy",
+      "skillPath": "skills/help-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "init-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "becf5770216319d1008a109d53ec94f2811a5f654e24d84824a16cadb22414b9",
+      "installMode": "copy",
+      "skillPath": "skills/init-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "new-issue-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "bc0909d91f674e7d80e154294fc1cb1da75ea5851ae458775933009aaf412182",
+      "installMode": "copy",
+      "skillPath": "skills/new-issue-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "prime-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "9f6d11a06a16dad40554d7a3ddaac7ee10268f83961bac08799be242dfff0c6b",
+      "installMode": "copy",
+      "skillPath": "skills/prime-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "quickfix-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "adbc3ed67941aca61e05bf53c482836fdb69010ed4045b26cdd28a857adc183c",
+      "installMode": "copy",
+      "skillPath": "skills/quickfix-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "resolve-issue-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "e6f9abe3de139587bf10a57ac3d388e99cf6638a2f03c60ba96fe0539aa079fe",
+      "installMode": "copy",
+      "skillPath": "skills/resolve-issue-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "start-issue-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "6800219155418a918cd837ac9a0bec3a04e806c3bbca49bdb3f90d3296a3979f",
+      "installMode": "copy",
+      "skillPath": "skills/start-issue-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "vision-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "6edb8574f56f6585365a2b103eb546326ba8f4db1200a3abaa65d0aa6223e3bc",
+      "installMode": "copy",
+      "skillPath": "skills/vision-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    },
+    "yolo-gnadd": {
+      "commit": "ff93a0ec6c1c8e8435ed6dec4c24950544a0e153",
+      "computedHash": "da908adb932da47572f8a978d18768588f4c11a71212e38cda39d2a02e76422a",
+      "installMode": "copy",
+      "skillPath": "skills/yolo-gnadd/SKILL.md",
+      "source": "AlexHagemeister/gnadd",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

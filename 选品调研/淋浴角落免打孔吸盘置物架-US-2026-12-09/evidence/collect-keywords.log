@@ -1,0 +1,11 @@
+[ok] KeywordSearchResults {"Keyword": "shower caddy", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105858Z-424e6e92 msg=Success left=23375 
+[ok] KeywordSearchResults {"Keyword": "shower caddy corner", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105900Z-eb8f6ee8 msg=Success left=23350 
+[ok] KeywordSearchResults {"Keyword": "shower caddy suction", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105902Z-135e0e56 msg=Success left=23325 
+[ok] KeywordSearchResults {"Keyword": "suction shower caddy", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105904Z-13e82d83 msg=Success left=23300 
+[ok] KeywordSearchResults {"Keyword": "shower caddy adhesive", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105906Z-9c1a53e5 msg=Success left=23275 
+[ok] KeywordSearchResults {"Keyword": "shower shelves", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105908Z-7ae95954 msg=Success left=23250 
+[ok] KeywordSearchResults {"Keyword": "shower organizer", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105910Z-833d4f97 msg=Success left=23225 
+[ok] KeywordSearchResults {"Keyword": "shower shelf", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105912Z-c1dc0a7c msg=Success left=23200 
+[ok] KeywordSearchResults {"Keyword": "corner shower shelf", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105914Z-bf91b7a8 msg=Success left=23175 
+[code=2] KeywordSearchResults {"Keyword": "shower caddy no drilling", "PageIndex": 1, "PositionType": 0, "PageSize": 200} -> ev-20261209T105915Z-cb037924 msg=No data available left=None WARN: 工具返回空数据，已记为 missing；该记录不能支撑 decision-grade。
+WARN: 已记录失败响应 exit=0 api_code=11

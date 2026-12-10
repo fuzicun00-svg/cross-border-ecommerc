@@ -1,0 +1,142 @@
+{
+  "RequestLeft": 24760,
+  "RequestConsumed": 25,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "Page": 1,
+    "PageCount": 1,
+    "Products": [
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 632,
+        "ListingSalesOfDaily": 53186,
+        "ListingSalesOfMonth": 2400968,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer for Kitchen and Bathroom Cabinets Pull Out Storage ",
+        "SubTitle": "2-Pack 2-Tier Sliding Out Drawer Organizer for Pantry, Counter - Adjustable Organization for Home Cabinet Shelves and Drawers",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/815UVduVzoL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H2PWC99R",
+        "ParentAsin": "B0HHMTX635",
+        "Price": 3999,
+        "ListPrice": 4999,
+        "Coupon": 200,
+        "SalesPrice": 3799,
+        "Brand": "Aekenr",
+        "BuyboxSeller": "FEELHOME",
+        "BuyboxSellerId": "A119AOB7CYWWG7",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1146,
+        "FbaDetetail": [
+          962,
+          "1-9:60",
+          "10-12:184"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2083,
+        "ProfitRate": 54.83,
+        "OnlineDate": "2026-09-10",
+        "OnlineDays": 90,
+        "RatingsCount": 58,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            49,
+            "20261208"
+          ]
+        ],
+        "Rank": 25876,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.89,27.89,19.00"
+        ],
+        "Weight": 3828,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2691,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 310,
+        "ListingSalesOfDaily": 21266,
+        "ListingSalesOfMonth": 470890,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lorvain Under Sink Waterproof Mat 34“ x 22“, Silicone Sink Mat, Dark Gray",
+        "SubTitle": "Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Kitchen, Boots, Pets",
+        "Photo": "https://m.media-amazon.com/images/I/71b1GNxg+UL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HLCM17K7",
+        "ParentAsin": "B0HLC9FPH7",
+        "Price": 1599,
+        "ListPrice": 0,
+        "Coupon": 80,
+        "SalesPrice": 1519,
+        "Brand": "Lorvain",
+        "BuyboxSeller": "Lorvain",
+        "BuyboxSellerId": "A1PQOM1UY5XKOO",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 696,
+        "FbaDetetail": [
+          649,
+          "1-9:15",
+          "10-12:47"
+        ],
+        "PlatformFee": 240,
+        "Profit": 583,
+        "ProfitRate": 38.38,
+        "OnlineDate": "2026-11-23",
+        "OnlineDays": 15,
+        "RatingsCount": 23,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            41,
+            "00010101"
+          ]
+        ],
+        "Rank": 19472,
+        "Ratings": 4.9,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "36.20,22.10,6.91"
+        ],
+        "Weight": 789,
+        "ExtraSavings": null,
+        "VariationASINCount": 22,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 544,
+        "Season": null,
+        "EnergyLabel": null
+      }
+    ]
+  }
+}

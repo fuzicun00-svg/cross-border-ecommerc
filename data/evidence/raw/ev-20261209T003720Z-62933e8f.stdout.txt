@@ -1,0 +1,6540 @@
+{
+  "RequestLeft": 24960,
+  "RequestConsumed": 25,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "Page": 1,
+    "PageCount": 7,
+    "Products": [
+      {
+        "ListingSalesVolumeOfDaily": 594,
+        "ListingSalesVolumeOfMonth": 31070,
+        "ListingSalesOfDaily": 1068606,
+        "ListingSalesOfMonth": 55894930,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Winisok Waterproof Under Sink Mat 34“ x 22“, Silicone Mat, Dark Gray",
+        "SubTitle": "Raised Edge Traps Spills & Leaks, Shelf Liner, Cabinet Protector, for Kitchen, Bathroom, Boots, Pets, Home Essentials",
+        "Photo": "https://m.media-amazon.com/images/I/71NUnqiBWbL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CSPKSCP2",
+        "ParentAsin": "B0CX8SLD6N",
+        "Price": 1799,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1799,
+        "Brand": "Winisok",
+        "BuyboxSeller": "Winisok-US",
+        "BuyboxSellerId": "A226OEJT1064Z7",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 645,
+        "FbaDetetail": [
+          615,
+          "1-9:10",
+          "10-12:30"
+        ],
+        "PlatformFee": 270,
+        "Profit": 884,
+        "ProfitRate": 49.14,
+        "OnlineDate": "2024-03-02",
+        "OnlineDays": 1011,
+        "RatingsCount": 9002,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            2,
+            "00010101"
+          ]
+        ],
+        "Rank": 221,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "31.60,22.10,5.00"
+        ],
+        "Weight": 889,
+        "ExtraSavings": null,
+        "VariationASINCount": 63,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 331166,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 642,
+        "ListingSalesVolumeOfMonth": 29345,
+        "ListingSalesOfDaily": 2824158,
+        "ListingSalesOfMonth": 129088655,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "REALINN Under Sink Organizer, L-Shaped 2 Tier Pull Out Cabinet Organizer",
+        "SubTitle": "Slide Out Under Cabinet Storage, For Kitchen and Bathroom, Metal Under Sink Storage with Sliding Drawer, 50 lbs, White 2 Pack",
+        "Photo": "https://m.media-amazon.com/images/I/7190ZkFw6KL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CFQFMC4F",
+        "ParentAsin": "B0D2RHD5Y9",
+        "Price": 4399,
+        "ListPrice": 4599,
+        "Coupon": 0,
+        "SalesPrice": 4399,
+        "Brand": "REALINN",
+        "BuyboxSeller": "REALINN",
+        "BuyboxSellerId": "AZX6UVXJ07V0Z",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1456,
+        "FbaDetetail": [
+          1322,
+          "1-9:54",
+          "10-12:134"
+        ],
+        "PlatformFee": 660,
+        "Profit": 2283,
+        "ProfitRate": 51.9,
+        "OnlineDate": "2023-08-15",
+        "OnlineDays": 1211,
+        "RatingsCount": 16446,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            1,
+            "00010101"
+          ]
+        ],
+        "Rank": 191,
+        "Ratings": 4.4,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "36.09,27.89,26.90"
+        ],
+        "Weight": 2635,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 228470,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 415,
+        "ListingSalesVolumeOfMonth": 18403,
+        "ListingSalesOfDaily": 663585,
+        "ListingSalesOfMonth": 29426397,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Waterproof Under Sink Mat 34“ x 22“, Silicone Mat Kitchen liner",
+        "SubTitle": "BPA-Free Silicone Tray with Raised Lip Protect Cabinets from Leaks, Versatile Home Organizer for Bathroom, Pets, Boots, Floor",
+        "Photo": "https://m.media-amazon.com/images/I/719SguKGBSL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09PRGXY3Y",
+        "ParentAsin": "B0DVPSSCMN",
+        "Price": 1599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1599,
+        "Brand": "SIKADEER",
+        "BuyboxSeller": "Qingfansk",
+        "BuyboxSellerId": "A2HXAKXDSPW4GB",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 671,
+        "FbaDetetail": [
+          629,
+          "1-9:14",
+          "10-12:42"
+        ],
+        "PlatformFee": 240,
+        "Profit": 688,
+        "ProfitRate": 43.03,
+        "OnlineDate": "2022-03-16",
+        "OnlineDays": 1728,
+        "RatingsCount": 11279,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            3,
+            "20261209"
+          ]
+        ],
+        "Rank": 424,
+        "Ratings": 4.7,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "30.40,23.19,7.01"
+        ],
+        "Weight": 980,
+        "ExtraSavings": null,
+        "VariationASINCount": 86,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 227237,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 417,
+        "ListingSalesVolumeOfMonth": 12479,
+        "ListingSalesOfDaily": 1167183,
+        "ListingSalesOfMonth": 34928721,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "DEKAVA Under Sink Organizer 2 Pack, Bathroom Cabinet Organizer, 2 Tier Sliding Cabinet Basket Organizer Drawer, Multi-Purpose Bath Collection Baskets for Bathroom (Black)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81tb2HqIl2L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0B3JJYJSS",
+        "ParentAsin": "B0C7R4GCYY",
+        "Price": 2799,
+        "ListPrice": 4399,
+        "Coupon": 0,
+        "SalesPrice": 2799,
+        "Brand": "DEKAVA",
+        "BuyboxSeller": "MSST",
+        "BuyboxSellerId": "AVRGUT6FVXCH3",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1267,
+        "FbaDetetail": [
+          1051,
+          "1-9:70",
+          "10-12:216"
+        ],
+        "PlatformFee": 420,
+        "Profit": 1112,
+        "ProfitRate": 39.73,
+        "OnlineDate": "2022-07-18",
+        "OnlineDays": 1605,
+        "RatingsCount": 11404,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            6,
+            "00010101"
+          ]
+        ],
+        "Rank": 1069,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "38.1,32.99,20.29"
+        ],
+        "Weight": 1814,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 113019,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 291,
+        "ListingSalesVolumeOfMonth": 10747,
+        "ListingSalesOfDaily": 494118,
+        "ListingSalesOfMonth": 18248406,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "2 Packs Under Sink Pull-Out Storage Organizers, 12.8 Inches, Black",
+        "SubTitle": "Multi-Purpose Cabinet Organizers and Storage for Bathroom & Kitchen",
+        "Photo": "https://m.media-amazon.com/images/I/81Uzxy0bj8L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DNTQ2YNT",
+        "ParentAsin": "B0HHRVLXCB",
+        "Price": 1698,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1698,
+        "Brand": "ukeetap",
+        "BuyboxSeller": "Ukeetap",
+        "BuyboxSellerId": "AC1ICLMVEM1X7",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 865,
+        "FbaDetetail": [
+          786,
+          "1-9:26",
+          "10-12:79"
+        ],
+        "PlatformFee": 255,
+        "Profit": 578,
+        "ProfitRate": 34.04,
+        "OnlineDate": "2025-01-03",
+        "OnlineDays": 704,
+        "RatingsCount": 7023,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            4,
+            "00010101"
+          ]
+        ],
+        "Rank": 586,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.19,21.21,11.20"
+        ],
+        "Weight": 1524,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 186161,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 204,
+        "ListingSalesVolumeOfMonth": 10243,
+        "ListingSalesOfDaily": 938196,
+        "ListingSalesOfMonth": 47107557,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, Thickened L-Shaped 2 Tier Pull Out Cabinet Storage",
+        "SubTitle": "2 Tier Slide Out Under Cabinet Storage Rack, Metal Sliding Drawer Shelf for Kitchen Bathroom Pantry, 50 lbs, Black, 2 Pack",
+        "Photo": "https://m.media-amazon.com/images/I/81qh81qY0QL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CHNL1JYB",
+        "ParentAsin": "B0D3XSCV5L",
+        "Price": 4599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 4599,
+        "Brand": "Kitstorack",
+        "BuyboxSeller": "Kitstorack",
+        "BuyboxSellerId": "A1YBWDCPCLEQIX",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1756,
+        "FbaDetetail": [
+          1558,
+          "1-9:79",
+          "10-12:199"
+        ],
+        "PlatformFee": 690,
+        "Profit": 2153,
+        "ProfitRate": 46.81,
+        "OnlineDate": "2023-10-18",
+        "OnlineDays": 1147,
+        "RatingsCount": 4769,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            7,
+            "00010101"
+          ]
+        ],
+        "Rank": 1054,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.90,36.09,27.89"
+        ],
+        "Weight": 4182,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 144864,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 111,
+        "ListingSalesVolumeOfMonth": 9605,
+        "ListingSalesOfDaily": 166389,
+        "ListingSalesOfMonth": 14397895,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "TigeJoy Under Sink Mats for Kitchen Waterproof 34“ x 22“, Cabinet Liner ",
+        "SubTitle": "Leak-Proof Silicone Mat Sink Protector, Kitchen Essentials Organizer and Storage,Boot or Shoe Tray, Pet Feeding Mat",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/81kWn6cxrUL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CLNXKPZF",
+        "ParentAsin": "B0CYQ2ZGQJ",
+        "Price": 1499,
+        "ListPrice": 1499,
+        "Coupon": 0,
+        "SalesPrice": 1499,
+        "Brand": "TigeJoy",
+        "BuyboxSeller": "TigeJoy",
+        "BuyboxSellerId": "ARWVJJWK1CK7L",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 660,
+        "FbaDetetail": [
+          624,
+          "1-9:12",
+          "10-12:36"
+        ],
+        "PlatformFee": 225,
+        "Profit": 614,
+        "ProfitRate": 40.96,
+        "OnlineDate": "2023-12-11",
+        "OnlineDays": 1093,
+        "RatingsCount": 3726,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            10,
+            "20261208"
+          ]
+        ],
+        "Rank": 2470,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "32.89,22.71,5.69"
+        ],
+        "Weight": 962,
+        "ExtraSavings": null,
+        "VariationASINCount": 67,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 74711,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 135,
+        "ListingSalesVolumeOfMonth": 7298,
+        "ListingSalesOfDaily": 229365,
+        "ListingSalesOfMonth": 12399302,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "FLATO Waterproof Under Sink Mat, 34“ x 22“, Dark Gray ",
+        "SubTitle": "Shelf Liner for Kitchen and Bathroom, Cabinet Protector, Organizers and Storage, Flexible Silicone Drip Tray",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/71JBQVgRhaL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D1QGKMY8",
+        "ParentAsin": "B0D7GTKLT6",
+        "Price": 1699,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1699,
+        "Brand": "FLATO",
+        "BuyboxSeller": "FLATO",
+        "BuyboxSellerId": "A4FR9CTW7RT8Z",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 664,
+        "FbaDetetail": [
+          629,
+          "1-9:11",
+          "10-12:35"
+        ],
+        "PlatformFee": 255,
+        "Profit": 780,
+        "ProfitRate": 45.91,
+        "OnlineDate": "2024-06-05",
+        "OnlineDays": 917,
+        "RatingsCount": 2900,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            9,
+            "20261208"
+          ]
+        ],
+        "Rank": 1927,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": false,
+        "Size": [
+          "30.81,22.00,6.10"
+        ],
+        "Weight": 921,
+        "ExtraSavings": null,
+        "VariationASINCount": 49,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 70684,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 211,
+        "ListingSalesVolumeOfMonth": 6298,
+        "ListingSalesOfDaily": 531509,
+        "ListingSalesOfMonth": 15864662,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sevenblue 2-Pack 2-Tier Height Adjustable Under Sink Organizer & Storage ",
+        "SubTitle": "Multi-purpose storage for kitchen & bathroom cabinet. Extra Large brown shelf, height adjustable design for space-saving.",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/81F8TfxB-HL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DDKSX2CW",
+        "ParentAsin": "B0H79S72JB",
+        "Price": 2519,
+        "ListPrice": 2799,
+        "Coupon": 0,
+        "SalesPrice": 2519,
+        "Brand": "Sevenblue",
+        "BuyboxSeller": "Sevenblue",
+        "BuyboxSellerId": "AFDK065N1LYIM",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 979,
+        "FbaDetetail": [
+          858,
+          "1-9:39",
+          "10-12:121"
+        ],
+        "PlatformFee": 378,
+        "Profit": 1162,
+        "ProfitRate": 46.13,
+        "OnlineDate": "2024-12-05",
+        "OnlineDays": 734,
+        "RatingsCount": 11459,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            5,
+            "20261208"
+          ]
+        ],
+        "Rank": 929,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "37.01,27.00,14.30"
+        ],
+        "Weight": 2740,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 77875,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 163,
+        "ListingSalesVolumeOfMonth": 5605,
+        "ListingSalesOfDaily": 216627,
+        "ListingSalesOfMonth": 7449045,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat, Waterproof Silicone Cabinet Kitchen Liner,Dark Gray 28'X19'",
+        "SubTitle": "BPA-Free Raised-Edge Cabinet Protector & Leak Tray for Bathroom Cabinets, Boots, Pet Feeding Dog & Cat Mats, Dishwasher Safe",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71PpuoajJCL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H59YBFZ5",
+        "ParentAsin": "B0F382P6PY",
+        "Price": 1329,
+        "ListPrice": 1399,
+        "Coupon": 0,
+        "SalesPrice": 1329,
+        "Brand": "Aisslro",
+        "BuyboxSeller": "XIANNIAO01",
+        "BuyboxSellerId": "A2WZZJ6Y4YX2B7",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 605,
+        "FbaDetetail": [
+          584,
+          "1-9:7",
+          "10-12:21"
+        ],
+        "PlatformFee": 199,
+        "Profit": 525,
+        "ProfitRate": 39.5,
+        "OnlineDate": "2026-08-07",
+        "OnlineDays": 124,
+        "RatingsCount": 1968,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            8,
+            "20261208"
+          ]
+        ],
+        "Rank": 1716,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "20.50,18.21,6.60"
+        ],
+        "Weight": 712,
+        "ExtraSavings": null,
+        "VariationASINCount": 19,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 72802,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 116,
+        "ListingSalesVolumeOfMonth": 5521,
+        "ListingSalesOfDaily": 266684,
+        "ListingSalesOfMonth": 12692779,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sevenblue 3-Pack 2-Tier Under Sink Organizers with Sliding Drawers",
+        "SubTitle": "Multi-use kitchen & bathroom storage, 12.8 inch black cabinet organizer, space-saving sliding drawer design.",
+        "Photo": "https://m.media-amazon.com/images/I/81RYYEs+bZL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CBDF4SMK",
+        "ParentAsin": "B0H4Q5TNPK",
+        "Price": 2299,
+        "ListPrice": 2799,
+        "Coupon": 0,
+        "SalesPrice": 2299,
+        "Brand": "Sevenblue",
+        "BuyboxSeller": "Sevenblue",
+        "BuyboxSellerId": "AFDK065N1LYIM",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1084,
+        "FbaDetetail": [
+          935,
+          "1-9:49",
+          "10-12:150"
+        ],
+        "PlatformFee": 345,
+        "Profit": 870,
+        "ProfitRate": 37.84,
+        "OnlineDate": "2023-09-22",
+        "OnlineDays": 1173,
+        "RatingsCount": 5310,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            11,
+            "00010101"
+          ]
+        ],
+        "Rank": 2341,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "32.51,30.51,17.81"
+        ],
+        "Weight": 2150,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 125582,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 89,
+        "ListingSalesVolumeOfMonth": 5484,
+        "ListingSalesOfDaily": 115433,
+        "ListingSalesOfMonth": 7112748,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Copco Nonslip Lazy Susan Turntable Organizer Set of 2 9-Inch",
+        "SubTitle": "Smooth-Glide Rotating Access, Secure Raised Rim Design, Ideal for Kitchen Cabinets & Pantries, Easy to Wipe Clean",
+        "Photo": "https://m.media-amazon.com/images/I/61cCzFph1AL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B073WYP7RP",
+        "ParentAsin": "B0HT86JBJ3",
+        "Price": 1297,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1297,
+        "Brand": "Copco",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 671,
+        "FbaDetetail": [
+          629,
+          "1-9:14",
+          "10-12:42"
+        ],
+        "PlatformFee": 195,
+        "Profit": 431,
+        "ProfitRate": 33.23,
+        "OnlineDate": "2017-10-16",
+        "OnlineDays": 3341,
+        "RatingsCount": 7600,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Lazy Susans",
+            "3744181",
+            12,
+            "20261209"
+          ]
+        ],
+        "Rank": 3882,
+        "Ratings": 4.7,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "26.59,25.4,7.39"
+        ],
+        "Weight": 721,
+        "ExtraSavings": null,
+        "VariationASINCount": 7,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 52677,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 100,
+        "ListingSalesVolumeOfMonth": 3896,
+        "ListingSalesOfDaily": 439900,
+        "ListingSalesOfMonth": 17138504,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "PXRACK Under Sink Organizer, Adjustable Height, 2 Tier Pull Out Under Cabinet Organizer, Slide Out Thickened Metal Under Sink Storage for Kitchen Bathroom Laundry Pantry Cabinet, White, Large-2-Pack",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/813BIdw-tgL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D176VGXZ",
+        "ParentAsin": "B0GSCJGQTQ",
+        "Price": 4399,
+        "ListPrice": 4699,
+        "Coupon": 0,
+        "SalesPrice": 4399,
+        "Brand": "PXRACK",
+        "BuyboxSeller": "PXRACK",
+        "BuyboxSellerId": "A1CJDW2W1M6KS1",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1107,
+        "FbaDetetail": [
+          938,
+          "1-9:55",
+          "10-12:169"
+        ],
+        "PlatformFee": 660,
+        "Profit": 2632,
+        "ProfitRate": 59.83,
+        "OnlineDate": "2024-07-02",
+        "OnlineDays": 890,
+        "RatingsCount": 2535,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            12,
+            "20261208"
+          ]
+        ],
+        "Rank": 2717,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.70,30.20,14.81"
+        ],
+        "Weight": 4010,
+        "ExtraSavings": null,
+        "VariationASINCount": 18,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 91596,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 83,
+        "ListingSalesVolumeOfMonth": 3705,
+        "ListingSalesOfDaily": 497917,
+        "ListingSalesOfMonth": 22226295,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Kitstorack Under Sink Organizer, 2-Pack 3-Tier Height Adjustable Thickened Metal Pull out Cabinet Organizer Shelf, Slide out Storage Drawer Rack for Bathroom Kitchen Pantry Home Laundry Organization",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/81GB7MbJMvL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FRDJYYC6",
+        "ParentAsin": "B0FRDQ1DBD",
+        "Price": 5999,
+        "ListPrice": 6499,
+        "Coupon": 0,
+        "SalesPrice": 5999,
+        "Brand": "Kitstorack",
+        "BuyboxSeller": "Kitstorack",
+        "BuyboxSellerId": "A1YBWDCPCLEQIX",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1269,
+        "FbaDetetail": [
+          1063,
+          "1-9:67",
+          "10-12:206"
+        ],
+        "PlatformFee": 900,
+        "Profit": 3830,
+        "ProfitRate": 63.84,
+        "OnlineDate": "2025-11-21",
+        "OnlineDays": 383,
+        "RatingsCount": 565,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            15,
+            "20261208"
+          ]
+        ],
+        "Rank": 3590,
+        "Ratings": 4.5,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.90,39.60,30.00"
+        ],
+        "Weight": 5021,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 33130,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 114,
+        "ListingSalesVolumeOfMonth": 3483,
+        "ListingSalesOfDaily": 410286,
+        "ListingSalesOfMonth": 12535317,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Delamu Under Sink Organizer Kitchen, 2-Tier Pull-Out Cabinet Shelf, 2-Pack",
+        "SubTitle": "2-Tier Smooth Slide, 5 Adjustable Heights, Anti-Tip Suction Cups, Sturdy Metal, For Kitchen Bathroom Pantry Laundry, White",
+        "Photo": "https://m.media-amazon.com/images/I/81UyJfoFg2L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GWPF8YQ4",
+        "ParentAsin": "B0H82CQ5YB",
+        "Price": 3599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "Delamu",
+        "BuyboxSeller": "Delamu Official",
+        "BuyboxSellerId": "A3MCRJA05CNKN2",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1103,
+        "FbaDetetail": [
+          961,
+          "1-9:46",
+          "10-12:142"
+        ],
+        "PlatformFee": 540,
+        "Profit": 1956,
+        "ProfitRate": 54.35,
+        "OnlineDate": "2026-06-25",
+        "OnlineDays": 167,
+        "RatingsCount": 445,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            13,
+            "20261209"
+          ]
+        ],
+        "Rank": 3518,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "45.01,36.50,26.49"
+        ],
+        "Weight": 3602,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 15882,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 93,
+        "ListingSalesVolumeOfMonth": 3237,
+        "ListingSalesOfDaily": 353121,
+        "ListingSalesOfMonth": 12290889,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2 Tier Under Sink Organizers and Storage, Adjustable Height, Slide out Metal Cabinet Organizers, Pull out Cabinet Storage Drawer Shelf for Kitchen Bathroom (White, 2 Pack)",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/71uAZV8CoJL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D4DN7XS5",
+        "ParentAsin": "B0HPNPXS9C",
+        "Price": 3797,
+        "ListPrice": 4599,
+        "Coupon": 0,
+        "SalesPrice": 3797,
+        "Brand": "mixeshop",
+        "BuyboxSeller": "ZhiZhaiWL Direct",
+        "BuyboxSellerId": "A1GI74M50TTYWF",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1091,
+        "FbaDetetail": [
+          946,
+          "1-9:47",
+          "10-12:145"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2136,
+        "ProfitRate": 56.25,
+        "OnlineDate": "2024-06-25",
+        "OnlineDays": 896,
+        "RatingsCount": 2204,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            14,
+            "00010101"
+          ]
+        ],
+        "Rank": 3571,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.71,21.89,18.69"
+        ],
+        "Weight": 4169,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 38488,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 43,
+        "ListingSalesVolumeOfMonth": 3134,
+        "ListingSalesOfDaily": 81657,
+        "ListingSalesOfMonth": 5951466,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Madoalker 2 Pack Under Sink Organizer with Pull-Out Drawer, Black",
+        "SubTitle": "2-Tier Cabinet Storage, Kitchen & Bathroom, Tool-Free Assembly, Fits Cleaning Supplies & Toiletries, Space Saving",
+        "Photo": "https://m.media-amazon.com/images/I/71EJTiPtU8L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09Y2WFZN4",
+        "ParentAsin": "B0HNNXJM64",
+        "Price": 1899,
+        "ListPrice": 2999,
+        "Coupon": 0,
+        "SalesPrice": 1899,
+        "Brand": "Madoalker",
+        "BuyboxSeller": "Madoalker Direct US",
+        "BuyboxSellerId": "A2E6IHJZW49C2A",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 911,
+        "FbaDetetail": [
+          815,
+          "1-9:31",
+          "10-12:96"
+        ],
+        "PlatformFee": 285,
+        "Profit": 703,
+        "ProfitRate": 37.02,
+        "OnlineDate": "2022-06-08",
+        "OnlineDays": 1644,
+        "RatingsCount": 4427,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            23,
+            "00010101"
+          ]
+        ],
+        "Rank": 9029,
+        "Ratings": 4.4,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.79,22.30,12.50"
+        ],
+        "Weight": 1560,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 14560,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 50,
+        "ListingSalesVolumeOfMonth": 3001,
+        "ListingSalesOfDaily": 124350,
+        "ListingSalesOfMonth": 7463487,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Simple Houseware 2 Tier Pull-Out Sliding Drawer Under Sink Storage, White ",
+        "SubTitle": "Great for Kitchen Bathroom Tray Shelf Organizer",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/81y4yk5SYZL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09NQV4V27",
+        "ParentAsin": "B0HK2BVT68",
+        "Price": 2487,
+        "ListPrice": 2487,
+        "Coupon": 0,
+        "SalesPrice": 2487,
+        "Brand": "Simple Houseware",
+        "BuyboxSeller": "EPFamily Direct",
+        "BuyboxSellerId": "A1L7F5DL4H71TK",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 918,
+        "FbaDetetail": [
+          818,
+          "1-9:32",
+          "10-12:100"
+        ],
+        "PlatformFee": 373,
+        "Profit": 1196,
+        "ProfitRate": 48.09,
+        "OnlineDate": "2021-12-18",
+        "OnlineDays": 1817,
+        "RatingsCount": 7868,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            17,
+            "20261208"
+          ]
+        ],
+        "Rank": 5459,
+        "Ratings": 4.5,
+        "SellerCount": 7,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "37.11,22.30,14.20"
+        ],
+        "Weight": 454,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 48452,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 54,
+        "ListingSalesVolumeOfMonth": 2919,
+        "ListingSalesOfDaily": 75546,
+        "ListingSalesOfMonth": 4083681,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "URMONA Under Sink Mat for Kitchen Waterproof, 34“ x 22“ Silicone Under Sink Mat for Shelf Liner Organizer, Cabinet Sink Protector Under Sink Liner for Bottom Kitchen, Bathroom(Light Grey)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81748Nh0ZDL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CYT44JRK",
+        "ParentAsin": "B0CYT9QNSQ",
+        "Price": 1399,
+        "ListPrice": 3999,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "URMONA",
+        "BuyboxSeller": "TONDA-US",
+        "BuyboxSellerId": "A3GSMHUL92ZQRS",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 822,
+        "FbaDetetail": [
+          759,
+          "1-9:20",
+          "10-12:63"
+        ],
+        "PlatformFee": 210,
+        "Profit": 367,
+        "ProfitRate": 26.23,
+        "OnlineDate": "2024-04-30",
+        "OnlineDays": 952,
+        "RatingsCount": 1181,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            21,
+            "00010101"
+          ]
+        ],
+        "Rank": 6176,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "35.10,25.4,8.31"
+        ],
+        "Weight": 830,
+        "ExtraSavings": null,
+        "VariationASINCount": 80,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 39854,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 51,
+        "ListingSalesVolumeOfMonth": 2872,
+        "ListingSalesOfDaily": 214149,
+        "ListingSalesOfMonth": 12059528,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer and Storage for Bathroom and Kitchen - 2 Pack 3 Tier",
+        "SubTitle": "Under Cabinet Pull Out Shelf Organizers - Slide Out Drawer Organization for Home Cabinets Shelves and Drawers",
+        "Photo": "https://m.media-amazon.com/images/I/815G+jgXZKL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GC5MVY5X",
+        "ParentAsin": "B0HJLKTS6S",
+        "Price": 4199,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 4199,
+        "Brand": "Aekenr",
+        "BuyboxSeller": "FEELHOME",
+        "BuyboxSellerId": "A119AOB7CYWWG7",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1137,
+        "FbaDetetail": [
+          954,
+          "1-9:60",
+          "10-12:183"
+        ],
+        "PlatformFee": 630,
+        "Profit": 2432,
+        "ProfitRate": 57.92,
+        "OnlineDate": "2026-01-26",
+        "OnlineDays": 317,
+        "RatingsCount": 494,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            20,
+            "20261209"
+          ]
+        ],
+        "Rank": 5617,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.49,27.99,19.10"
+        ],
+        "Weight": 4010,
+        "ExtraSavings": null,
+        "VariationASINCount": 9,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 37990,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 52,
+        "ListingSalesVolumeOfMonth": 2641,
+        "ListingSalesOfDaily": 140348,
+        "ListingSalesOfMonth": 7128059,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Kitchen cabinet organizer shelf,Spice Racks,Counter Shelf for Cabinets",
+        "SubTitle": "Expandable adjustable stackable Heavy Duty Metal Pantry Storage Shelves Racks for kitchen,Small Cupboard Organizers",
+        "Photo": "https://m.media-amazon.com/images/I/41jBxwBUMEL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FMWZQDKX",
+        "ParentAsin": "B0FP1Z22JH",
+        "Price": 2699,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2699,
+        "Brand": "HI NINGER",
+        "BuyboxSeller": "HI NINGER",
+        "BuyboxSellerId": "A2S7TAAW4JNKRE",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 781,
+        "FbaDetetail": [
+          762,
+          "1-9:6",
+          "10-12:19"
+        ],
+        "PlatformFee": 352,
+        "Profit": 1566,
+        "ProfitRate": 58.02,
+        "OnlineDate": "2025-08-20",
+        "OnlineDays": 476,
+        "RatingsCount": 2756,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Kitchen Storage & Organization",
+            "510136",
+            1243,
+            "20261208"
+          ]
+        ],
+        "Rank": 6144,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.10,21.31,2.59"
+        ],
+        "Weight": 1479,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 14585,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 56,
+        "ListingSalesVolumeOfMonth": 2585,
+        "ListingSalesOfDaily": 117544,
+        "ListingSalesOfMonth": 5425915,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sevenblue 3-Pack 2-Tier L-Shaped Under Sink Organizers with Sliding Drawers",
+        "SubTitle": "Multi-use kitchen & bathroom storage, 12.85 inch black cabinet organizer, space-saving sliding drawer design.",
+        "Photo": "https://m.media-amazon.com/images/I/81Sc2QR1WxL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CRRDDX59",
+        "ParentAsin": "B0G2G7NQB4",
+        "Price": 2099,
+        "ListPrice": 2499,
+        "Coupon": 0,
+        "SalesPrice": 2099,
+        "Brand": "Sevenblue",
+        "BuyboxSeller": "Sevenblue",
+        "BuyboxSellerId": "AFDK065N1LYIM",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 946,
+        "FbaDetetail": [
+          839,
+          "1-9:35",
+          "10-12:107"
+        ],
+        "PlatformFee": 315,
+        "Profit": 838,
+        "ProfitRate": 39.92,
+        "OnlineDate": "2024-04-22",
+        "OnlineDays": 960,
+        "RatingsCount": 5346,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            19,
+            "00010101"
+          ]
+        ],
+        "Rank": 5595,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.80,23.60,13.41"
+        ],
+        "Weight": 2381,
+        "ExtraSavings": null,
+        "VariationASINCount": 11,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 43985,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 50,
+        "ListingSalesVolumeOfMonth": 2487,
+        "ListingSalesOfDaily": 116950,
+        "ListingSalesOfMonth": 5817093,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sevenblue 4-Pack 2-Tier Under Sink Organizer with Pull Out Drawers",
+        "SubTitle": "Multi-use kitchen & bathroom storage. Includes hanging hooks and cups. Black, space-saving cabinet design.",
+        "Photo": "https://m.media-amazon.com/images/I/81977S4EF-L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DHCF5Q4G",
+        "ParentAsin": "B0HMJ9JS12",
+        "Price": 2339,
+        "ListPrice": 3599,
+        "Coupon": 0,
+        "SalesPrice": 2339,
+        "Brand": "Sevenblue",
+        "BuyboxSeller": "Sevenblue",
+        "BuyboxSellerId": "AFDK065N1LYIM",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 990,
+        "FbaDetetail": [
+          866,
+          "1-9:40",
+          "10-12:124"
+        ],
+        "PlatformFee": 351,
+        "Profit": 998,
+        "ProfitRate": 42.67,
+        "OnlineDate": "2024-11-30",
+        "OnlineDays": 738,
+        "RatingsCount": 1409,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            16,
+            "00010101"
+          ]
+        ],
+        "Rank": 4395,
+        "Ratings": 4.5,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.80,21.69,16.89"
+        ],
+        "Weight": 2980,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 37719,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 54,
+        "ListingSalesVolumeOfMonth": 2455,
+        "ListingSalesOfDaily": 161946,
+        "ListingSalesOfMonth": 7362545,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "simplehuman Sink Caddy, Sponge Holder for Kitchen Sink with Compartment Dividers, 4 Suction Cups & Wire Ledge Hanger for Secure Mount, Vented Base for Fast Drying, Brushed Stainless Steel",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/71gvGLm4h-L._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B002WGHKWQ",
+        "ParentAsin": "B0GTNM8MF2",
+        "Price": 2999,
+        "ListPrice": 3000,
+        "Coupon": 0,
+        "SalesPrice": 2999,
+        "Brand": "simplehuman",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 758,
+        "FbaDetetail": [
+          703,
+          "1-9:18",
+          "10-12:55"
+        ],
+        "PlatformFee": 450,
+        "Profit": 1791,
+        "ProfitRate": 59.72,
+        "OnlineDate": "2011-03-25",
+        "OnlineDays": 5738,
+        "RatingsCount": 27764,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            18,
+            "00010101"
+          ]
+        ],
+        "Rank": 5542,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "23.90,22.50,12.09"
+        ],
+        "Weight": 381,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 22301,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 51,
+        "ListingSalesVolumeOfMonth": 2342,
+        "ListingSalesOfDaily": 61149,
+        "ListingSalesOfMonth": 2808058,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mats 14“x22“ for Kitchen, Small Silicone Waterproof Liner, Sink Silicone Tray with Drain Hole, Cabinet and Counter Protector,Litter Mat, Pet Cat Food Bowl Mat",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71uvgBLs9GL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DNLYDFCF",
+        "ParentAsin": "B0D95G25Z3",
+        "Price": 1199,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1199,
+        "Brand": "MIFADFAO",
+        "BuyboxSeller": "Cabinet-Mat",
+        "BuyboxSellerId": "AIIRXHA7JBFKG",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 508,
+        "FbaDetetail": [
+          489,
+          "1-9:6",
+          "10-12:19"
+        ],
+        "PlatformFee": 180,
+        "Profit": 511,
+        "ProfitRate": 42.62,
+        "OnlineDate": "2025-01-23",
+        "OnlineDays": 684,
+        "RatingsCount": 889,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            25,
+            "00010101"
+          ]
+        ],
+        "Rank": 10012,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "29.39,19.51,3.91"
+        ],
+        "Weight": 349,
+        "ExtraSavings": null,
+        "VariationASINCount": 26,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 20688,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 45,
+        "ListingSalesVolumeOfMonth": 1920,
+        "ListingSalesOfDaily": 175275,
+        "ListingSalesOfMonth": 7478400,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "The Original Under Sink Mat - Silicone Waterproof mat, Trimmable, Easy to Clean, Kitchen cabinet liner, Under sink protector mats, Drip Tray with Lip - 34\" x 22\" or smaller",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61mMT7ERXuL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B08LTQB4DM",
+        "ParentAsin": "B0CV84QKS5",
+        "Price": 3895,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 3895,
+        "Brand": "Famous Dino",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "A16W1RDQ3PHD2N",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": false,
+        "FbaFee": 1353,
+        "FbaDetetail": [
+          1322,
+          "1-9:13",
+          "10-12:32"
+        ],
+        "PlatformFee": 584,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2020-10-26",
+        "OnlineDays": 2235,
+        "RatingsCount": 2675,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Kitchen Storage Accessories",
+            "3744031",
+            114,
+            "20261207"
+          ]
+        ],
+        "Rank": 7965,
+        "Ratings": 4.8,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "86.41,57.20,1.30"
+        ],
+        "Weight": 1216,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 21442,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 17,
+        "ListingSalesVolumeOfMonth": 1874,
+        "ListingSalesOfDaily": 22083,
+        "ListingSalesOfMonth": 2434326,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "22“ x 14“ Silicone Dog Food Mat Waterproof, 0.6“ Raised Edge(Gray)",
+        "SubTitle": "BPA-Free Pet Feeding Mat for Food and Water Bowls, Multi-purpose Silicone Mat for Floors, Kitchen and Bathroom Protection",
+        "Photo": "https://m.media-amazon.com/images/I/611WLflUnqL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GTTNPRT3",
+        "ParentAsin": "B0H36YPCFC",
+        "Price": 1299,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1299,
+        "Brand": "YINEYA",
+        "BuyboxSeller": "YINEYA",
+        "BuyboxSellerId": "A1VO6WY37QOBQW",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 503,
+        "FbaDetetail": [
+          489,
+          "1-9:4",
+          "10-12:14"
+        ],
+        "PlatformFee": 195,
+        "Profit": 601,
+        "ProfitRate": 46.27,
+        "OnlineDate": "2026-06-08",
+        "OnlineDays": 184,
+        "RatingsCount": 201,
+        "Category": [
+          "Pet Supplies",
+          "pet-supplies"
+        ],
+        "BsrCategory": [
+          [
+            "Cat Feeding Mats",
+            "14828690011",
+            15,
+            "20261209"
+          ]
+        ],
+        "Rank": 17476,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.09,6.81,6.10"
+        ],
+        "Weight": 440,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10325,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 47,
+        "ListingSalesVolumeOfMonth": 1826,
+        "ListingSalesOfDaily": 140953,
+        "ListingSalesOfMonth": 5476174,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mats for Kitchen Waterproof 34“x22“,Black",
+        "SubTitle": "Cut to Fit Design for Various Sizes, Leak-Proof Cabinet Protection,Durable Silicone Material,Versatile Home Use",
+        "Photo": "https://m.media-amazon.com/images/I/61Ca1F2eUjL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BTYD7V2M",
+        "ParentAsin": "B0D2ZHDD1N",
+        "Price": 2999,
+        "ListPrice": 3499,
+        "Coupon": 0,
+        "SalesPrice": 2999,
+        "Brand": "Wohbay",
+        "BuyboxSeller": "Wohbay",
+        "BuyboxSellerId": "AZ2WRX6RWIYV0",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 706,
+        "FbaDetetail": [
+          661,
+          "1-9:15",
+          "10-12:45"
+        ],
+        "PlatformFee": 450,
+        "Profit": 1843,
+        "ProfitRate": 61.45,
+        "OnlineDate": "2023-03-14",
+        "OnlineDays": 1365,
+        "RatingsCount": 2639,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            122,
+            "00010101"
+          ]
+        ],
+        "Rank": 7456,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "31.80,22.40,7.49"
+        ],
+        "Weight": 1238,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 27302,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 68,
+        "ListingSalesVolumeOfMonth": 1821,
+        "ListingSalesOfDaily": 134572,
+        "ListingSalesOfMonth": 3603759,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "[ 8 Pack ] Plastic Storage Baskets, Small Pantry Organization and Storage Bins, Household Organizers for Laundry Room, Bathrooms, Kitchens, Cabinets, Countertops, Under Sink or Shelves, Black",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81GkE07iGTL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0B3D6CBN1",
+        "ParentAsin": "B0B8MRVLQR",
+        "Price": 1979,
+        "ListPrice": 2749,
+        "Coupon": 0,
+        "SalesPrice": 1979,
+        "Brand": "NETANY",
+        "BuyboxSeller": "Skybase International",
+        "BuyboxSellerId": "A31BV4J60G9L43",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 946,
+        "FbaDetetail": [
+          839,
+          "1-9:35",
+          "10-12:107"
+        ],
+        "PlatformFee": 297,
+        "Profit": 736,
+        "ProfitRate": 37.19,
+        "OnlineDate": "2022-08-06",
+        "OnlineDays": 1585,
+        "RatingsCount": 6116,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            32,
+            "00010101"
+          ]
+        ],
+        "Rank": 15573,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "27.89,23.50,19.20"
+        ],
+        "Weight": 998,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 23414,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 31,
+        "ListingSalesVolumeOfMonth": 1733,
+        "ListingSalesOfDaily": 185969,
+        "ListingSalesOfMonth": 10396267,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 3-Tier Thickened Metal Pull out Cabinet Organizer Shelf, Height Adjustable Slide out Storage Drawer Rack for Kitchen Bathroom Pantry Laundry Home Organization, 2-Pack, Black",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/813FPKpWbAL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GDLR22DF",
+        "ParentAsin": "B0H9M2J84Q",
+        "Price": 5999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 5999,
+        "Brand": "HERJOY",
+        "BuyboxSeller": "HERJOY",
+        "BuyboxSellerId": "A25OZGQ47EOSZC",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 2006,
+        "FbaDetetail": [
+          1754,
+          "1-9:101",
+          "10-12:252"
+        ],
+        "PlatformFee": 900,
+        "Profit": 3093,
+        "ProfitRate": 51.56,
+        "OnlineDate": "2026-02-23",
+        "OnlineDays": 289,
+        "RatingsCount": 253,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            26,
+            "20261209"
+          ]
+        ],
+        "Rank": 10622,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.90,39.60,30.00"
+        ],
+        "Weight": 4341,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 12913,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 41,
+        "ListingSalesVolumeOfMonth": 1726,
+        "ListingSalesOfDaily": 81959,
+        "ListingSalesOfMonth": 3450274,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Simple Trending Under Sink Organizer 2 Pack, Cabinet Organizer, Black",
+        "SubTitle": "2-Tier Multi-Use Pull Out Organizer, Space-Saving Sliding Drawers Design, Kitchen & Bathroom Storage with Hook, Easy Assembly",
+        "Photo": "https://m.media-amazon.com/images/I/71urT9fncWL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F6MSBLYY",
+        "ParentAsin": "B0FWK92QL1",
+        "Price": 1999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1999,
+        "Brand": "Simple Trending",
+        "BuyboxSeller": "Simple Trending",
+        "BuyboxSellerId": "A2UBQ6YUJDZKKK",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 905,
+        "FbaDetetail": [
+          810,
+          "1-9:31",
+          "10-12:95"
+        ],
+        "PlatformFee": 300,
+        "Profit": 794,
+        "ProfitRate": 39.72,
+        "OnlineDate": "2025-05-07",
+        "OnlineDays": 581,
+        "RatingsCount": 639,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Pull-Out Home Organizers",
+            "16351521",
+            24,
+            "20261209"
+          ],
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            28,
+            "20261209"
+          ]
+        ],
+        "Rank": 12007,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "38.99,20.90,13.69"
+        ],
+        "Weight": 1860,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 20237,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 55,
+        "ListingSalesVolumeOfMonth": 1693,
+        "ListingSalesOfDaily": 329945,
+        "ListingSalesOfMonth": 10156307,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "LYNK PROFESSIONAL® Double Pull Out Trash Can Under Cabinet - Under Sink Trash Can Slider - Trash Can Slide Out Drawer - Sliding Pull Out for Kitchen Garbage Bin (Trash Cans Not Included)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81HdFTxSd6L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GQ5JWRNP",
+        "ParentAsin": "B0HS8S5QGH",
+        "Price": 5999,
+        "ListPrice": 7399,
+        "Coupon": 0,
+        "SalesPrice": 5999,
+        "Brand": "LYNK PROFESSIONAL",
+        "BuyboxSeller": "Lynk, Inc",
+        "BuyboxSellerId": "A1NVBUZUGNAQ5E",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1458,
+        "FbaDetetail": [
+          1369,
+          "1-9:36",
+          "10-12:89"
+        ],
+        "PlatformFee": 900,
+        "Profit": 3641,
+        "ProfitRate": 60.69,
+        "OnlineDate": "2026-03-27",
+        "OnlineDays": 256,
+        "RatingsCount": 1677,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            64,
+            "00010101"
+          ],
+          [
+            "Pull-Out Organizers",
+            "16351521",
+            17,
+            "00010101"
+          ]
+        ],
+        "Rank": 10717,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "62.23,38.1,7.62"
+        ],
+        "Weight": 3924,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 17073,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 36,
+        "ListingSalesVolumeOfMonth": 1684,
+        "ListingSalesOfDaily": 17640,
+        "ListingSalesOfMonth": 825160,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "EC ELEGANTCHARM Kitchen Sink Caddy Sponge Holder Silicone Plastic Soap Holder Hanging Ajustable Strap Faucet Caddy with Drain Holes for Drying",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/51v-rh7h2pL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B07S1ZPRFJ",
+        "ParentAsin": "B0DBFXQCJ6",
+        "Price": 490,
+        "ListPrice": 490,
+        "Coupon": 0,
+        "SalesPrice": 490,
+        "Brand": "FINKNNI",
+        "BuyboxSeller": "qinqinzhekoudian",
+        "BuyboxSellerId": "A3U34U4GNCBACU",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 348,
+        "FbaDetetail": [
+          339,
+          "1-9:3",
+          "10-12:9"
+        ],
+        "PlatformFee": 74,
+        "Profit": 68,
+        "ProfitRate": 13.88,
+        "OnlineDate": "2019-06-24",
+        "OnlineDays": 2725,
+        "RatingsCount": 3155,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Kitchen Storage Accessories",
+            "3744031",
+            155,
+            "20261208"
+          ]
+        ],
+        "Rank": 9703,
+        "Ratings": 4.3,
+        "SellerCount": 9,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "15.39,10.31,6.50"
+        ],
+        "Weight": 91,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 18424,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 54,
+        "ListingSalesVolumeOfMonth": 1535,
+        "ListingSalesOfDaily": 235926,
+        "ListingSalesOfMonth": 6706415,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "REALINN Under Sink Organizer, 2 Pack Height Adjustable Under Sink Organizers and Storage, 2 Tier Pull Out Drawer Cabinet Storage for Kitchen Bathroom",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81aVxes5oeL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CQ3LBQV1",
+        "ParentAsin": "B0D1V9K5RQ",
+        "Price": 4599,
+        "ListPrice": 5999,
+        "Coupon": 230,
+        "SalesPrice": 4369,
+        "Brand": "REALINN",
+        "BuyboxSeller": "REALINN",
+        "BuyboxSellerId": "AZX6UVXJ07V0Z",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1108,
+        "FbaDetetail": [
+          938,
+          "1-9:55",
+          "10-12:170"
+        ],
+        "PlatformFee": 690,
+        "Profit": 2571,
+        "ProfitRate": 58.85,
+        "OnlineDate": "2024-01-25",
+        "OnlineDays": 1048,
+        "RatingsCount": 1392,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            24,
+            "00010101"
+          ]
+        ],
+        "Rank": 9215,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.60,30.40,15.49"
+        ],
+        "Weight": 4051,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 9494,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 5,
+        "ListingSalesVolumeOfMonth": 1409,
+        "ListingSalesOfDaily": 12490,
+        "ListingSalesOfMonth": 3519682,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer - 2 Pack Multi-Purpose Pull-Out Storage Shelf",
+        "SubTitle": "Slide out Pull out Cabinet Organizer Shelf, Storage for Kitchen Bathroom",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/718lxq+nMuL._AC_SL1254_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H877N96J",
+        "ParentAsin": "B0HQC5KPDM",
+        "Price": 2498,
+        "ListPrice": 2498,
+        "Coupon": 0,
+        "SalesPrice": 2498,
+        "Brand": "ARSTPEOE",
+        "BuyboxSeller": "FYSELLER-US",
+        "BuyboxSellerId": "AQ2XY1JLFIPUQ",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 993,
+        "FbaDetetail": [
+          866,
+          "1-9:41",
+          "10-12:127"
+        ],
+        "PlatformFee": 30,
+        "Profit": 1475,
+        "ProfitRate": 59.05,
+        "OnlineDate": "2026-07-10",
+        "OnlineDays": 151,
+        "RatingsCount": 201,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            135,
+            "20261207"
+          ]
+        ],
+        "Rank": 71381,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "38.00,25.10,15.70"
+        ],
+        "Weight": 2921,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 16798,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 45,
+        "ListingSalesVolumeOfMonth": 1409,
+        "ListingSalesOfDaily": 80955,
+        "ListingSalesOfMonth": 2534791,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "POUGNY 2 Pack Pull-Out Storage Organizers, Under Sink Organizer and Storage for Bathroom & Kitchen,Multi-Purpose Under Cabinet Organizers and storage Black",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81jfLYe1G-L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FH7774VK",
+        "ParentAsin": "B0FH7715L4",
+        "Price": 1799,
+        "ListPrice": 2499,
+        "Coupon": 0,
+        "SalesPrice": 1799,
+        "Brand": "POUGNY",
+        "BuyboxSeller": "Pougny",
+        "BuyboxSellerId": "ANGDPDT2KRP4",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 865,
+        "FbaDetetail": [
+          786,
+          "1-9:26",
+          "10-12:79"
+        ],
+        "PlatformFee": 270,
+        "Profit": 664,
+        "ProfitRate": 36.91,
+        "OnlineDate": "2025-10-01",
+        "OnlineDays": 433,
+        "RatingsCount": 956,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            22,
+            "00010101"
+          ]
+        ],
+        "Rank": 8209,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "39.29,20.40,11.71"
+        ],
+        "Weight": 1592,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 44203,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 22,
+        "ListingSalesVolumeOfMonth": 1376,
+        "ListingSalesOfDaily": 33418,
+        "ListingSalesOfMonth": 2090144,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Mat 34“ x 22“, Silicone Under Sink Liner for Kitchen and Bathroom, Waterproof Cabinet Protector Drip Tray, Protects Cabinets from Leaks and Spills",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/7168SqWXGOL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GJS5QF19",
+        "ParentAsin": "B0HQG6ZX8Y",
+        "Price": 1519,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1519,
+        "Brand": "BOSOIIII",
+        "BuyboxSeller": "Bosoiii",
+        "BuyboxSellerId": "A2KIEOMWI0NWYU",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 654,
+        "FbaDetetail": [
+          629,
+          "1-9:8",
+          "10-12:25"
+        ],
+        "PlatformFee": 255,
+        "Profit": 610,
+        "ProfitRate": 40.16,
+        "OnlineDate": "2026-03-22",
+        "OnlineDays": 261,
+        "RatingsCount": 318,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            30,
+            "00010101"
+          ]
+        ],
+        "Rank": 13768,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "24.89,16.41,7.11"
+        ],
+        "Weight": 939,
+        "ExtraSavings": null,
+        "VariationASINCount": 18,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10554,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 18,
+        "ListingSalesVolumeOfMonth": 1295,
+        "ListingSalesOfDaily": 35982,
+        "ListingSalesOfMonth": 2588705,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Extra Large Trash Bag Holder Under Sink, Wall Mounted Garbage Bag Dispenser Roll Holder for 13/33 Gallon Trash Bags, Kitchen/Pantry/Laundry Room Organization Basket Storage Bin, Tool-Free Assembly",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/711wKSlrhRL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F6542N8F",
+        "ParentAsin": "B0FVM6D9VJ",
+        "Price": 1999,
+        "ListPrice": 2999,
+        "Coupon": 0,
+        "SalesPrice": 1999,
+        "Brand": "IntreLife",
+        "BuyboxSeller": "IntreLife",
+        "BuyboxSellerId": "A7HF68V9Q8QH5",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 696,
+        "FbaDetetail": [
+          661,
+          "1-9:11",
+          "10-12:35"
+        ],
+        "PlatformFee": 300,
+        "Profit": 1003,
+        "ProfitRate": 50.18,
+        "OnlineDate": "2025-05-27",
+        "OnlineDays": 560,
+        "RatingsCount": 311,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Kitchen Storage & Organization Accessories",
+            "3744031",
+            318,
+            "00010101"
+          ],
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            103,
+            "00010101"
+          ]
+        ],
+        "Rank": 19220,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "33.81,24.10,5.00"
+        ],
+        "Weight": 1152,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8471,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 24,
+        "ListingSalesVolumeOfMonth": 1215,
+        "ListingSalesOfDaily": 86376,
+        "ListingSalesOfMonth": 4372785,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Vangostella Heavy Duty Silicone Under Sink Mat for Kitchen Waterproof 34“ x 22“, Extra Thick Rubber Mat Drip Tray, Raised Edge Under Sink Liner, Prevent Drips, Leaks, Spills, Beige",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61No0fE+EoL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B09WQJFMGP",
+        "ParentAsin": "B0DCBHJXFD",
+        "Price": 3599,
+        "ListPrice": 4199,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "Vangostella",
+        "BuyboxSeller": "Vangostella Home",
+        "BuyboxSellerId": "A1K9XJVW647MQB",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 818,
+        "FbaDetetail": [
+          759,
+          "1-9:19",
+          "10-12:59"
+        ],
+        "PlatformFee": 540,
+        "Profit": 2241,
+        "ProfitRate": 62.27,
+        "OnlineDate": "2022-03-30",
+        "OnlineDays": 1715,
+        "RatingsCount": 1063,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            33,
+            "00010101"
+          ]
+        ],
+        "Rank": 15702,
+        "Ratings": 4.8,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "33.78,29.90,6.91"
+        ],
+        "Weight": 1252,
+        "ExtraSavings": null,
+        "VariationASINCount": 57,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 12347,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 19,
+        "ListingSalesVolumeOfMonth": 1198,
+        "ListingSalesOfDaily": 43681,
+        "ListingSalesOfMonth": 2754202,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "TRZZ Waterproof Under Sink Mat, 34“x19“, Drip Tray Shelf Liner, Grey",
+        "SubTitle": "Silicone, Cabinet Protector, Home Organizer, for Kitchen, Bathroom, Multipurpose, Easy Clean, Leak Proof, Organizes Cabinets",
+        "Photo": "https://m.media-amazon.com/images/I/716h6eJHSRL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CXXVLK89",
+        "ParentAsin": "B0DB1YPVKL",
+        "Price": 2299,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2299,
+        "Brand": "TRZZ",
+        "BuyboxSeller": "TRZZ",
+        "BuyboxSellerId": "A2OA3NGV1X3QMI",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 652,
+        "FbaDetetail": [
+          629,
+          "1-9:8",
+          "10-12:23"
+        ],
+        "PlatformFee": 345,
+        "Profit": 1302,
+        "ProfitRate": 56.63,
+        "OnlineDate": "2024-05-10",
+        "OnlineDays": 942,
+        "RatingsCount": 2898,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            35,
+            "00010101"
+          ]
+        ],
+        "Rank": 17283,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "24.89,16.10,6.81"
+        ],
+        "Weight": 939,
+        "ExtraSavings": null,
+        "VariationASINCount": 33,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 28749,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 30,
+        "ListingSalesVolumeOfMonth": 1160,
+        "ListingSalesOfDaily": 17970,
+        "ListingSalesOfMonth": 694840,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sponge Holder Suction, Replacement Suction Cups for Sponge Holder, Kitchen Sink Caddy Suction Cup, suction cups for sink caddy",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61Kba9SVp2L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BXJF5H48",
+        "ParentAsin": "B0BXJF5H48",
+        "Price": 599,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 599,
+        "Brand": "crayBG",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "A1QRS8HQC04X0A",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 317,
+        "FbaDetetail": [
+          315,
+          "1-9:1",
+          "10-12:2"
+        ],
+        "PlatformFee": 90,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2023-03-17",
+        "OnlineDays": 1362,
+        "RatingsCount": 656,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Kitchen Storage Accessories",
+            "3744031",
+            218,
+            "20261205"
+          ]
+        ],
+        "Rank": 11862,
+        "Ratings": 4.3,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "10.49,5.59,3.91"
+        ],
+        "Weight": 32,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 11831,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 28,
+        "ListingSalesVolumeOfMonth": 1125,
+        "ListingSalesOfDaily": 106372,
+        "ListingSalesOfMonth": 4273875,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2-Pack L-Shaped Metal Pull-Out Drawers for Kitchen",
+        "SubTitle": "Cabinet Organizer Height Adjustable Heavy Duty Metal 2-Tier Storage Fits Beside Common Pipes for Bathroom Pantry",
+        "Photo": "https://m.media-amazon.com/images/I/812QixNx5QL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DSBTC39B",
+        "ParentAsin": "B0HG62DDFB",
+        "Price": 3799,
+        "ListPrice": 10000,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "Fabutier",
+        "BuyboxSeller": "saimaoyi",
+        "BuyboxSellerId": "A3FZG9HPGT5N2L",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1112,
+        "FbaDetetail": [
+          943,
+          "1-9:55",
+          "10-12:169"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2117,
+        "ProfitRate": 55.73,
+        "OnlineDate": "2025-01-20",
+        "OnlineDays": 687,
+        "RatingsCount": 902,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            31,
+            "00010101"
+          ]
+        ],
+        "Rank": 14588,
+        "Ratings": 4.4,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "38.20,28.60,18.29"
+        ],
+        "Weight": 4001,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 26944,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 1124,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 4939980,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "WeatherTech SinkMat Under Sink Mat for 36“ Kitchen Sink Cabinet – 34“ x 22“ Waterproof Cabinet Liner with Raised Edge – Trimmable, Easy-Clean TPE Drip Tray – Made in USA – Tan",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61hnA+6MUXL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B077ZFRRH1",
+        "ParentAsin": "B07JZJYBDT",
+        "Price": 4395,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 4395,
+        "Brand": "WeatherTech",
+        "BuyboxSeller": "WeatherTech",
+        "BuyboxSellerId": "A2TG2MEOZHFHNR",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1341,
+        "FbaDetetail": [
+          1277,
+          "1-9:26",
+          "10-12:64"
+        ],
+        "PlatformFee": 659,
+        "Profit": 2395,
+        "ProfitRate": 54.49,
+        "OnlineDate": "2018-06-02",
+        "OnlineDays": 3111,
+        "RatingsCount": 10760,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Cabinet & Drawer Organization",
+            "3743971",
+            516,
+            "00010101"
+          ],
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            36,
+            "00010101"
+          ]
+        ],
+        "Rank": 17360,
+        "Ratings": 4.8,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "87.88,58.17,2.54"
+        ],
+        "Weight": 1882,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 18653,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 1040,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 535600,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "iDesign Kitchen Sink Suction Holder, Clear, Large",
+        "SubTitle": "For Sponges, For Scrubbers, For Soap",
+        "Photo": "https://m.media-amazon.com/images/I/71o1tCAw4uL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B001D88LUY",
+        "ParentAsin": "B07VMH6K64",
+        "Price": 515,
+        "ListPrice": 515,
+        "Coupon": 0,
+        "SalesPrice": 515,
+        "Brand": "iDesign",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 320,
+        "FbaDetetail": [
+          315,
+          "1-9:1",
+          "10-12:5"
+        ],
+        "PlatformFee": 77,
+        "Profit": 118,
+        "ProfitRate": 22.91,
+        "OnlineDate": "2011-07-23",
+        "OnlineDays": 5617,
+        "RatingsCount": 6307,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Kitchen Storage Accessories",
+            "3744031",
+            221,
+            "20261208"
+          ]
+        ],
+        "Rank": 13947,
+        "Ratings": 4.2,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "11.10,9.91,4.90"
+        ],
+        "Weight": 50,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8270,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 20,
+        "ListingSalesVolumeOfMonth": 978,
+        "ListingSalesOfDaily": 35980,
+        "ListingSalesOfMonth": 1759422,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "JYSMYWS 3 Pack Under Sink Organizer Bathroom and Storage Cabinet (White)",
+        "SubTitle": "2 Tier with Hanging Cups for Kitchen",
+        "Photo": "https://m.media-amazon.com/images/I/71I3FJUlVXL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F5GLQN29",
+        "ParentAsin": "B0GH23G72P",
+        "Price": 1799,
+        "ListPrice": 1899,
+        "Coupon": 0,
+        "SalesPrice": 1799,
+        "Brand": "JYSMYWS",
+        "BuyboxSeller": "JIAYOUDZI",
+        "BuyboxSellerId": "A1356V5843CC45",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 871,
+        "FbaDetetail": [
+          791,
+          "1-9:26",
+          "10-12:80"
+        ],
+        "PlatformFee": 270,
+        "Profit": 658,
+        "ProfitRate": 36.58,
+        "OnlineDate": "2025-06-22",
+        "OnlineDays": 534,
+        "RatingsCount": 847,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            34,
+            "00010101"
+          ]
+        ],
+        "Rank": 16409,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "39.60,22.00,10.90"
+        ],
+        "Weight": 1642,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 15632,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 32,
+        "ListingSalesVolumeOfMonth": 965,
+        "ListingSalesOfDaily": 115168,
+        "ListingSalesOfMonth": 3473035,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "ADBIU Adjustable Under Sink Organizer, 2-Tier Pull-Out, 2-Pack, White",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81Tt-9v97YL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FP8VX1V7",
+        "ParentAsin": "B0H8N2Z34C",
+        "Price": 3599,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 3599,
+        "Brand": "ADBIU",
+        "BuyboxSeller": "Adbiu",
+        "BuyboxSellerId": "A34267PZW6MDIK",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 944,
+        "FbaDetetail": [
+          847,
+          "1-9:32",
+          "10-12:97"
+        ],
+        "PlatformFee": 540,
+        "Profit": 2115,
+        "ProfitRate": 58.77,
+        "OnlineDate": "2025-09-08",
+        "OnlineDays": 456,
+        "RatingsCount": 1879,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            27,
+            "00010101"
+          ]
+        ],
+        "Rank": 10956,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "36.20,22.00,14.40"
+        ],
+        "Weight": 2649,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 19901,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 16,
+        "ListingSalesVolumeOfMonth": 815,
+        "ListingSalesOfDaily": 42992,
+        "ListingSalesOfMonth": 2189905,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Deco Brothers Stackable Under Sink Organizer with Sliding Basket, Bronze",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81NhK2nnI-L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B00NNATFYQ",
+        "ParentAsin": "B0D87HZ471",
+        "Price": 2687,
+        "ListPrice": 2687,
+        "Coupon": 0,
+        "SalesPrice": 2687,
+        "Brand": "Deco Brothers",
+        "BuyboxSeller": "DecoBros Direct",
+        "BuyboxSellerId": "A2OKR1XXB64S3D",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 998,
+        "FbaDetetail": [
+          871,
+          "1-9:41",
+          "10-12:127"
+        ],
+        "PlatformFee": 403,
+        "Profit": 1286,
+        "ProfitRate": 47.86,
+        "OnlineDate": "2015-01-12",
+        "OnlineDays": 4349,
+        "RatingsCount": 11008,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            39,
+            "20261208"
+          ]
+        ],
+        "Rank": 19174,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.28,28.30,12.19"
+        ],
+        "Weight": 1651,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8955,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 17,
+        "ListingSalesVolumeOfMonth": 810,
+        "ListingSalesOfDaily": 79883,
+        "ListingSalesOfMonth": 3806190,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Biboraya Under Sink Organizer Upgrade To Professional Rails,2-Tier Dual Pull Out Cabinet Storage,Height Adjustable Slide Out Drawers For Bathroom Kitchen,2 Pack-14.5“ Dx12.8-16.9“ H,White",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71li9mTznmL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F2MSVRG5",
+        "ParentAsin": "B0HDZC1GYM",
+        "Price": 4699,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 4699,
+        "Brand": "Biboraya",
+        "BuyboxSeller": "YHUIR",
+        "BuyboxSellerId": "A70VLWKK07KTW",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1256,
+        "FbaDetetail": [
+          1031,
+          "1-9:73",
+          "10-12:225"
+        ],
+        "PlatformFee": 705,
+        "Profit": 2738,
+        "ProfitRate": 58.27,
+        "OnlineDate": "2025-05-28",
+        "OnlineDays": 559,
+        "RatingsCount": 619,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            38,
+            "00010101"
+          ]
+        ],
+        "Rank": 17672,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.61,33.10,19.30"
+        ],
+        "Weight": 5048,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 15940,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 11,
+        "ListingSalesVolumeOfMonth": 793,
+        "ListingSalesOfDaily": 65989,
+        "ListingSalesOfMonth": 4757207,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2-Pack Pull Out Cabinet Organizer 2 Tier Metal Slide Out Storage Shelf Rack, L-Shaped Adjustable Height,Mesh Sliding Drawer for Kitchen, Bathroom, Laundry, Pantry, White, XL",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/816A3A4I7PL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FSQMZX3H",
+        "ParentAsin": "B0FSRQ3CK9",
+        "Price": 5999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 5999,
+        "Brand": "Kitstorack",
+        "BuyboxSeller": "Kitstorack",
+        "BuyboxSellerId": "A1YBWDCPCLEQIX",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1243,
+        "FbaDetetail": [
+          1033,
+          "1-9:68",
+          "10-12:210"
+        ],
+        "PlatformFee": 900,
+        "Profit": 3856,
+        "ProfitRate": 64.28,
+        "OnlineDate": "2025-12-08",
+        "OnlineDays": 366,
+        "RatingsCount": 238,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            54,
+            "20261209"
+          ]
+        ],
+        "Rank": 30515,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.19,29.59,19.81"
+        ],
+        "Weight": 4350,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8847,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 773,
+        "ListingSalesOfDaily": 44016,
+        "ListingSalesOfMonth": 2430312,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Hudgan Under Sink Organizer 3 in 1, Stackable Acrylic Bathroom Storage, Trash Bag Dispenser and Dishwasher Pods Holder for Kitchen and Laundry Room Organization",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71WBODTpQTL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GWM8HRPT",
+        "ParentAsin": "B0H7RMRS7F",
+        "Price": 3144,
+        "ListPrice": 3699,
+        "Coupon": 0,
+        "SalesPrice": 3144,
+        "Brand": "Hudgan",
+        "BuyboxSeller": "Hudgan Products",
+        "BuyboxSellerId": "A1JB848HTLP2J1",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 979,
+        "FbaDetetail": [
+          862,
+          "1-9:38",
+          "10-12:117"
+        ],
+        "PlatformFee": 472,
+        "Profit": 1693,
+        "ProfitRate": 53.85,
+        "OnlineDate": "2026-06-13",
+        "OnlineDays": 178,
+        "RatingsCount": 74,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            39,
+            "00010101"
+          ]
+        ],
+        "Rank": 18826,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "29.90,23.09,19.99"
+        ],
+        "Weight": 2449,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3813,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 15,
+        "ListingSalesVolumeOfMonth": 768,
+        "ListingSalesOfDaily": 71925,
+        "ListingSalesOfMonth": 3682560,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "XTREME MATS Waterproof Undersink Mat (Beige 34“ 1/4 x 22 1/4) 36 inch Cabinet Base Liner for Kitchen & Laundry Cabinets Catches Leaks Prevents Damage Flexible Sink Driptray",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/914Q9SMgveL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B00HCGQ86A",
+        "ParentAsin": "B0BW52HPNL",
+        "Price": 4795,
+        "ListPrice": 6295,
+        "Coupon": 0,
+        "SalesPrice": 4795,
+        "Brand": "Xtreme Mats",
+        "BuyboxSeller": "Xtreme Mats",
+        "BuyboxSellerId": "A2VF0CIRLAEEJG",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1457,
+        "FbaDetetail": [
+          1445,
+          "1-9:5",
+          "10-12:12"
+        ],
+        "PlatformFee": 719,
+        "Profit": 2619,
+        "ProfitRate": 54.62,
+        "OnlineDate": "2014-03-03",
+        "OnlineDays": 4664,
+        "RatingsCount": 10326,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            43,
+            "00010101"
+          ]
+        ],
+        "Rank": 21766,
+        "Ratings": 4.8,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "85.85,54.61,0.51"
+        ],
+        "Weight": 1270,
+        "ExtraSavings": null,
+        "VariationASINCount": 22,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 17586,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 19,
+        "ListingSalesVolumeOfMonth": 756,
+        "ListingSalesOfDaily": 64581,
+        "ListingSalesOfMonth": 2569644,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "3-Pack Under Sink Organizer, 2-Tier Pull-Out Cabinet Organizer",
+        "SubTitle": "Multi-Purpose Slide Out Metal Shelf for Under Sink Storage, Large Black, Ideal for Kitchen, Bathroom.",
+        "Photo": "https://m.media-amazon.com/images/I/81qa8pbm22L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H1W5P7JP",
+        "ParentAsin": "B0HBB64G4Q",
+        "Price": 3399,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3399,
+        "Brand": "Sevenblue",
+        "BuyboxSeller": "Sevenblue",
+        "BuyboxSellerId": "AFDK065N1LYIM",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1055,
+        "FbaDetetail": [
+          911,
+          "1-9:47",
+          "10-12:144"
+        ],
+        "PlatformFee": 510,
+        "Profit": 1834,
+        "ProfitRate": 53.96,
+        "OnlineDate": "2026-06-12",
+        "OnlineDays": 180,
+        "RatingsCount": 113,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            44,
+            "20261209"
+          ]
+        ],
+        "Rank": 22056,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "38.51,29.39,15.01"
+        ],
+        "Weight": 3620,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 31789,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 15,
+        "ListingSalesVolumeOfMonth": 714,
+        "ListingSalesOfDaily": 89760,
+        "ListingSalesOfMonth": 4272576,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "REALINN Expandable Under Sink Organizer with 6-Level Height Adjustment ",
+        "SubTitle": "Expandable Width, Pull-Out Cabinet Storage Rack with Quiet Sliding Rails for Kitchen, Bathroom, Laundry Room Cabinets, White",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/71G1nPdMcBL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F1FLVLC9",
+        "ParentAsin": "B0F2MMWM4T",
+        "Price": 6299,
+        "ListPrice": 6299,
+        "Coupon": 315,
+        "SalesPrice": 5984,
+        "Brand": "REALINN",
+        "BuyboxSeller": "REALINN",
+        "BuyboxSellerId": "AZX6UVXJ07V0Z",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1346,
+        "FbaDetetail": [
+          1119,
+          "1-9:74",
+          "10-12:227"
+        ],
+        "PlatformFee": 898,
+        "Profit": 3740,
+        "ProfitRate": 62.5,
+        "OnlineDate": "2025-05-06",
+        "OnlineDays": 582,
+        "RatingsCount": 201,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            45,
+            "20261208"
+          ]
+        ],
+        "Rank": 22514,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.60,33.91,17.70"
+        ],
+        "Weight": 6468,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 6340,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 704,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 2815296,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Pull-Out Under Kitchen Sink Organizer, Metal Functional Under Sink Organizer, Height Adjustable Under Bathroom Sink Organizer, Under Sink Storage for Kitchen Bathroom Cabinet (White)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81Cw6aDSE5L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CQCFRTSH",
+        "ParentAsin": "B0GN35YVXM",
+        "Price": 3999,
+        "ListPrice": 3999,
+        "Coupon": 0,
+        "SalesPrice": 3999,
+        "Brand": "TISTAYA",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 968,
+        "FbaDetetail": [
+          855,
+          "1-9:37",
+          "10-12:113"
+        ],
+        "PlatformFee": 544,
+        "Profit": 2487,
+        "ProfitRate": 62.19,
+        "OnlineDate": "2024-02-02",
+        "OnlineDays": 1041,
+        "RatingsCount": 608,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            142,
+            "20261208"
+          ]
+        ],
+        "Rank": 94477,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.21,24.89,13.31"
+        ],
+        "Weight": 2749,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5345,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 12,
+        "ListingSalesVolumeOfMonth": 683,
+        "ListingSalesOfDaily": 59988,
+        "ListingSalesOfMonth": 3414317,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2-Pack 3-Tier Pull Out Cabinet Organizers and Storage",
+        "SubTitle": "Mesh Organizers with Adjustable Height, Metal Sliding Drawers for Kitchen, Bathroom, Pantry, Closet and Laundry Room, White",
+        "Photo": "https://m.media-amazon.com/images/I/919WUvcCLGL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H1LRHRST",
+        "ParentAsin": "B0HF8HDZ98",
+        "Price": 5999,
+        "ListPrice": 0,
+        "Coupon": 1000,
+        "SalesPrice": 4999,
+        "Brand": "Atrippy",
+        "BuyboxSeller": "Atrippy",
+        "BuyboxSellerId": "A3HOT0WUH920E8",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1218,
+        "FbaDetetail": [
+          1026,
+          "1-9:63",
+          "10-12:192"
+        ],
+        "PlatformFee": 750,
+        "Profit": 3031,
+        "ProfitRate": 60.63,
+        "OnlineDate": "2026-07-23",
+        "OnlineDays": 138,
+        "RatingsCount": 434,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            55,
+            "00010101"
+          ]
+        ],
+        "Rank": 30727,
+        "Ratings": 4.3,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.49,29.21,19.20"
+        ],
+        "Weight": 5239,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4391,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 655,
+        "ListingSalesOfDaily": 69986,
+        "ListingSalesOfMonth": 3274345,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Corbyles 2 Pack Under Sink Organizer With Next-Gen Ball-Bearing Slides,2-Tier Precision Mesh Pull Out Cabinet Drawers Storage for Bathroom&Kitchen,Height Adjustable Shelf,Rust-resistant-Patent Pending",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/8126h9PE70L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F7QPGWL7",
+        "ParentAsin": "B0HDZ34K2J",
+        "Price": 4999,
+        "ListPrice": 5999,
+        "Coupon": 0,
+        "SalesPrice": 4999,
+        "Brand": "Corbyles",
+        "BuyboxSeller": "Corbyles Store",
+        "BuyboxSellerId": "A3KUT1TWCMRELJ",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1309,
+        "FbaDetetail": [
+          1063,
+          "1-9:80",
+          "10-12:246"
+        ],
+        "PlatformFee": 750,
+        "Profit": 2940,
+        "ProfitRate": 58.81,
+        "OnlineDate": "2025-08-21",
+        "OnlineDays": 474,
+        "RatingsCount": 345,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            46,
+            "00010101"
+          ]
+        ],
+        "Rank": 23945,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "45.21,33.10,19.41"
+        ],
+        "Weight": 5198,
+        "ExtraSavings": null,
+        "VariationASINCount": 8,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 11595,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 15,
+        "ListingSalesVolumeOfMonth": 638,
+        "ListingSalesOfDaily": 23985,
+        "ListingSalesOfMonth": 1020162,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "FORWOS Silicone Under Sink Mat, 34“x22“, Waterproof Cabinet Liner, Grey",
+        "SubTitle": "Shelf Liner, Cabinet Protector, Home Organizer, for Kitchen, Bathroom, Multipurpose, Leak Proof, Easy Clean, Drip Tray, Clean",
+        "Photo": "https://m.media-amazon.com/images/I/81dcYPUlODL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CF9XCMLT",
+        "ParentAsin": "B0DLNZ669G",
+        "Price": 1599,
+        "ListPrice": 1999,
+        "Coupon": 0,
+        "SalesPrice": 1599,
+        "Brand": "FORWOS",
+        "BuyboxSeller": "FORWOS",
+        "BuyboxSellerId": "AFR1E7BSZLXZ0",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 646,
+        "FbaDetetail": [
+          624,
+          "1-9:7",
+          "10-12:22"
+        ],
+        "PlatformFee": 240,
+        "Profit": 713,
+        "ProfitRate": 44.59,
+        "OnlineDate": "2023-10-08",
+        "OnlineDays": 1157,
+        "RatingsCount": 2460,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            51,
+            "00010101"
+          ]
+        ],
+        "Rank": 27833,
+        "Ratings": 4.7,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "25.10,16.21,6.40"
+        ],
+        "Weight": 930,
+        "ExtraSavings": null,
+        "VariationASINCount": 38,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 20378,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 632,
+        "ListingSalesOfDaily": 53186,
+        "ListingSalesOfMonth": 2400968,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer for Kitchen and Bathroom Cabinets Pull Out Storage ",
+        "SubTitle": "2-Pack 2-Tier Sliding Out Drawer Organizer for Pantry, Counter - Adjustable Organization for Home Cabinet Shelves and Drawers",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/815UVduVzoL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H2PWC99R",
+        "ParentAsin": "B0HHMTX635",
+        "Price": 3999,
+        "ListPrice": 4999,
+        "Coupon": 200,
+        "SalesPrice": 3799,
+        "Brand": "Aekenr",
+        "BuyboxSeller": "FEELHOME",
+        "BuyboxSellerId": "A119AOB7CYWWG7",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1146,
+        "FbaDetetail": [
+          962,
+          "1-9:60",
+          "10-12:184"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2083,
+        "ProfitRate": 54.83,
+        "OnlineDate": "2026-09-10",
+        "OnlineDays": 90,
+        "RatingsCount": 58,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            49,
+            "20261208"
+          ]
+        ],
+        "Rank": 25876,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.89,27.89,19.00"
+        ],
+        "Weight": 3828,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2691,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 11,
+        "ListingSalesVolumeOfMonth": 616,
+        "ListingSalesOfDaily": 21769,
+        "ListingSalesOfMonth": 1219064,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lanstics Under Sink Waterproof Mat 24“ x 17“, Silicone Sink Mat, Dark Gray",
+        "SubTitle": "Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Bathroom, Boots, Pets Feeding",
+        "Photo": "https://m.media-amazon.com/images/I/51J7-Pcl4nL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GWHSV985",
+        "ParentAsin": "B0FHKSY7N8",
+        "Price": 2199,
+        "ListPrice": 0,
+        "Coupon": 220,
+        "SalesPrice": 1979,
+        "Brand": "Lanstics",
+        "BuyboxSeller": "Lanstics",
+        "BuyboxSellerId": "A3A0IL13H5WRFU",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 553,
+        "FbaDetetail": [
+          529,
+          "1-9:8",
+          "10-12:24"
+        ],
+        "PlatformFee": 297,
+        "Profit": 1129,
+        "ProfitRate": 57.05,
+        "OnlineDate": "2026-06-09",
+        "OnlineDays": 182,
+        "RatingsCount": 105,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            62,
+            "00010101"
+          ]
+        ],
+        "Rank": 34904,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "31.70,22.61,3.91"
+        ],
+        "Weight": 549,
+        "ExtraSavings": null,
+        "VariationASINCount": 13,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4520,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 10,
+        "ListingSalesVolumeOfMonth": 593,
+        "ListingSalesOfDaily": 52990,
+        "ListingSalesOfMonth": 3142307,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2 Pack 2 Tier Pull Out Under Cabinet Organizer Shelf with Pad for Framed Cabinets, Metal Slide Out Under Sink Storage, Mesh Sliding Drawers for Kitchen Bathroom Laundry, White",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81pZQqudFWL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FFGRKXCR",
+        "ParentAsin": "B0GLPSV8SJ",
+        "Price": 5299,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 5299,
+        "Brand": "PXRACK",
+        "BuyboxSeller": "PXRACK",
+        "BuyboxSellerId": "A1CJDW2W1M6KS1",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1206,
+        "FbaDetetail": [
+          999,
+          "1-9:67",
+          "10-12:207"
+        ],
+        "PlatformFee": 795,
+        "Profit": 3298,
+        "ProfitRate": 62.24,
+        "OnlineDate": "2025-08-09",
+        "OnlineDays": 486,
+        "RatingsCount": 610,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            50,
+            "00010101"
+          ]
+        ],
+        "Rank": 25461,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.09,29.59,19.61"
+        ],
+        "Weight": 4400,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10086,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 15,
+        "ListingSalesVolumeOfMonth": 559,
+        "ListingSalesOfDaily": 67485,
+        "ListingSalesOfMonth": 2514941,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "2-Pack Under Sink Storage Organizer, Large 2-Tier Elegant Mesh Pull Out Shelf for Kitchen and Bathroom Cabinet Organization, L-Shaped and Adjustable Height Design for Maximum Space Efficiency-White",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81doxEhhTlL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DNFQWZCD",
+        "ParentAsin": "B0HN1VVHVW",
+        "Price": 4499,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 4499,
+        "Brand": "Biboraya",
+        "BuyboxSeller": "YHUIR",
+        "BuyboxSellerId": "A70VLWKK07KTW",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1123,
+        "FbaDetetail": [
+          946,
+          "1-9:58",
+          "10-12:177"
+        ],
+        "PlatformFee": 675,
+        "Profit": 2701,
+        "ProfitRate": 60.04,
+        "OnlineDate": "2025-01-11",
+        "OnlineDays": 696,
+        "RatingsCount": 745,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            47,
+            "00010101"
+          ]
+        ],
+        "Rank": 23334,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.20,26.39,19.20"
+        ],
+        "Weight": 3878,
+        "ExtraSavings": null,
+        "VariationASINCount": 7,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 13067,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 7,
+        "ListingSalesVolumeOfMonth": 557,
+        "ListingSalesOfDaily": 9793,
+        "ListingSalesOfMonth": 779243,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Mateeylife Under Sink Mat Kitchen Waterproof, Silicone Sink Tray 22“X34“",
+        "SubTitle": "Under Sink Organizer Cabinet Shelf Protective Liner, Multi-use Silicone Mat for Boot Tray & Litter Mat, Dark Grey",
+        "Photo": "https://m.media-amazon.com/images/I/61KV-bEgjkL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GHY496Z4",
+        "ParentAsin": "B0GHXY8QLF",
+        "Price": 1399,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "MateeyLife",
+        "BuyboxSeller": "Redfly Direct",
+        "BuyboxSellerId": "A25HACPYQCNURX",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 607,
+        "FbaDetetail": [
+          584,
+          "1-9:7",
+          "10-12:23"
+        ],
+        "PlatformFee": 210,
+        "Profit": 582,
+        "ProfitRate": 41.6,
+        "OnlineDate": "2026-03-25",
+        "OnlineDays": 258,
+        "RatingsCount": 504,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            65,
+            "00010101"
+          ]
+        ],
+        "Rank": 39142,
+        "Ratings": 4.8,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "23.60,22.40,5.11"
+        ],
+        "Weight": 789,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5953,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 11,
+        "ListingSalesVolumeOfMonth": 524,
+        "ListingSalesOfDaily": 65989,
+        "ListingSalesOfMonth": 3143476,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Vakcig Under Sink Organizer, 2-Pack 3-Tier Pull-Out Drawer, Black",
+        "SubTitle": "5 Height Settings, Carbon Steel Cabinet Organizer, Shelf Liners, Kitchen, Bathroom, Pantry or Laundry Storage, Quick Assembly",
+        "Photo": "https://m.media-amazon.com/images/I/81sb4ch+MWL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H9SK7PFP",
+        "ParentAsin": "B0H9SMNS4C",
+        "Price": 5999,
+        "ListPrice": 6599,
+        "Coupon": 0,
+        "SalesPrice": 5999,
+        "Brand": "Vakcig",
+        "BuyboxSeller": "VAKCIG",
+        "BuyboxSellerId": "A38ER5FIDJEH53",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1268,
+        "FbaDetetail": [
+          1057,
+          "1-9:69",
+          "10-12:211"
+        ],
+        "PlatformFee": 900,
+        "Profit": 3831,
+        "ProfitRate": 63.86,
+        "OnlineDate": "2026-09-01",
+        "OnlineDays": 99,
+        "RatingsCount": 46,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            59,
+            "00010101"
+          ]
+        ],
+        "Rank": 32961,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "42.60,30.61,19.10"
+        ],
+        "Weight": 5230,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1297,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 6,
+        "ListingSalesVolumeOfMonth": 520,
+        "ListingSalesOfDaily": 0,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2-Tier Slide Out kitchen Storage Metal Shelf, Black",
+        "SubTitle": "12″ To 19.6″ Pull Out Kitchen Storage Cabinet Organizer, Or Bathroom Laundry Kitchen Storage, Multi-Use Bathroom Storage",
+        "Photo": "https://m.media-amazon.com/images/I/71hhFNN9GpL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GL3YQ1SF",
+        "ParentAsin": "B0H5XCKSV3",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "Aisslro",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 1515,
+        "FbaDetetail": [
+          1407,
+          "1-9:43",
+          "10-12:108"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-02-06",
+        "OnlineDays": 306,
+        "RatingsCount": 94,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            54,
+            "20261205"
+          ]
+        ],
+        "Rank": 29418,
+        "Ratings": 4.1,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "51.31,46.48,9.14"
+        ],
+        "Weight": 3833,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3046,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 11,
+        "ListingSalesVolumeOfMonth": 505,
+        "ListingSalesOfDaily": 38654,
+        "ListingSalesOfMonth": 1774570,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "KOSIWU Expandable Under Sink Organizer, 2 Tier Under Sink Shelf",
+        "SubTitle": "With 2 Removable Baskets and 6 Removable Panels, For Cabinet Sink Cloakroom Wardrobe Closet Storage, Black, 17.71”-32”Length",
+        "Photo": "https://m.media-amazon.com/images/I/71U6J1CPSlL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CWRHMNLJ",
+        "ParentAsin": "B0CWRHMNLJ",
+        "Price": 3699,
+        "ListPrice": 3999,
+        "Coupon": 185,
+        "SalesPrice": 3514,
+        "Brand": "KOSIWU",
+        "BuyboxSeller": "zhilao",
+        "BuyboxSellerId": "A2BOXJS8MJWJB9",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 955,
+        "FbaDetetail": [
+          842,
+          "1-9:37",
+          "10-12:113"
+        ],
+        "PlatformFee": 555,
+        "Profit": 2004,
+        "ProfitRate": 57.03,
+        "OnlineDate": "2024-05-07",
+        "OnlineDays": 945,
+        "RatingsCount": 208,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            57,
+            "00010101"
+          ]
+        ],
+        "Rank": 31245,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.80,26.59,11.71"
+        ],
+        "Weight": 2472,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3578,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 16,
+        "ListingSalesVolumeOfMonth": 473,
+        "ListingSalesOfDaily": 49584,
+        "ListingSalesOfMonth": 1465827,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer and Storage 16.5“-30.7“ Expandable Length, Adjustable Height Max 16.7“ Under Sink Shelf 2 Tier with Removable ABS Panels Metal Frame for Bathroom Kitchen Pantry Cabitnet Pot Pan",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/81MlGDR+fuL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F2N1Q5TR",
+        "ParentAsin": "B0F2N1Q5TR",
+        "Price": 3099,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3099,
+        "Brand": "GEMWON",
+        "BuyboxSeller": "GEMWON-US",
+        "BuyboxSellerId": "APSHK3APVUKSZ",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 929,
+        "FbaDetetail": [
+          831,
+          "1-9:32",
+          "10-12:98"
+        ],
+        "PlatformFee": 465,
+        "Profit": 1705,
+        "ProfitRate": 55.02,
+        "OnlineDate": "2025-04-02",
+        "OnlineDays": 616,
+        "RatingsCount": 263,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            62,
+            "20261205"
+          ]
+        ],
+        "Rank": 47046,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "35.71,30.20,10.69"
+        ],
+        "Weight": 2409,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4048,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 8,
+        "ListingSalesVolumeOfMonth": 471,
+        "ListingSalesOfDaily": 15992,
+        "ListingSalesOfMonth": 941529,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer for Bathroom & Kitchen, Under Cabinet Storage Shelf, Bathroom Cabinet Organizer Vanity Drawer Pantry Organization, Multi-Purpose Under Sink Slide Out Storage Shelf",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81jVhpkMO-L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DLH7BC6C",
+        "ParentAsin": "B0DWXW6DB5",
+        "Price": 1999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1999,
+        "Brand": "Petiza",
+        "BuyboxSeller": "Petiza Direct",
+        "BuyboxSellerId": "A2KHLUDVJ23H0Q",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 954,
+        "FbaDetetail": [
+          842,
+          "1-9:36",
+          "10-12:112"
+        ],
+        "PlatformFee": 300,
+        "Profit": 745,
+        "ProfitRate": 37.27,
+        "OnlineDate": "2026-04-11",
+        "OnlineDays": 242,
+        "RatingsCount": 662,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            70,
+            "20261209"
+          ]
+        ],
+        "Rank": 44971,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "40.11,25.30,13.00"
+        ],
+        "Weight": 2722,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10295,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 441,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 2336859,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Saydear 2-Pack L-Shaped Under Sink Organizer, 2-Tier Pull-out Cabinet Rack",
+        "SubTitle": "Black Height-Adjustable Steel Rack, Sliding Grid Drawers with PP Liners, Holds 100 Lbs, Suction Base, Ideal Kitchen Storage",
+        "Photo": "https://m.media-amazon.com/images/I/71cCB3gDwlL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D16VD6GT",
+        "ParentAsin": "B0GHYF6L3Z",
+        "Price": 5299,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 5299,
+        "Brand": "Saydear",
+        "BuyboxSeller": "Saydear US",
+        "BuyboxSellerId": "A15FZOB6IPR4RW",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1146,
+        "FbaDetetail": [
+          962,
+          "1-9:60",
+          "10-12:184"
+        ],
+        "PlatformFee": 795,
+        "Profit": 3358,
+        "ProfitRate": 63.37,
+        "OnlineDate": "2024-05-08",
+        "OnlineDays": 944,
+        "RatingsCount": 1402,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            61,
+            "00010101"
+          ]
+        ],
+        "Rank": 34479,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.49,29.39,18.29"
+        ],
+        "Weight": 3511,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 16327,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 11,
+        "ListingSalesVolumeOfMonth": 433,
+        "ListingSalesOfDaily": 54989,
+        "ListingSalesOfMonth": 2164567,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "PXRACK Under Sink Organizer, 2-Pack 3-Tier Height Adjustable Thickened Metal Pull out Cabinet Organizer Shelf, Slide out Storage Drawer Rack for Bathroom Kitchen Pantry Home Organization, White",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81yt7pmbvgL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GK14T2C8",
+        "ParentAsin": "B0GJYSC3J2",
+        "Price": 4999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 4999,
+        "Brand": "PXRACK",
+        "BuyboxSeller": "PXRACK",
+        "BuyboxSellerId": "A1CJDW2W1M6KS1",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1211,
+        "FbaDetetail": [
+          1028,
+          "1-9:60",
+          "10-12:183"
+        ],
+        "PlatformFee": 750,
+        "Profit": 3038,
+        "ProfitRate": 60.77,
+        "OnlineDate": "2026-04-13",
+        "OnlineDays": 239,
+        "RatingsCount": 172,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            53,
+            "00010101"
+          ]
+        ],
+        "Rank": 30503,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.89,30.40,16.21"
+        ],
+        "Weight": 5062,
+        "ExtraSavings": null,
+        "VariationASINCount": 12,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4620,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 7,
+        "ListingSalesVolumeOfMonth": 424,
+        "ListingSalesOfDaily": 25109,
+        "ListingSalesOfMonth": 1520888,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "OCG Under Sink Cabinet Organizer Two Tier Pull Out Shelf (14.75W x 17D), Under Sink Sliding Shelf for Kitchen Bathroom Cabinet 2 Tier Chrome",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/710vUWYzBIL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0BW8QTMM3",
+        "ParentAsin": "B0BX41VBQM",
+        "Price": 3587,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3587,
+        "Brand": "OCG",
+        "BuyboxSeller": "OCGhardware",
+        "BuyboxSellerId": "A2WJXXIE4P1S3P",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1410,
+        "FbaDetetail": [
+          1331,
+          "1-9:32",
+          "10-12:79"
+        ],
+        "PlatformFee": 538,
+        "Profit": 1639,
+        "ProfitRate": 45.69,
+        "OnlineDate": "2023-05-30",
+        "OnlineDays": 1289,
+        "RatingsCount": 503,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            148,
+            "20261205"
+          ]
+        ],
+        "Rank": 46311,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "44.60,39.40,9.09"
+        ],
+        "Weight": 3538,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4244,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 10,
+        "ListingSalesVolumeOfMonth": 420,
+        "ListingSalesOfDaily": 22240,
+        "ListingSalesOfMonth": 934080,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Plastic Storage Baskets for Cabinets, Household Pantry Organization with Handle,Organizer Bins for Room,Bathrooms,Under-Sink,Kitchen (White, M-3PACK)",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/711puXMQzwL._AC_UL300_SR300,200_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0D93KRBFR",
+        "ParentAsin": "B0D93KDGFH",
+        "Price": 2499,
+        "ListPrice": 0,
+        "Coupon": 275,
+        "SalesPrice": 2224,
+        "Brand": "Soddeph",
+        "BuyboxSeller": "Soddeph Dillon",
+        "BuyboxSellerId": "ARS3EB0T1C8DC",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 975,
+        "FbaDetetail": [
+          855,
+          "1-9:39",
+          "10-12:120"
+        ],
+        "PlatformFee": 375,
+        "Profit": 874,
+        "ProfitRate": 39.3,
+        "OnlineDate": "2024-08-29",
+        "OnlineDays": 831,
+        "RatingsCount": 157,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            52,
+            "00010101"
+          ]
+        ],
+        "Rank": 29159,
+        "Ratings": 4.8,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "30.81,24.79,18.49"
+        ],
+        "Weight": 739,
+        "ExtraSavings": null,
+        "VariationASINCount": 14,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5254,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 8,
+        "ListingSalesVolumeOfMonth": 403,
+        "ListingSalesOfDaily": 34392,
+        "ListingSalesOfMonth": 1732497,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Biboraya 2 Pack Under Sink Organizer With Smooth Cylindrical Rail,2-Tier Pull Out Multi-Purpose Cabinet Storage for Bathroom&Kitchen,Height Adjustable,Rust-resistant Coating-White",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81lfhUrt7zL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F9F2XPLP",
+        "ParentAsin": "B0FR4VSBRJ",
+        "Price": 4299,
+        "ListPrice": 4999,
+        "Coupon": 0,
+        "SalesPrice": 4299,
+        "Brand": "Biboraya",
+        "BuyboxSeller": "YHUIR",
+        "BuyboxSellerId": "A70VLWKK07KTW",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1059,
+        "FbaDetetail": [
+          906,
+          "1-9:50",
+          "10-12:153"
+        ],
+        "PlatformFee": 645,
+        "Profit": 2595,
+        "ProfitRate": 60.36,
+        "OnlineDate": "2025-09-13",
+        "OnlineDays": 451,
+        "RatingsCount": 216,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            63,
+            "00010101"
+          ]
+        ],
+        "Rank": 37439,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "41.00,25.4,17.30"
+        ],
+        "Weight": 3452,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4451,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 9,
+        "ListingSalesVolumeOfMonth": 390,
+        "ListingSalesOfDaily": 64791,
+        "ListingSalesOfMonth": 2807610,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Premium Large Under Sink Organizer, 2-Tier Pull Out, Adjustable (Black) ",
+        "SubTitle": "Heavy-duty carbon steel, 7 adjustable heights and smooth ball-bearing sliding baskets for kitchen and bathroom cabinets",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/61pXsBqY4yL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F1137FN6",
+        "ParentAsin": "B0HQ9JY3JZ",
+        "Price": 7199,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 7199,
+        "Brand": "HTH Goods",
+        "BuyboxSeller": "HTH Goods Inc.",
+        "BuyboxSellerId": "A2W6B6S9XK7L04",
+        "BuyboxSellerAddress": "CA",
+        "IsFBA": true,
+        "FbaFee": 1341,
+        "FbaDetetail": [
+          1144,
+          "1-9:64",
+          "10-12:197"
+        ],
+        "PlatformFee": 1050,
+        "Profit": 4808,
+        "ProfitRate": 66.79,
+        "OnlineDate": "2025-08-19",
+        "OnlineDays": 477,
+        "RatingsCount": 177,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            63,
+            "20261207"
+          ]
+        ],
+        "Rank": 37862,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.09,30.00,18.39"
+        ],
+        "Weight": 6010,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3028,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 9,
+        "ListingSalesVolumeOfMonth": 388,
+        "ListingSalesOfDaily": 17892,
+        "ListingSalesOfMonth": 771344,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "OXO Good Grips Sinkware Caddy - Stainless Steel ",
+        "SubTitle": "Sinkware Storage, Holds Sponges and Brushes, Drip Tray Drains for Drying, Ideal for Kitchen Sink Organization",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/51OAiLZp97L._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B000FEDCNI",
+        "ParentAsin": "B0GY9YRF5Z",
+        "Price": 1988,
+        "ListPrice": 1988,
+        "Coupon": 0,
+        "SalesPrice": 1988,
+        "Brand": "OXO",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 597,
+        "FbaDetetail": [
+          573,
+          "1-9:8",
+          "10-12:24"
+        ],
+        "PlatformFee": 298,
+        "Profit": 1093,
+        "ProfitRate": 54.98,
+        "OnlineDate": "2013-11-03",
+        "OnlineDays": 4784,
+        "RatingsCount": 2932,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            67,
+            "20261208"
+          ]
+        ],
+        "Rank": 40977,
+        "Ratings": 4.6,
+        "SellerCount": 6,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "24.16,12.7,9.35"
+        ],
+        "Weight": 240,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3646,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 6,
+        "ListingSalesVolumeOfMonth": 374,
+        "ListingSalesOfDaily": 29328,
+        "ListingSalesOfMonth": 1828112,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer 2 Pack, 3-Tier Sliding Metal Storage Black",
+        "SubTitle": "39.1-43cm Adjustable Height, Holds up to 27kg, Rust-Proof Metal, Drainage Grid, Anti-Slip Base",
+        "Photo": "https://m.media-amazon.com/images/I/814Ja88DmlL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H4R113KF",
+        "ParentAsin": "B0HS7712M9",
+        "Price": 4888,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 4888,
+        "Brand": "InstaPull",
+        "BuyboxSeller": "Cozylight Direct",
+        "BuyboxSellerId": "AAX5I3YA1XHBO",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1215,
+        "FbaDetetail": [
+          1010,
+          "1-9:67",
+          "10-12:205"
+        ],
+        "PlatformFee": 733,
+        "Profit": 2940,
+        "ProfitRate": 60.15,
+        "OnlineDate": "2026-08-08",
+        "OnlineDays": 123,
+        "RatingsCount": 28,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            93,
+            "20261209"
+          ]
+        ],
+        "Rank": 59501,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "41.78,30.10,19.20"
+        ],
+        "Weight": 5039,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1843,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 9,
+        "ListingSalesVolumeOfMonth": 362,
+        "ListingSalesOfDaily": 49491,
+        "ListingSalesOfMonth": 1990638,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "1 Pack Expandable Under Sink Organizers And Storage With Upgrade Ball-Bearing Slide Tracks,2-Tier Pull Out Under Cabinet Organizer Height Adjustable,Slide Out Under Sink Drawers-Black(Patent Pending)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81+tKg+G7eL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DSWCBSCD",
+        "ParentAsin": "B0FFSSZ8HG",
+        "Price": 5499,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 5499,
+        "Brand": "Biboraya",
+        "BuyboxSeller": "YHUIR",
+        "BuyboxSellerId": "A70VLWKK07KTW",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1254,
+        "FbaDetetail": [
+          1041,
+          "1-9:69",
+          "10-12:213"
+        ],
+        "PlatformFee": 825,
+        "Profit": 3420,
+        "ProfitRate": 62.19,
+        "OnlineDate": "2025-03-26",
+        "OnlineDays": 623,
+        "RatingsCount": 266,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            70,
+            "20261209"
+          ],
+          [
+            "Pull-Out Home Organizers",
+            "16351521",
+            160,
+            "20261209"
+          ]
+        ],
+        "Rank": 42655,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.10,34.49,16.89"
+        ],
+        "Weight": 5048,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 4077,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 7,
+        "ListingSalesVolumeOfMonth": 360,
+        "ListingSalesOfDaily": 19593,
+        "ListingSalesOfMonth": 1007640,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer 2 Pack,2 Tier Slide Out Storage for Kitchen Bathroom",
+        "SubTitle": "Multi-purpose Under Cabinet Storage Rack Fit Kitchen Sink, Bathroom Vanity, Easy Assembly",
+        "Photo": "https://m.media-amazon.com/images/I/71h7L+SuTDL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0B3JPFTQX",
+        "ParentAsin": "B0C2PNS2DF",
+        "Price": 2799,
+        "ListPrice": 2999,
+        "Coupon": 0,
+        "SalesPrice": 2799,
+        "Brand": "petisal",
+        "BuyboxSeller": "Petisal",
+        "BuyboxSellerId": "ASTAQ2M39GW2W",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 904,
+        "FbaDetetail": [
+          810,
+          "1-9:30",
+          "10-12:94"
+        ],
+        "PlatformFee": 420,
+        "Profit": 1475,
+        "ProfitRate": 52.7,
+        "OnlineDate": "2022-08-06",
+        "OnlineDays": 1585,
+        "RatingsCount": 2679,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            91,
+            "00010101"
+          ]
+        ],
+        "Rank": 54658,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "38.40,21.01,13.69"
+        ],
+        "Weight": 2109,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2605,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 6,
+        "ListingSalesVolumeOfMonth": 359,
+        "ListingSalesOfDaily": 17634,
+        "ListingSalesOfMonth": 1055101,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Amazon Basics L-Shape Under Sink Storage Pull Out Cabinet Organizer, Space-Saving Design, Durable and Rust-Resistant, Black, Pack of 2",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/71zXDMhGMsL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0DK8GFVTG",
+        "ParentAsin": "B0DK8GFVTG",
+        "Price": 2939,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2939,
+        "Brand": "Amazon Basics",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1088,
+        "FbaDetetail": [
+          927,
+          "1-9:52",
+          "10-12:161"
+        ],
+        "PlatformFee": 441,
+        "Profit": 1410,
+        "ProfitRate": 47.98,
+        "OnlineDate": "2025-02-18",
+        "OnlineDays": 658,
+        "RatingsCount": 238,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            60,
+            "00010101"
+          ]
+        ],
+        "Rank": 33550,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "36.60,29.21,17.81"
+        ],
+        "Weight": 3139,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2460,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 359,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 502241,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sink Caddy Kitchen Sink Organizer with Detachable Brush Holder, Stainless Steel Sponge Holder with Removable Drip Tray Sponge Caddy for Kitchen Countertop, Gold",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81IWTsaTl8L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CH4JWMJL",
+        "ParentAsin": "B0BYYN7MH9",
+        "Price": 1399,
+        "ListPrice": 1399,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "SWTYMIKI",
+        "BuyboxSeller": "SWTY HOME US",
+        "BuyboxSellerId": "ALRYWBSBRZJ8F",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 456,
+        "FbaDetetail": [
+          443,
+          "1-9:4",
+          "10-12:13"
+        ],
+        "PlatformFee": 225,
+        "Profit": 718,
+        "ProfitRate": 51.32,
+        "OnlineDate": "2023-10-16",
+        "OnlineDays": 1150,
+        "RatingsCount": 2428,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            227,
+            "20261208"
+          ]
+        ],
+        "Rank": 35272,
+        "Ratings": 4.6,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "21.59,10.11,7.19"
+        ],
+        "Weight": 281,
+        "ExtraSavings": null,
+        "VariationASINCount": 7,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 8112,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 358,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 930442,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SCAVATA Compact Wearable Cleaning Caddy with Handle & Shoulder Straps",
+        "SubTitle": "Small Cleaning Supplies Organizer, Under Sink & Car Cleaning Tools Storage Bag for Housekeepers Cleaners, Leopard",
+        "Photo": "https://m.media-amazon.com/images/I/71ybxsnk2KL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GVDKV2S9",
+        "ParentAsin": "B0DMKV17BX",
+        "Price": 2599,
+        "ListPrice": 2699,
+        "Coupon": 0,
+        "SalesPrice": 2599,
+        "Brand": "SCAVATA",
+        "BuyboxSeller": "DXMM Direct",
+        "BuyboxSellerId": "APAQP45VK2VN4",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 866,
+        "FbaDetetail": [
+          786,
+          "1-9:26",
+          "10-12:80"
+        ],
+        "PlatformFee": 390,
+        "Profit": 1343,
+        "ProfitRate": 51.67,
+        "OnlineDate": "2026-05-19",
+        "OnlineDays": 203,
+        "RatingsCount": 462,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            107,
+            "00010101"
+          ]
+        ],
+        "Rank": 62452,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "36.78,32.79,7.80"
+        ],
+        "Weight": 1161,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5146,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 6,
+        "ListingSalesVolumeOfMonth": 357,
+        "ListingSalesOfDaily": 25794,
+        "ListingSalesOfMonth": 1534743,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "NIUXX Expandable Under Sink Organizer: 2 Tier Height Adjustable",
+        "SubTitle": "Under Cabinet Organizer - Double Pull Out Shelf Under Sink Storage for Kitchen - Bathroom and Laundry Room - Space Saving",
+        "Photo": "https://m.media-amazon.com/images/I/71oa1U47pNL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GD6JR1WD",
+        "ParentAsin": "B0GD6XLPKZ",
+        "Price": 4299,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 4299,
+        "Brand": "NIUXX",
+        "BuyboxSeller": "NIUXX-US",
+        "BuyboxSellerId": "A2TDPN57BJRINC",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1070,
+        "FbaDetetail": [
+          914,
+          "1-9:51",
+          "10-12:156"
+        ],
+        "PlatformFee": 645,
+        "Profit": 2584,
+        "ProfitRate": 60.11,
+        "OnlineDate": "2026-03-25",
+        "OnlineDays": 259,
+        "RatingsCount": 189,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            95,
+            "20261209"
+          ]
+        ],
+        "Rank": 55902,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.40,22.20,19.99"
+        ],
+        "Weight": 2889,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3801,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 354,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 0,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer 2 Pack, Slide Out Kitchen Cabinet Organizer.",
+        "SubTitle": "2 Tier Storage, Adjustable Height, Multipurpose Under Sink Storage, Pull-Out Home Organizers, Durable Carbon Steel",
+        "Photo": "https://m.media-amazon.com/images/I/71Ye4gFgIvL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H49ZS55Q",
+        "ParentAsin": "B0H49ZS55Q",
+        "Price": 0,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 0,
+        "Brand": "Amaloria",
+        "BuyboxSeller": "N/A",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "UNKNOWN",
+        "IsFBA": false,
+        "FbaFee": 996,
+        "FbaDetetail": [
+          866,
+          "1-9:42",
+          "10-12:130"
+        ],
+        "PlatformFee": 0,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-07-09",
+        "OnlineDays": 153,
+        "RatingsCount": 26,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            220,
+            "20261128"
+          ]
+        ],
+        "Rank": 143592,
+        "Ratings": 4.3,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "38.51,29.11,13.69"
+        ],
+        "Weight": 2540,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1342,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 6,
+        "ListingSalesVolumeOfMonth": 348,
+        "ListingSalesOfDaily": 23994,
+        "ListingSalesOfMonth": 1391652,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Kitstorack Under Sink Organizer 3-Tier Slide Out Drawer 1-Pack Pink",
+        "SubTitle": "Height Adjustable, Metal Mesh Storage Rack, Pull out Cabinet Organizer Shelf for Bathroom Kitchen Pantry Home Organization",
+        "Photo": "https://m.media-amazon.com/images/I/81XX2OSaFFL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GS7FMNL1",
+        "ParentAsin": "B0GS7KKP9Z",
+        "Price": 3999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3999,
+        "Brand": "Kitstorack",
+        "BuyboxSeller": "Kitstorack",
+        "BuyboxSellerId": "A1YBWDCPCLEQIX",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1947,
+        "FbaDetetail": [
+          1695,
+          "1-9:101",
+          "10-12:252"
+        ],
+        "PlatformFee": 600,
+        "Profit": 1452,
+        "ProfitRate": 36.31,
+        "OnlineDate": "2026-03-12",
+        "OnlineDays": 272,
+        "RatingsCount": 83,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            81,
+            "20261205"
+          ]
+        ],
+        "Rank": 46689,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.93,39.62,29.97"
+        ],
+        "Weight": 2699,
+        "ExtraSavings": null,
+        "VariationASINCount": 11,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2684,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 7,
+        "ListingSalesVolumeOfMonth": 345,
+        "ListingSalesOfDaily": 18893,
+        "ListingSalesOfMonth": 931155,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lavish Home Pedestal Sink Organizer, Silver, 21.25” x 11” x 23.25”",
+        "SubTitle": "Compact Under the Sink Rack with 2 Storage Shelves and Towel Holder, Space Saving Bathroom Storage",
+        "Photo": "https://m.media-amazon.com/images/I/71s6i59AlCL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B07T433C4K",
+        "ParentAsin": "B07T433C4K",
+        "Price": 2699,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2699,
+        "Brand": "Lavish Home",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1568,
+        "FbaDetetail": [
+          1445,
+          "1-9:49",
+          "10-12:123"
+        ],
+        "PlatformFee": 405,
+        "Profit": 726,
+        "ProfitRate": 26.9,
+        "OnlineDate": "2019-06-17",
+        "OnlineDays": 2731,
+        "RatingsCount": 500,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            67,
+            "00010101"
+          ]
+        ],
+        "Rank": 39425,
+        "Ratings": 4.1,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "57.99,32.99,13.00"
+        ],
+        "Weight": 1560,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1926,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 9,
+        "ListingSalesVolumeOfMonth": 344,
+        "ListingSalesOfDaily": 12591,
+        "ListingSalesOfMonth": 481256,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "SWTYMIKI Sponge Holder for Kitchen Sink, Movable Kitchen Sink Caddy with Compact Size Rustproof and Waterproof Hanging Sponge Caddy for Double Bowl Sinks, Silver",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81Jof6iUbOL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0C2KRPNVW",
+        "ParentAsin": "B0C2KP3XZZ",
+        "Price": 1399,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1399,
+        "Brand": "SWTYMIKI",
+        "BuyboxSeller": "SWTY HOME US",
+        "BuyboxSellerId": "ALRYWBSBRZJ8F",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 499,
+        "FbaDetetail": [
+          484,
+          "1-9:5",
+          "10-12:15"
+        ],
+        "PlatformFee": 225,
+        "Profit": 675,
+        "ProfitRate": 48.25,
+        "OnlineDate": "2023-07-04",
+        "OnlineDays": 1253,
+        "RatingsCount": 549,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            69,
+            "00010101"
+          ]
+        ],
+        "Rank": 39353,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "18.80,11.40,8.10"
+        ],
+        "Weight": 168,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5269,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 9,
+        "ListingSalesVolumeOfMonth": 328,
+        "ListingSalesOfDaily": 25641,
+        "ListingSalesOfMonth": 934472,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2-Tier Pull Out Cabinet Organizer",
+        "SubTitle": "Kitchen Bathroom Organizer and Storage, Spice Rack for Kitchen, Multi-use Sliding Drawers Shelves (1, Black)",
+        "Photo": "https://m.media-amazon.com/images/I/81W-m1fZCcL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CRL84R8Q",
+        "ParentAsin": "B0H94F9KXR",
+        "Price": 2849,
+        "ListPrice": 5999,
+        "Coupon": 0,
+        "SalesPrice": 2849,
+        "Brand": "SILUB",
+        "BuyboxSeller": "SILUB",
+        "BuyboxSellerId": "A2GSIOTPQH682C",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 969,
+        "FbaDetetail": [
+          871,
+          "1-9:32",
+          "10-12:98"
+        ],
+        "PlatformFee": 495,
+        "Profit": 1385,
+        "ProfitRate": 48.61,
+        "OnlineDate": "2024-02-28",
+        "OnlineDays": 1014,
+        "RatingsCount": 341,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            65,
+            "00010101"
+          ]
+        ],
+        "Rank": 39268,
+        "Ratings": 4.2,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "40.79,32.51,8.71"
+        ],
+        "Weight": 2980,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3486,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 7,
+        "ListingSalesVolumeOfMonth": 320,
+        "ListingSalesOfDaily": 40530,
+        "ListingSalesOfMonth": 1852800,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2-Pack 3-tier Under Sink Storage Organizer Adjustable Height Easy Assembly Pull Out Cabinet Organizers Basket for Bathroom Kitchen Pantry Home Organization",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81h+XoKS-4L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GWZ39BDZ",
+        "ParentAsin": "B0GWZG9F3R",
+        "Price": 5790,
+        "ListPrice": 5999,
+        "Coupon": 0,
+        "SalesPrice": 5790,
+        "Brand": "Duonices",
+        "BuyboxSeller": "duonice",
+        "BuyboxSellerId": "A3LOHK4UDM1DMS",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1230,
+        "FbaDetetail": [
+          1018,
+          "1-9:69",
+          "10-12:212"
+        ],
+        "PlatformFee": 869,
+        "Profit": 3691,
+        "ProfitRate": 63.75,
+        "OnlineDate": "2026-05-29",
+        "OnlineDays": 193,
+        "RatingsCount": 54,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            78,
+            "00010101"
+          ]
+        ],
+        "Rank": 48424,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "41.91,30.40,19.61"
+        ],
+        "Weight": 5121,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1968,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 6,
+        "ListingSalesVolumeOfMonth": 315,
+        "ListingSalesOfDaily": 27594,
+        "ListingSalesOfMonth": 1448685,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "AURIKAR Under Sink Cabinet Organizer 2-Pack for Kitchen&Bathroom",
+        "SubTitle": "Metal Pull Out and Slide Out Drawers with Height Adjustable Storage Organization for Pantry Drawers,Under Cabinet Shelves",
+        "Photo": "https://m.media-amazon.com/images/I/81MNgwErLkL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FT29L771",
+        "ParentAsin": "B0FT29TK17",
+        "Price": 4599,
+        "ListPrice": 4599,
+        "Coupon": 0,
+        "SalesPrice": 4599,
+        "Brand": "AURIKAR",
+        "BuyboxSeller": "AURIKAR",
+        "BuyboxSellerId": "A29CZKV13837S5",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1060,
+        "FbaDetetail": [
+          906,
+          "1-9:50",
+          "10-12:154"
+        ],
+        "PlatformFee": 690,
+        "Profit": 2849,
+        "ProfitRate": 61.95,
+        "OnlineDate": "2025-11-12",
+        "OnlineDays": 392,
+        "RatingsCount": 144,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            114,
+            "00010101"
+          ]
+        ],
+        "Rank": 66510,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "41.10,24.99,17.70"
+        ],
+        "Weight": 3420,
+        "ExtraSavings": null,
+        "VariationASINCount": 9,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3539,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 5,
+        "ListingSalesVolumeOfMonth": 311,
+        "ListingSalesOfDaily": 16495,
+        "ListingSalesOfMonth": 1025989,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2-Tier Pull-Out Metal Drawer, 2 Pack",
+        "SubTitle": "Black metal 2-pack with lower pull-out drawers and fixed upper baskets for kitchen bathroom and cabinet storage",
+        "Photo": "https://m.media-amazon.com/images/I/71I4SPZoYqL._AC_SL1254_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FWZT92W8",
+        "ParentAsin": "B0GRQPB8YL",
+        "Price": 3299,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3299,
+        "Brand": "MERATIA",
+        "BuyboxSeller": "Meratia Hub",
+        "BuyboxSellerId": "A2HP70MS9KK733",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1095,
+        "FbaDetetail": [
+          930,
+          "1-9:54",
+          "10-12:165"
+        ],
+        "PlatformFee": 495,
+        "Profit": 1709,
+        "ProfitRate": 51.8,
+        "OnlineDate": "2025-11-24",
+        "OnlineDays": 380,
+        "RatingsCount": 117,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            114,
+            "20261205"
+          ]
+        ],
+        "Rank": 71725,
+        "Ratings": 4.3,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "38.89,30.40,16.51"
+        ],
+        "Weight": 2422,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3821,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 310,
+        "ListingSalesOfDaily": 21266,
+        "ListingSalesOfMonth": 470890,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lorvain Under Sink Waterproof Mat 34“ x 22“, Silicone Sink Mat, Dark Gray",
+        "SubTitle": "Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Kitchen, Boots, Pets",
+        "Photo": "https://m.media-amazon.com/images/I/71b1GNxg+UL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HLCM17K7",
+        "ParentAsin": "B0HLC9FPH7",
+        "Price": 1599,
+        "ListPrice": 0,
+        "Coupon": 80,
+        "SalesPrice": 1519,
+        "Brand": "Lorvain",
+        "BuyboxSeller": "Lorvain",
+        "BuyboxSellerId": "A1PQOM1UY5XKOO",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 696,
+        "FbaDetetail": [
+          649,
+          "1-9:15",
+          "10-12:47"
+        ],
+        "PlatformFee": 240,
+        "Profit": 583,
+        "ProfitRate": 38.38,
+        "OnlineDate": "2026-11-23",
+        "OnlineDays": 15,
+        "RatingsCount": 23,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            41,
+            "00010101"
+          ]
+        ],
+        "Rank": 19472,
+        "Ratings": 4.9,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "36.20,22.10,6.91"
+        ],
+        "Weight": 789,
+        "ExtraSavings": null,
+        "VariationASINCount": 22,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 544,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 2,
+        "ListingSalesVolumeOfMonth": 308,
+        "ListingSalesOfDaily": 7196,
+        "ListingSalesOfMonth": 1108184,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "madesmart 2 Tier Bath Organizer,Undersink Storage with Sliding Drawers,for Cleaning Supplies, Pantry, Sponges,Bottles&Kitchen Essentials,Adjustable Dividers&Pull Out Sliding Baskets,Frost, (Pack of 2)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/61jENYP0rJL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0F6VYD8NX",
+        "ParentAsin": "B0H7SXP4Q9",
+        "Price": 3598,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3598,
+        "Brand": "madesmart",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 2183,
+        "FbaDetetail": [
+          2052,
+          "1-9:131",
+          "10-12:326"
+        ],
+        "PlatformFee": 540,
+        "Profit": 875,
+        "ProfitRate": 24.32,
+        "OnlineDate": "2025-05-04",
+        "OnlineDays": 584,
+        "RatingsCount": 40532,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            184,
+            "20261205"
+          ]
+        ],
+        "Rank": 120457,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "47.90,39.50,34.90"
+        ],
+        "Weight": 4790,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5233,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 8,
+        "ListingSalesVolumeOfMonth": 297,
+        "ListingSalesOfDaily": 19368,
+        "ListingSalesOfMonth": 719037,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizers and Storage,Expandable under cabinet organizer Shelf ",
+        "SubTitle": "2 tier expandable shelf for kitchen and bathroom,shoe rack,8 Removable ABS Panels,Adjustable partition height,20.6-32.2'' W",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/81VAXUi4KJL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CMXM868T",
+        "ParentAsin": "B0HJ8CTSH2",
+        "Price": 2548,
+        "ListPrice": 2698,
+        "Coupon": 127,
+        "SalesPrice": 2421,
+        "Brand": "NETEL",
+        "BuyboxSeller": "NETEL Official Store",
+        "BuyboxSellerId": "AXWPMZNTMY2MR",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 979,
+        "FbaDetetail": [
+          858,
+          "1-9:39",
+          "10-12:121"
+        ],
+        "PlatformFee": 382,
+        "Profit": 1060,
+        "ProfitRate": 43.78,
+        "OnlineDate": "2023-11-13",
+        "OnlineDays": 1122,
+        "RatingsCount": 774,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            82,
+            "20261208"
+          ]
+        ],
+        "Rank": 50377,
+        "Ratings": 4.5,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.79,27.89,11.71"
+        ],
+        "Weight": 2141,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 10770,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 6,
+        "ListingSalesVolumeOfMonth": 296,
+        "ListingSalesOfDaily": 35994,
+        "ListingSalesOfMonth": 1775704,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "3-Tier Under Sink Organizer, Pull-Out Drawers, 2-Pack Black",
+        "SubTitle": "Carbon steel rack with 3 pull-out drawers and 5 height settings for kitchen, bathroom and laundry sinks",
+        "Photo": "https://m.media-amazon.com/images/I/51myk5rB1dL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H8PFCC3L",
+        "ParentAsin": "B0HJ2SKMY5",
+        "Price": 5999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 5999,
+        "Brand": "Fimor tiny pony",
+        "BuyboxSeller": "feixiaoma",
+        "BuyboxSellerId": "A35IL1CU14E2GI",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1265,
+        "FbaDetetail": [
+          1057,
+          "1-9:68",
+          "10-12:208"
+        ],
+        "PlatformFee": 855,
+        "Profit": 3879,
+        "ProfitRate": 64.66,
+        "OnlineDate": "2026-09-07",
+        "OnlineDays": 93,
+        "RatingsCount": 36,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            77,
+            "20261201"
+          ]
+        ],
+        "Rank": 61629,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "43.51,30.51,18.49"
+        ],
+        "Weight": 5280,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 812,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 6,
+        "ListingSalesVolumeOfMonth": 296,
+        "ListingSalesOfDaily": 32994,
+        "ListingSalesOfMonth": 1627704,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "3 Tier Under Sink Organizer for Bathroom, Pull Out Drawers, 2 Pack",
+        "SubTitle": "Heavy Duty Metal L-Shaped Under Sink Storage, Adjustable Height Slide Out Cabinet Shelves for Kitchen, Pantry, Laundry, Black",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71iZxZzRKGL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H1QK6BZ3",
+        "ParentAsin": "B0HJPV866M",
+        "Price": 5499,
+        "ListPrice": 6599,
+        "Coupon": 0,
+        "SalesPrice": 5499,
+        "Brand": "VYPIOAY",
+        "BuyboxSeller": "HKyingshang",
+        "BuyboxSellerId": "AV5D3TTFGLB4N",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1239,
+        "FbaDetetail": [
+          1031,
+          "1-9:68",
+          "10-12:208"
+        ],
+        "PlatformFee": 825,
+        "Profit": 3435,
+        "ProfitRate": 62.47,
+        "OnlineDate": "2026-07-01",
+        "OnlineDays": 161,
+        "RatingsCount": 57,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            117,
+            "20261208"
+          ]
+        ],
+        "Rank": 69052,
+        "Ratings": 4.1,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.70,30.81,18.69"
+        ],
+        "Weight": 5271,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1493,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 8,
+        "ListingSalesVolumeOfMonth": 293,
+        "ListingSalesOfDaily": 30392,
+        "ListingSalesOfMonth": 1113107,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer, 2-Tier Dual Pull Out Cabinet Organizer Drawers With Smooth Circular Rail, Large Capacity Metal Mesh Sliding Shelves For Bathroom& Kitchen Storage,Height Adjustable–White,2 Packs",
+        "SubTitle": "",
+        "Photo": "https://images-na.ssl-images-amazon.com/images/I/71YZum6M+qL._AC_UL600_SR600,400_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0FMQZW9VZ",
+        "ParentAsin": "B0G48YHJJR",
+        "Price": 3799,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3799,
+        "Brand": "Biboraya",
+        "BuyboxSeller": "YHUIR",
+        "BuyboxSellerId": "A70VLWKK07KTW",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 1081,
+        "FbaDetetail": [
+          935,
+          "1-9:47",
+          "10-12:146"
+        ],
+        "PlatformFee": 570,
+        "Profit": 2148,
+        "ProfitRate": 56.54,
+        "OnlineDate": "2025-11-24",
+        "OnlineDays": 380,
+        "RatingsCount": 160,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            94,
+            "20261205"
+          ]
+        ],
+        "Rank": 44567,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "41.20,21.49,19.41"
+        ],
+        "Weight": 3869,
+        "ExtraSavings": null,
+        "VariationASINCount": 10,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3964,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 5,
+        "ListingSalesVolumeOfMonth": 291,
+        "ListingSalesOfDaily": 19495,
+        "ListingSalesOfMonth": 1134609,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "2 Pack Upgraded Under Sink Organizer, 2 Tier Pull out Kitchen Cabinet Organizer Metal Slide out Bathroom Organizers and Storage Makeup Drawer Organizer for Office Bedroom Restroom Living Room, L-Black",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81sz4QOtecL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0GSQQQTMF",
+        "ParentAsin": "B0GSQXT43R",
+        "Price": 3899,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3899,
+        "Brand": "EGBULL",
+        "BuyboxSeller": "EBGULL",
+        "BuyboxSellerId": "A7BV6DQXJW7D6",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1563,
+        "FbaDetetail": [
+          1445,
+          "1-9:47",
+          "10-12:118"
+        ],
+        "PlatformFee": 585,
+        "Profit": 1751,
+        "ProfitRate": 44.91,
+        "OnlineDate": "2026-05-20",
+        "OnlineDays": 203,
+        "RatingsCount": 33,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            84,
+            "20261205"
+          ]
+        ],
+        "Rank": 49507,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "37.62,28.91,21.89"
+        ],
+        "Weight": 2581,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1552,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 7,
+        "ListingSalesVolumeOfMonth": 286,
+        "ListingSalesOfDaily": 27993,
+        "ListingSalesOfMonth": 1143714,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "2 Pack Adjustable Thickened Under Sink Organizer with Sliding Drawer, Black",
+        "SubTitle": "Anti-rust Carbon Steel, L-Shaped, Adjustable Height, Pull-out, Stable 80lb Load-bearing Capacity for Kitchen,Bathroom, Pantry",
+        "Photo": "https://m.media-amazon.com/images/I/81sp6UWlNNL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H44FL898",
+        "ParentAsin": "B0HFS4D2S1",
+        "Price": 3999,
+        "ListPrice": 5199,
+        "Coupon": 0,
+        "SalesPrice": 3999,
+        "Brand": "Madoalker",
+        "BuyboxSeller": "Madoalker Direct US",
+        "BuyboxSellerId": "A2E6IHJZW49C2A",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1143,
+        "FbaDetetail": [
+          978,
+          "1-9:54",
+          "10-12:165"
+        ],
+        "PlatformFee": 600,
+        "Profit": 2256,
+        "ProfitRate": 56.41,
+        "OnlineDate": "2026-08-03",
+        "OnlineDays": 127,
+        "RatingsCount": 2171,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            93,
+            "00010101"
+          ]
+        ],
+        "Rank": 55582,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "42.01,30.10,15.39"
+        ],
+        "Weight": 4550,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 925,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 8,
+        "ListingSalesVolumeOfMonth": 284,
+        "ListingSalesOfDaily": 13592,
+        "ListingSalesOfMonth": 482516,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "madesmart Shower Tote with Soft Grip Handle, Blue",
+        "SubTitle": "silicone handle, ventilated sides, portable carry, shampoo soap razors, dorm bathroom, woman owned",
+        "Photo": "https://m.media-amazon.com/images/I/51c150S8K4L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0CW7P25XC",
+        "ParentAsin": "B0H9NZFQN7",
+        "Price": 1699,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1699,
+        "Brand": "madesmart",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 831,
+        "FbaDetetail": [
+          802,
+          "1-9:29",
+          "10-12:89"
+        ],
+        "PlatformFee": 255,
+        "Profit": 613,
+        "ProfitRate": 36.08,
+        "OnlineDate": "2024-06-09",
+        "OnlineDays": 913,
+        "RatingsCount": 2279,
+        "Category": [
+          "Home & Kitchen",
+          "home-garden"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            310,
+            "20261205"
+          ]
+        ],
+        "Rank": 157698,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "26.80,21.49,18.21"
+        ],
+        "Weight": 295,
+        "ExtraSavings": null,
+        "VariationASINCount": 6,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 5439,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 6,
+        "ListingSalesVolumeOfMonth": 278,
+        "ListingSalesOfDaily": 32994,
+        "ListingSalesOfMonth": 1528722,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Under Sink Organizer,3-Tier Heavy Duty Pull out Cabinet Organizer Shelf",
+        "SubTitle": "Height Adjustable,Thickened Metal,Slide out Storage Drawer Rack for Kitchen Bathroom Pantry Laundry Home Organization",
+        "Photo": "https://m.media-amazon.com/images/I/81j0-aOi-aL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H1GBLBQV",
+        "ParentAsin": "B0HBRXM3TS",
+        "Price": 5499,
+        "ListPrice": 5999,
+        "Coupon": 0,
+        "SalesPrice": 5499,
+        "Brand": "ZIVAYA",
+        "BuyboxSeller": "Hengjie - US",
+        "BuyboxSellerId": "A20F2US163YYJY",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 1236,
+        "FbaDetetail": [
+          1026,
+          "1-9:68",
+          "10-12:210"
+        ],
+        "PlatformFee": 825,
+        "Profit": 3438,
+        "ProfitRate": 62.52,
+        "OnlineDate": "2026-06-15",
+        "OnlineDays": 177,
+        "RatingsCount": 54,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            105,
+            "20261208"
+          ]
+        ],
+        "Rank": 63571,
+        "Ratings": 4.4,
+        "SellerCount": 5,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "42.60,30.61,19.00"
+        ],
+        "Weight": 5262,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1499,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 2,
+        "ListingSalesVolumeOfMonth": 273,
+        "ListingSalesOfDaily": 3198,
+        "ListingSalesOfMonth": 436527,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Telescopic Sink Storage Rack,Expandable Sink Caddy with Drain Basket，A",
+        "SubTitle": "Sponge and Soap Holder, Adjustable Kitchen Sink Organizer with Towel Rack for Countertop and Under Sink Storage",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51MK2B22++L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HFVRZ5YQ",
+        "ParentAsin": "B0HFVMRY1R",
+        "Price": 1599,
+        "ListPrice": 1699,
+        "Coupon": 0,
+        "SalesPrice": 1599,
+        "Brand": "TKNIBEEN",
+        "BuyboxSeller": "DROYX",
+        "BuyboxSellerId": "A38S4E8NGJDRRT",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": false,
+        "FbaFee": 0,
+        "FbaDetetail": [
+          0,
+          "1-9:0",
+          "10-12:0"
+        ],
+        "PlatformFee": 240,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-08-24",
+        "OnlineDays": 107,
+        "RatingsCount": 10,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Under-Sink Organizers",
+            "3744231",
+            233,
+            "20261208"
+          ]
+        ],
+        "Rank": 158815,
+        "Ratings": 2.3,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": null,
+        "Weight": -1,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 645,
+        "Season": null,
+        "EnergyLabel": null
+      }
+    ]
+  }
+}

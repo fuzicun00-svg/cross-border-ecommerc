@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>柜架／抽屉防滑垫选品看板</title>
+<style>
+  :root { color-scheme: light; --ink:#172724; --muted:#51615c; --line:#d6dfdb; --paper:#f7faf8; --green:#1b664e; --gray:#789c9e; --warn:#9a4624; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.55 'Segoe UI','Microsoft YaHei',system-ui,sans-serif; }
+  main { max-width:1160px; margin:auto; padding:34px 26px 60px; }
+  header, section { border-bottom:1px solid var(--line); padding:0 0 24px; margin:0 0 24px; }
+  h1,h2 { margin:0 0 10px; line-height:1.25; }
+  h1 { font-size:30px; }
+  h2 { font-size:20px; }
+  p { margin:8px 0; }
+  .sub, caption { color:var(--muted); font-size:14px; }
+  .decision { color:var(--green); font-size:19px; font-weight:700; }
+  .metrics, .controls { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:14px; margin:15px 0; }
+  .metrics div, .result { border-top:2px solid var(--green); padding:8px 0; }
+  .metrics strong, output { display:block; font-size:24px; font-weight:700; font-variant-numeric:tabular-nums; }
+  label { display:block; font-size:14px; color:var(--muted); }
+  input, select { width:100%; min-height:42px; border:1px solid #889b94; border-radius:5px; padding:7px 9px; background:white; color:var(--ink); font:inherit; }
+  :focus-visible { outline:2px solid var(--green); outline-offset:2px; }
+  .plot { display:grid; grid-template-columns:repeat(3,1fr); align-items:end; gap:14px; margin:18px 0 10px; }
+  .plot-wrap { min-width:0; text-align:center; }
+  .bars { height:132px; display:flex; justify-content:center; align-items:end; gap:6px; border-bottom:1px solid var(--line); }
+  .bar { width:36%; max-width:54px; height:var(--height); background:var(--gray); border-radius:4px 4px 0 0; }
+  .bar.current { background:var(--green); }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; }
+  .legend span::before { content:''; width:9px; height:9px; display:inline-block; margin-right:6px; background:var(--gray); }
+  .legend span:last-child::before { background:var(--green); }
+  .scroll { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+  caption { text-align:left; padding:4px 0; }
+  th,td { border-bottom:1px solid var(--line); padding:8px; vertical-align:top; }
+  th { background:#e9f1ed; white-space:nowrap; }
+  .num, .numeric td:not(:first-child) { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  a { color:#175e4e; }
+  .warn { color:var(--warn); }
+  footer { color:var(--muted); font-size:14px; }
+  @media (max-width:480px) { main { padding:22px 14px 36px; } h1 { font-size:24px; } .plot { gap:6px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="sub">Amazon 美国站 · Shelf Liners · 3744211 · 2026 年 12 月 7 日</p>
+    <h1>柜架／抽屉防滑垫选品看板</h1>
+    <p class="decision">优先打样一款，暂缓备货</p>
+    <p>12 英寸 × 10 英尺，原创植物纹，哑光实心 EVA，无背胶单卷。</p>
+    <p class="sub"><a href="选品调研报告.md">调研报告</a> · <a href="data.json">结构化数据</a></p>
+  </header>
+  <section aria-labelledby="economics">
+    <h2 id="economics">到仓成本上限</h2>
+    <p class="sub">目标单件贡献率 15%，推荐费 15%，仓储与售后损耗预留每件 $0.55。</p>
+    <div class="controls">
+      <label>净售价（USD）<input id="price" type="number" inputmode="decimal" min="0.01" step="0.01" value="13.99"></label>
+      <label>TACoS（%）<input id="tacos" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="20"></label>
+      <label>FBA 派送费（USD）<input id="fba" type="number" inputmode="decimal" min="0" step="0.01" value="4.75"></label>
+      <label>到仓报价（USD）<input id="quote" type="number" inputmode="decimal" min="0" step="0.01" placeholder="待报价"></label>
+    </div>
+    <div class="result" role="status"><output id="result" for="price tacos fba quote">$1.69 / 件</output><p class="sub" id="detail">待报价。FBA 派送费为测算值。</p></div>
+  </section>
+  <section aria-labelledby="demand">
+    <h2 id="demand">类目需求</h2>
+    <div class="metrics">
+      <div><strong>+28.1%</strong>9–11 月榜单销量同比</div>
+      <div><strong>308,383</strong>滚动榜单估算月销</div>
+      <div><strong>69 / 100</strong>评分超过 1,000 的商品</div>
+      <div><strong>0.73%</strong>100 个评分以内商品的销量份额</div>
+    </div>
+    <div class="plot" id="trend" aria-hidden="true"></div>
+    <p class="legend sub" aria-hidden="true"><span>2025 年</span><span>2026 年</span></p>
+    <div class="scroll"><table class="numeric"><caption>Top100 月度估算销量（件）</caption><thead><tr><th scope="col">月份</th><th scope="col">2025 年</th><th scope="col">2026 年</th><th scope="col">同比</th></tr></thead><tbody id="trend-table"></tbody></table></div>
+    <p class="sub">2026 年 8 月约 40 万件，11 月约 34.9 万件。历史月份与滚动榜单各用对应的采集口径。</p>
+  </section>
+  <section aria-labelledby="listings">
+    <h2 id="listings">中价与低价对标</h2>
+    <div class="scroll"><table><caption>2026 年 11 月价格与 9–11 月估算销量</caption><thead><tr><th scope="col">商品</th><th scope="col">11 月价格</th><th scope="col">9 月</th><th scope="col">10 月</th><th scope="col">11 月</th></tr></thead><tbody id="bench"></tbody></table></div>
+    <p class="sub">Quttisay 的 31 个评分来自 12 月 7 日快照。月度销量取历史趋势。</p>
+  </section>
+  <section aria-labelledby="competition">
+    <h2 id="competition">规格和价格分布</h2>
+    <div class="scroll"><table><caption>可恢复的 32 条榜单记录，形态按标题与规格标注</caption><thead><tr><th scope="col">形态</th><th scope="col">&lt;$10</th><th scope="col">$10–14.99</th><th scope="col">$15–19.99</th><th scope="col">$20+</th><th scope="col">缺价</th></tr></thead><tbody id="matrix"></tbody></table></div>
+    <p class="sub">12 条无背胶短卷中，11 条有价格，9 条的显示价格低于 $10。榜单明细传输截断，样本主要来自榜单两端。</p>
+    <label for="type">筛选榜单形态</label><select id="type" style="max-width:320px;margin:4px 0 10px"><option value="">全部</option></select>
+    <div class="scroll" tabindex="0" role="region" aria-label="商品榜单"><table><thead><tr><th scope="col">ASIN</th><th scope="col">品牌</th><th scope="col">规格</th><th scope="col">价格</th><th scope="col">估算月销</th><th scope="col">评分数</th></tr></thead><tbody id="sample"></tbody></table></div>
+  </section>
+  <section aria-labelledby="reviews">
+    <h2 id="reviews">差评与打样重点</h2>
+    <div class="scroll"><table><caption>7 个商品家族，519 条去重美国低星样本。多项问题可同时命中。</caption><thead><tr><th scope="col">问题维度</th><th scope="col">频次 / 占比</th><th scope="col">样品验收</th></tr></thead><tbody id="voc"></tbody></table></div>
+    <p class="sub">表内频次采用关键词规则，样本含不同尺寸和颜色。</p>
+  </section>
+  <footer>数据来自 Sorftime Amazon US 估算和检索快照。品牌图案权利、供应商实报价与成品费档待核。<br><a href="https://sell.amazon.com/pricing">Amazon 收费</a> · <a href="https://sellercentral.amazon.com/hz/fba/profitabilitycalculator/index?lang=en_US">收益计算器</a> · <a href="https://www.uspto.gov/patents/search/patent-public-search">USPTO 专利检索</a></footer>
+</main>
+<script id="research-data" type="application/json">{"market":{"comparison":[{"month":9,"units_2025":279551,"units_2026":379457,"yoy_percent":35.73802275792253},{"month":10,"units_2025":295073,"units_2026":371590,"yoy_percent":25.931549142076715},{"month":11,"units_2025":283844,"units_2026":349045,"yoy_percent":22.970716308958437}]},"benchmark_trends":[{"asin":"B0G3WWYVKP","label":"Amiitay 复古植物纹","monthly":[{"month":"2026-05","units":1051,"price":13.59},{"month":"2026-06","units":1381,"price":14.16},{"month":"2026-07","units":2785,"price":13.59},{"month":"2026-08","units":3591,"price":13.59},{"month":"2026-09","units":4063,"price":13.59},{"month":"2026-10","units":4244,"price":13.59},{"month":"2026-11","units":4230,"price":13.59}]},{"asin":"B0H5KP6CZS","label":"Quttisay 复古花纹","monthly":[{"month":"2026-06","units":null,"price":null},{"month":"2026-07","units":null,"price":null},{"month":"2026-08","units":206,"price":11.68},{"month":"2026-09","units":32,"price":null},{"month":"2026-10","units":310,"price":13.55},{"month":"2026-11","units":590,"price":13.99}]},{"asin":"B0GSVDQRHG","label":"Tryougxa 花鸟","monthly":[{"month":"2026-05","units":196,"price":11.54},{"month":"2026-06","units":334,"price":9.95},{"month":"2026-07","units":561,"price":9.38},{"month":"2026-08","units":746,"price":9.47},{"month":"2026-09","units":969,"price":9.69},{"month":"2026-10","units":1034,"price":8.99},{"month":"2026-11","units":1173,"price":9.3}]},{"asin":"B0GG8YLJML","label":"Tryougxa 亚麻纹","monthly":[{"month":"2026-06","units":288,"price":14.39},{"month":"2026-07","units":653,"price":8.98},{"month":"2026-08","units":1070,"price":8.86},{"month":"2026-09","units":1207,"price":8.57},{"month":"2026-10","units":978,"price":8.85},{"month":"2026-11","units":974,"price":8.49}]}],"cross_analysis":{"price_by_form":[{"form":"无背胶短卷","counts":[9,1,1,0,1]},{"form":"无背胶长卷／宽卷","counts":[1,2,1,0,0]},{"form":"无背胶多卷装","counts":[0,0,0,1,0]},{"form":"可撕裁切卷（胶型未核）","counts":[0,1,0,0,0]},{"form":"背胶贴纸／植绒","counts":[3,1,1,0,0]},{"form":"水槽垫／冰箱片","counts":[3,2,1,0,0]},{"form":"硬质线架板","counts":[0,0,1,2,0]}]},"listing_sample":[{"asin":"B07W7MG36T","brand":"GORILLA GRIP","form":"无背胶短卷","size":"12 in × 10 ft","price":15.98,"monthly_sales_volume":22179,"rating_count":31166},{"asin":"B0CFYBBDWT","brand":"Beautysaid","form":"无背胶短卷","size":"12 in × 10 ft","price":8.49,"monthly_sales_volume":14070,"rating_count":2673},{"asin":"B00FGPV814","brand":"Con-Tact","form":"可撕裁切卷（胶型未核）","size":"18 in × 4 ft","price":12.99,"monthly_sales_volume":12246,"rating_count":1147},{"asin":"B0CSD3CG2V","brand":"Shinlendid","form":"无背胶短卷","size":"12 in × 10 ft","price":7.99,"monthly_sales_volume":9663,"rating_count":2720},{"asin":"B0BXSMJK86","brand":"BAGAIL BASICS","form":"无背胶短卷","size":"12 in × 10 ft","price":5.98,"monthly_sales_volume":9139,"rating_count":3257},{"asin":"B0FN33HTFF","brand":"Songrey","form":"无背胶长卷／宽卷","size":"12 in × 20 ft","price":18.99,"monthly_sales_volume":7204,"rating_count":1016},{"asin":"B0GY4SWWL5","brand":"SpaceAid","form":"硬质线架板","size":"24 × 16 in，4 片","price":58.72,"monthly_sales_volume":7204,"rating_count":318},{"asin":"B0F8B85XZP","brand":"Gashell","form":"硬质线架板","size":"24 × 12 in，4 片","price":84.99,"monthly_sales_volume":6930,"rating_count":1770},{"asin":"B0B3LNS4M9","brand":"Cooyes","form":"无背胶短卷","size":"11.8 × 120 in","price":9.99,"monthly_sales_volume":6557,"rating_count":4742},{"asin":"B0CGLM3CZJ","brand":"ALIUNI","form":"无背胶短卷","size":"12 in × 10 ft","price":7.99,"monthly_sales_volume":6523,"rating_count":2820},{"asin":"B0D6YZ91J2","brand":"MECHEER","form":"水槽垫／冰箱片","size":"28 × 19 in","price":14.99,"monthly_sales_volume":6515,"rating_count":3240},{"asin":"B08BZ6NKZB","brand":"Glomen","form":"无背胶长卷／宽卷","size":"12 in × 20 ft","price":13.39,"monthly_sales_volume":6299,"rating_count":8102},{"asin":"B07NSS6TSC","brand":"BRIAN & DANY","form":"硬质线架板","size":"14 × 36 in，5 片","price":18.99,"monthly_sales_volume":5773,"rating_count":3858},{"asin":"B0C7QHZ8TM","brand":"Kimhan","form":"无背胶长卷／宽卷","size":"12 in × 20 ft","price":12.49,"monthly_sales_volume":5446,"rating_count":2889},{"asin":"B0B9MSXCW7","brand":"Iwtmm","form":"无背胶短卷","size":"12 × 120 in","price":9.99,"monthly_sales_volume":1132,"rating_count":1534},{"asin":"B0CFKL4PNH","brand":"AiBOB","form":"水槽垫／冰箱片","size":"24 × 36 in","price":13.99,"monthly_sales_volume":1049,"rating_count":1682},{"asin":"B0GSVDQRHG","brand":"Tryougxa","form":"无背胶短卷","size":"12 in × 10 ft","price":9.99,"monthly_sales_volume":1005,"rating_count":80},{"asin":"B0FBWKTFP1","brand":"Cooyes","form":"无背胶短卷","size":"11.8 × 118 in","price":12.99,"monthly_sales_volume":986,"rating_count":932},{"asin":"B098JL4H52","brand":"Snkxu","form":"背胶贴纸／植绒","size":"缺数","price":9.7,"monthly_sales_volume":972,"rating_count":1184},{"asin":"B0BNN2MW58","brand":"VEELIKE","form":"背胶贴纸／植绒","size":"15.7 × 118 in","price":19.99,"monthly_sales_volume":948,"rating_count":459},{"asin":"B0F47RJRP9","brand":"Tatyanna","form":"无背胶短卷","size":"12 in × 10 ft","price":7.64,"monthly_sales_volume":899,"rating_count":395},{"asin":"B0GG8YLJML","brand":"Tryougxa","form":"无背胶短卷","size":"12 in × 10 ft","price":8.99,"monthly_sales_volume":875,"rating_count":127},{"asin":"B0BL1J3X49","brand":"Duck","form":"无背胶多卷装","size":"12 in × 10 ft，6 卷","price":35.82,"monthly_sales_volume":874,"rating_count":2165},{"asin":"B08232JXB5","brand":"BluApple","form":"水槽垫／冰箱片","size":"12 × 15 in，4 片","price":16.99,"monthly_sales_volume":838,"rating_count":2468},{"asin":"B085TJWV3K","brand":"Glotoch Express","form":"无背胶长卷／宽卷","size":"12 × 240 in","price":9.99,"monthly_sales_volume":800,"rating_count":7507},{"asin":"B00A42R9VC","brand":"Con-Tact","form":"背胶贴纸／植绒","size":"18 in × 9 ft","price":7.26,"monthly_sales_volume":775,"rating_count":4630},{"asin":"B0H7XCMMF3","brand":"Linda‘s Essentials","form":"水槽垫／冰箱片","size":"12 × 24 in，6 片","price":9.99,"monthly_sales_volume":753,"rating_count":1122},{"asin":"B0DKWCB9C8","brand":"CHIHUT","form":"背胶贴纸／植绒","size":"12 × 100 in","price":10.68,"monthly_sales_volume":749,"rating_count":244},{"asin":"B0DKRTD4X4","brand":"GLOW4U","form":"背胶贴纸／植绒","size":"缺数","price":9.99,"monthly_sales_volume":747,"rating_count":397},{"asin":"B0H4RPF9B1","brand":"N/A","form":"水槽垫／冰箱片","size":"17.8 × 11.5 in，6 片","price":3.29,"monthly_sales_volume":635,"rating_count":53},{"asin":"B0HH93QSSH","brand":"vuacepe","form":"无背胶短卷","size":"12 in × 10 ft","price":null,"monthly_sales_volume":618,"rating_count":20},{"asin":"B0G489M6XQ","brand":"Generic","form":"水槽垫／冰箱片","size":"6 片","price":4.18,"monthly_sales_volume":227,"rating_count":1186}],"voc_analysis":{"dimensions":[{"dimension":"防滑不足","frequency":104,"percentage":"20.0%","product_solution":"1 kg 收纳盒，抽拉 20 次，垫和盒的相对位移各 ≤5 mm"},{"dimension":"卷边或起皱","frequency":33,"percentage":"6.4%","product_solution":"存包装 72 小时，铺放 24 小时后角翘 ≤5 mm"},{"dimension":"尺寸或覆盖落差","frequency":14,"percentage":"2.7%","product_solution":"逐卷达到净宽 305 mm、净长 3,048 mm"},{"dimension":"裁边、印花或格线偏斜","frequency":8,"percentage":"1.5%","product_solution":"裁边和印花方向偏差各 ≤2 mm/米"},{"dimension":"开箱异味","frequency":59,"percentage":"11.4%","product_solution":"密封后开箱，通风 24 小时，3 人无人评明显或强烈"},{"dimension":"掉色、迁移或残留","frequency":5,"percentage":"1.0%","product_solution":"干湿白布擦拭和 40 °C 板面接触 48 小时，无可见转移"}]}}</script>
+<script>
+  const data = JSON.parse(document.getElementById('research-data').textContent);
+  const element = id => document.getElementById(id);
+  const count = n => n == null ? '缺数' : n.toLocaleString('en-US');
+  const money = n => n == null ? '缺数' : `$${n.toFixed(2)}`;
+  const cell = (row, value, numeric = false) => {
+    const td = row.insertCell();
+    if (value instanceof Node) td.append(value);
+    else td.textContent = value;
+    if (numeric) td.className = 'num';
+  };
+  const productLink = (asin, label = asin) => {
+    const link = document.createElement('a');
+    link.href = `https://www.amazon.com/dp/${asin}`;
+    link.textContent = label;
+    return link;
+  };
+  function updateProfit() {
+    const fields = ['price', 'tacos', 'fba'].map(element);
+    const output = element('result');
+    const detail = element('detail');
+    output.className = '';
+    const quote = element('quote');
+    if (fields.some(field => field.value === '' || !field.validity.valid) || !quote.validity.valid) {
+      output.textContent = '等待有效输入';
+      detail.textContent = '请输入有效的净售价、广告占比和费用。';
+      return;
+    }
+    const [price, tacos, fba] = fields.map(field => Number(field.value));
+    const costLimit = price * (0.70 - tacos / 100) - fba - 0.55;
+    const floored = Math.floor(costLimit * 100 + 1e-8) / 100;
+    output.textContent = floored < 0 ? '当前条件下无法达标' : `${money(floored)} / 件`;
+    output.className = floored < 0 ? 'warn' : '';
+    if (quote.value === '') {
+      detail.textContent = '待报价。FBA 派送费为测算值。';
+    } else {
+      const contribution = costLimit + price * 0.15 - Number(quote.value);
+      detail.textContent = `报价对应每件贡献 ${money(contribution)}，贡献率 ${(contribution / price * 100).toFixed(1)}%。`;
+    }
+  }
+  for (const id of ['price', 'tacos', 'fba', 'quote']) element(id).addEventListener('input', updateProfit);
+  updateProfit();
+
+  for (const month of data.market.comparison) {
+    const row = element('trend-table').insertRow();
+    for (const value of [`${month.month} 月`, count(month.units_2025), count(month.units_2026), `+${month.yoy_percent.toFixed(1)}%`]) cell(row, value);
+    const group = document.createElement('div');
+    group.className = 'plot-wrap';
+    const bars = document.createElement('div');
+    bars.className = 'bars';
+    for (const [index, units] of [month.units_2025, month.units_2026].entries()) {
+      const bar = document.createElement('div');
+      bar.className = index === 1 ? 'bar current' : 'bar';
+      bar.style.setProperty('--height', `${units / 400000 * 100}%`);
+      bars.append(bar);
+    }
+    group.append(bars, `${month.month} 月`);
+    element('trend').append(group);
+  }
+  for (const benchmark of data.benchmark_trends) {
+    const row = element('bench').insertRow();
+    cell(row, productLink(benchmark.asin, benchmark.label));
+    cell(row, money(benchmark.monthly.find(point => point.month === '2026-11').price), true);
+    for (const month of ['2026-09', '2026-10', '2026-11']) cell(row, count(benchmark.monthly.find(point => point.month === month).units), true);
+  }
+  for (const group of data.cross_analysis.price_by_form) {
+    const row = element('matrix').insertRow();
+    cell(row, group.form);
+    for (const n of group.counts) cell(row, n, true);
+    const option = document.createElement('option');
+    option.value = group.form;
+    option.textContent = group.form;
+    element('type').append(option);
+  }
+  function renderSamples() {
+    const table = element('sample');
+    const selected = element('type').value;
+    table.replaceChildren();
+    for (const item of data.listing_sample.filter(item => !selected || item.form === selected)) {
+      const row = table.insertRow();
+      cell(row, productLink(item.asin));
+      cell(row, item.brand);
+      cell(row, item.size);
+      cell(row, money(item.price), true);
+      cell(row, count(item.monthly_sales_volume), true);
+      cell(row, count(item.rating_count), true);
+    }
+  }
+  element('type').addEventListener('change', renderSamples);
+  renderSamples();
+  for (const item of data.voc_analysis.dimensions) {
+    const row = element('voc').insertRow();
+    cell(row, item.dimension);
+    cell(row, `${item.frequency} / ${item.percentage}`, true);
+    cell(row, item.product_solution);
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+{
+  "RequestLeft": 23920,
+  "RequestConsumed": 5,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "CustomerSay": "Customers find the shower caddy easy to install without drilling and appreciate its appearance, particularly noting the shiny silver finish. The functionality is positive, with customers saying it works well. However, the stability and sturdiness receive mixed feedback - while some report it stays in place for weeks, others say it falls off within minutes. Moreover, the suction cups are inadequate and don’t work as advertised, and customers find the product not worth the money.",
+    "Details": [
+      {
+        "Keyword": "appearance",
+        "Content": "Customers like the appearance of the shower caddy, noting its shiny silver finish, and one customer mentions how it makes their shower look cleaner.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 70,
+        "Positive": 50,
+        "Negative": 20,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "quality",
+        "Content": "Customers have mixed opinions about the shower caddy, with some finding it fantastic and wonderful, while others report horrible quality.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 194,
+        "Positive": 107,
+        "Negative": 87,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "suction",
+        "Content": "Customers report significant issues with the shower caddy’s suction, noting that the cups are inadequate, don’t work as advertised, and can’t hold up the weight of items.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/SSyR-F47A2raVdl.png",
+        "Mention": 73,
+        "Positive": 18,
+        "Negative": 55,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "functionality",
+        "Content": "Customers find that the shower caddy works well, with one customer specifically noting its effectiveness in the corner of the shower.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 99,
+        "Positive": 70,
+        "Negative": 29,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "sturdiness",
+        "Content": "Customers have mixed experiences with the shower caddy’s stability, with some finding it sturdy with a strong hold, while others report that it falls down within minutes.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 119,
+        "Positive": 48,
+        "Negative": 71,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "stability",
+        "Content": "Customers have mixed experiences with the shower caddy’s stability, with some reporting it sticks very well and stays in place for weeks, while others find it doesn’t adhere properly and falls off within minutes.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/3QtWxPDJwNfJe8s.png",
+        "Mention": 165,
+        "Positive": 51,
+        "Negative": 114,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "value for money",
+        "Content": "Customers find the shower caddy to be not worth the price.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/SSyR-F47A2raVdl.png",
+        "Mention": 110,
+        "Positive": 30,
+        "Negative": 80,
+        "UpdateTime": "2026-12-04"
+      },
+      {
+        "Keyword": "installation",
+        "Content": "Customers find the shower caddy easy to install and appreciate that it doesn’t require drilling holes in the walls.",
+        "Group": "Select to learn more",
+        "GroupLabel": "https://m.media-amazon.com/images/S/sash/Drs0Q4ykCo009TA.png",
+        "Mention": 72,
+        "Positive": 56,
+        "Negative": 16,
+        "UpdateTime": "2026-12-04"
+      }
+    ]
+  }
+}

@@ -1,0 +1,975 @@
+{
+  "RequestLeft": 24785,
+  "RequestConsumed": 30,
+  "Code": 0,
+  "Message": "Success",
+  "Data": [
+    {
+      "ListingSalesVolumeOfDailyTrend": null,
+      "ListingSalesVolumeOfMonthTrend": null,
+      "AsinSalesVolumeOfMonthTrend": null,
+      "ListingSalesOfDailyTrend": null,
+      "ListingSalesOfMonthTrend": null,
+      "VariationASIN": [
+        "B0HLCHQTZ7",
+        "B0HLCMV5WJ",
+        "B0HLCCYH92",
+        "B0HLCCVMJ2",
+        "B0HLCCQRS2"
+      ],
+      "Attribute": [
+        [
+          "B0HLCHQTZ7",
+          "Color",
+          "Dark Gray",
+          "Size",
+          "12”W x 19”L"
+        ],
+        [
+          "B0HLCMV5WJ",
+          "Color",
+          "Dark Gray",
+          "Size",
+          "16”W x 30”L"
+        ],
+        [
+          "B0HLCCYH92",
+          "Color",
+          "Dark Gray",
+          "Size",
+          "14”W x 22”L"
+        ],
+        [
+          "B0HLCCVMJ2",
+          "Color",
+          "Dark Gray",
+          "Size",
+          "16”W x 24”L"
+        ],
+        [
+          "B0HLCCQRS2",
+          "Color",
+          "Dark Gray",
+          "Size",
+          "16”W x 40”L"
+        ]
+      ],
+      "PriceTrend": null,
+      "ListPriceTrend": null,
+      "OneStartRatings": 0,
+      "TwoStartRatings": 18,
+      "ThreeStartRatings": 0,
+      "FourStartRatings": 17,
+      "FiveStartRatings": 65,
+      "Feature": {},
+      "Property": "[\"Brand\",\"Lorvain\",\"Color\",\"Dark Gray\",\"Material\",\"Silicone\",\"Product Dimensions\",\"30“L x 16“W\",\"Recommended Uses For Product\",\"Cabinet, Sink\",\"Special Feature\",\"Foldable, Leak Proof, Moisture Proof, Oil Proof, Washable\",\"Pattern\",\"Polka Dot\",\"Product Care Instructions\",\"Wipe with Dry Cloth\",\"Number of Items\",\"1\",\"Number of Pieces\",\"1\"]",
+      "UpdateDate": "2026-12-09",
+      "Description": "Choose from 6 Sizes: Measure the depth and width of your cabinet before ordering to find the perfect fit. No exact match? We suggest going with a mat that‘s slightly smaller than your measurements — it will still cover most of the area and offer dependable protection.<br>Cabinet Protection: This under the sink mat acts as a protective layer between your cabinet shelves and spills, keeping your cabinets safe from moisture and mold. With its raised edges, it can hold plenty of liquid — just press the edge to drain it quickly.<br>High Quality Silicone: Made from high-quality silicone, this silicone under sink mat features a waterproof, oil-resistant surface that prevents water droplets and grease from soaking through, keeping your cabinet dry and fresh. Simply wipe it down or rinse it off to keep it clean.<br>Highly Flexible: This under kitchen sink mat springs right back to its original shape whenever you need it, even after being folded, rolled, or twisted — so it‘s just as convenient to store as it is to use.<br>Multi Purpose：More than just an under sink mat, it also serves as a pet feeding mat, dish drying mat, coffee machine mat, or a general purpose protector. Ideal for any surface where you want to keep items clean, dry, and free from moisture and dirt.<br>",
+      "RankTrend": null,
+      "BsrRankTrend": [],
+      "DealTrend": [],
+      "OffSale": 0,
+      "RatingTrend": null,
+      "StarTrend": null,
+      "ProductInfo": "[\"Brand Name\",\"Lorvain\",\"Manufacturer\",\"Lorvain\",\"Model Number\",\"Lorvain-LN100\",\"Manufacturer Part Number\",\"Lorvain-LN100\",\"Material Type\",\"Silicone\",\"Product Care Instructions\",\"Wipe with Dry Cloth\",\"Recommended Uses For Product\",\"Cabinet, Sink\",\"Item Dimensions L x W\",\"30”L x 16”W\",\"Number of Items\",\"1\",\"Number of Pieces\",\"1\",\"Size\",\"16”W x 30”L\",\"Number of Packs\",\"1\",\"Color\",\"Dark Gray\",\"Pattern\",\"Polka Dot\",\"Shape\",\"Rectangle\",\"Additional Features\",\"Foldable, Leak Proof, Moisture Proof, Oil Proof, Washable\",\"Item Highlight\",\"Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Bathroom, Boots, Pets Feeding\"]",
+      "ProductBadge": [],
+      "BrandPromotion": "",
+      "DealType": "",
+      "AsinSalesCount": 0,
+      "ListingDate": "2026-11-13",
+      "Title": "Lorvain Under Sink Silicone Mat 30“ x 16“, Waterproof Sink Mat, Dark Gray",
+      "SubTitle": "Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Bathroom, Boots, Pets Feeding",
+      "SaveLabel": "Save 5% on 2 select item(s)",
+      "Photo": [
+        "https://m.media-amazon.com/images/I/71i6n8tR-hL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71bdkxSse+L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71lbFreRoTL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71oaF9r4uqL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71ELVab0F7L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71KajkLiTLL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71h2BHMsZzL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71Dzueq7m2L._AC_SL1500_.jpg"
+      ],
+      "EBCPhoto": [
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/97428481-ca1c-4693-bad6-dc1d2d0562c3.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6bb8a7e4-eb47-474a-80df-d6b7f9b0d2ce.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/b07fe2aa-a2e1-4bf4-b07d-d47afdb3d77a.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/7c40b7d9-73df-421f-a099-dbc7aac0c1ba.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/49c3064e-2da9-4fc5-8d44-3606a803d4b4.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/699a4536-8061-4879-a2b2-d249812504ff.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/5cff48a2-1a08-4583-88ee-cae9c77a0787.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3e5f2470-87b7-4358-8c14-511d82c8b58a.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ca1646df-607c-4144-86a5-0ad6341e8c77.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4409f569-c6f6-40bd-8528-1e0b7670a713.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9491f0bd-50a8-496c-a60d-ff8b8f969a77.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0fb0736a-9fd5-4c03-8c0b-7b79ba9258ca.__CR0,0,1464,600_PT0_SX1464_V1___.png"
+      ],
+      "Asin": "B0HLCMV5WJ",
+      "ParentAsin": "B0HLCX956H",
+      "Price": 3699,
+      "ListPrice": 0,
+      "ProductType": "FURNITURE LINER",
+      "Coupon": 370,
+      "SalesPrice": 3329,
+      "Brand": "Lorvain",
+      "BuyboxSeller": "Lorvain",
+      "BuyboxSellerId": "A1PQOM1UY5XKOO",
+      "BuyboxSellerAddress": "HK",
+      "IsFBA": true,
+      "ShipCost": 0,
+      "ShipsFrom": "Amazon",
+      "FbaFee": 853,
+      "FbaDetetail": [
+        778,
+        "1-9:24",
+        "10-12:75"
+      ],
+      "PlatformFee": 499,
+      "Profit": 1977,
+      "ProfitRate": 59.39,
+      "OnlineDate": "2026-11-13",
+      "OnlineDays": 26,
+      "RatingsCount": 7,
+      "Category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "BsrCategory": [
+        [
+          "Under-Sink Organizers",
+          "3744231",
+          "84",
+          "20261209"
+        ]
+      ],
+      "Rank": 51352,
+      "Ratings": 4.3,
+      "SellerCount": 1,
+      "HasVideo": true,
+      "APlus": true,
+      "HasBrandStore": true,
+      "Size": [
+        "30.61,25.70,11.20"
+      ],
+      "Weight": 1034,
+      "ExtraSavings": [],
+      "StoreName": "Lorvain",
+      "VariationASINCount": 5,
+      "ListingSalesVolumeOfYear": 327,
+      "Season": "均衡",
+      "EnergyLabel": ""
+    },
+    {
+      "ListingSalesVolumeOfDailyTrend": null,
+      "ListingSalesVolumeOfMonthTrend": null,
+      "AsinSalesVolumeOfMonthTrend": null,
+      "ListingSalesOfDailyTrend": null,
+      "ListingSalesOfMonthTrend": null,
+      "VariationASIN": [
+        "B0HFWY46KM",
+        "B0HFWYP77M",
+        "B0HFWZWD71",
+        "B0HFX196SY",
+        "B0HFWMRQNH",
+        "B0HFWYGS94"
+      ],
+      "Attribute": [
+        [
+          "B0HFWY46KM",
+          "Size",
+          "22”W x22”D"
+        ],
+        [
+          "B0HFWYP77M",
+          "Size",
+          "25”W x22”D"
+        ],
+        [
+          "B0HFWZWD71",
+          "Size",
+          "22”W x 19”D"
+        ],
+        [
+          "B0HFX196SY",
+          "Size",
+          "19”W x 19”D"
+        ],
+        [
+          "B0HFWMRQNH",
+          "Size",
+          "25”W x 19”D"
+        ],
+        [
+          "B0HFWYGS94",
+          "Size",
+          "28”W x22”D"
+        ]
+      ],
+      "PriceTrend": null,
+      "ListPriceTrend": null,
+      "OneStartRatings": 0,
+      "TwoStartRatings": 0,
+      "ThreeStartRatings": 18,
+      "FourStartRatings": 29,
+      "FiveStartRatings": 53,
+      "Feature": {},
+      "Property": "[\"Brand\",\"Lanstics\",\"Color\",\"Gray\",\"Material\",\"Silicone\",\"Recommended Uses For Product\",\"Sink\",\"Special Feature\",\"Washable, Waterproof\",\"Theme\",\"No Theme\",\"Product Care Instructions\",\"Hand Wash\",\"Number of Items\",\"1\",\"Size\",\"22“W x 19“D\",\"Manufacturer\",\"Lanstics\"]",
+      "UpdateDate": "2026-12-09",
+      "Description": "Raised Edge Spill Containment: Our waterproof under sink mat comes with raised edges to trap drips, spills and condensation, acting as a reliable drip pan and under sink tray to shield your cabinet base from scratches.<br>Flexible Silicone Cabinet Liner: Made of premium flexible silicone, this under sink liner features tear-resistant construction for long term use. The soft silicone material can be trimmed easily around pipes or cabinet corners, making the under sink waterproof mat fit most under sink cabinet layouts for kitchen and bathroom.<br>Non-Slip Dual Surface Design: This under sink mat for kitchen waterproof adopts textured surface to add friction, keep cleaning bottles and supplies stable and prevent sliding or tipping. The non-slip bottom holds the silicone cabinet protector firmly on cabinet shelves without shifting during daily use.<br>Effortless To Clean & Maintain: The non-porous smooth surface of our under sink mat resists oil and stains. Simply wipe the silicone under sink mat clean with a damp cloth, convenient for daily upkeep of your cabinet space.<br>Multi-Purpose Household Mat: More than just an under sink mats for kitchen waterproof, this silicone mat works well as shelf liner, countertop protector, dish drying mat and pet feeding mat. It is a versatile cabinet mats under sink for kitchen, bathroom and multiple home storage scenarios.<br>",
+      "RankTrend": null,
+      "BsrRankTrend": [],
+      "DealTrend": [],
+      "OffSale": 0,
+      "RatingTrend": null,
+      "StarTrend": null,
+      "ProductInfo": "[\"Brand Name\",\"Lanstics\",\"Manufacturer\",\"Lanstics\",\"Included Components\",\"Under Sink Mat\",\"Model Number\",\"LT-QY320\",\"Additional Features\",\"Washable, Waterproof\",\"Item Highlight\",\"Raised Edge Sink Mat Shelf Liner Silicone Cabinet Protector Under Sink Tray for Kitchen Bathroom Home\",\"Number of Items\",\"1\",\"Size\",\"22”W x 19”D\",\"Color\",\"Gray\",\"Theme\",\"No Theme\",\"Shape\",\"rectangular\",\"Material Type\",\"Silicone\",\"Product Care Instructions\",\"Hand Wash\",\"Recommended Uses For Product\",\"Sink\"]",
+      "ProductBadge": [],
+      "BrandPromotion": "",
+      "DealType": "",
+      "AsinSalesCount": 0,
+      "ListingDate": "2026-10-13",
+      "Title": "22“ x 19“ Under Sink Mat for Kitchen Waterproof Silicone Mat, Dark Gray",
+      "SubTitle": "Raised Edge Sink Mat Shelf Liner Silicone Cabinet Protector Under Sink Tray for Kitchen Bathroom Home",
+      "SaveLabel": "",
+      "Photo": [
+        "https://m.media-amazon.com/images/I/71IudK3xEHL.jpg",
+        "https://m.media-amazon.com/images/I/71cES59ZDFL.jpg",
+        "https://m.media-amazon.com/images/I/71m6iq1nRbL.jpg",
+        "https://m.media-amazon.com/images/I/71v0CqdhYHL.jpg",
+        "https://m.media-amazon.com/images/I/71e-0liZoSL.jpg",
+        "https://m.media-amazon.com/images/I/71-b3vL83RL.jpg",
+        "https://m.media-amazon.com/images/I/71cPLepGLoL.jpg"
+      ],
+      "EBCPhoto": null,
+      "Asin": "B0HFWZWD71",
+      "ParentAsin": "B0HFX43V64",
+      "Price": 1599,
+      "ListPrice": 0,
+      "ProductType": "FURNITURE LINER",
+      "Coupon": 0,
+      "SalesPrice": 1599,
+      "Brand": "Lanstics",
+      "BuyboxSeller": "Lanstics",
+      "BuyboxSellerId": "A3A0IL13H5WRFU",
+      "BuyboxSellerAddress": "CN",
+      "IsFBA": true,
+      "ShipCost": 0,
+      "ShipsFrom": "Amazon",
+      "FbaFee": -1,
+      "FbaDetetail": [
+        0,
+        "1-9:0",
+        "10-12:0"
+      ],
+      "PlatformFee": 240,
+      "Profit": 1359,
+      "ProfitRate": 84.99,
+      "OnlineDate": "2026-11-18",
+      "OnlineDays": 21,
+      "RatingsCount": 7,
+      "Category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "BsrCategory": [
+        [
+          "Under-Sink Organizers",
+          "3744231",
+          "286",
+          "20261209"
+        ]
+      ],
+      "Rank": 197254,
+      "Ratings": 4.3,
+      "SellerCount": 1,
+      "HasVideo": false,
+      "APlus": false,
+      "HasBrandStore": true,
+      "Size": null,
+      "Weight": -1,
+      "ExtraSavings": [],
+      "StoreName": "Lanstics",
+      "VariationASINCount": 6,
+      "ListingSalesVolumeOfYear": 140,
+      "Season": "均衡",
+      "EnergyLabel": ""
+    },
+    {
+      "ListingSalesVolumeOfDailyTrend": null,
+      "ListingSalesVolumeOfMonthTrend": null,
+      "AsinSalesVolumeOfMonthTrend": null,
+      "ListingSalesOfDailyTrend": null,
+      "ListingSalesOfMonthTrend": null,
+      "VariationASIN": [
+        "B0H6HYSP9P",
+        "B0H5JTNCB6",
+        "B0H6P7CMQH",
+        "B0H6NRVVFK",
+        "B0H6J7P4NW"
+      ],
+      "Attribute": [
+        [
+          "B0H6HYSP9P",
+          "Size",
+          "16”W x 30\"L",
+          "Color",
+          "Clear"
+        ],
+        [
+          "B0H5JTNCB6",
+          "Size",
+          "16”W x 40\"L",
+          "Color",
+          "Dark Grey"
+        ],
+        [
+          "B0H6P7CMQH",
+          "Size",
+          "24”x24\"",
+          "Color",
+          "Light Grey"
+        ],
+        [
+          "B0H6NRVVFK",
+          "Size",
+          "36”x24\"",
+          "Color",
+          "Light Grey"
+        ],
+        [
+          "B0H6J7P4NW",
+          "Size",
+          "22”W x 32\"L",
+          "Color",
+          "Light Grey"
+        ]
+      ],
+      "PriceTrend": null,
+      "ListPriceTrend": null,
+      "OneStartRatings": 16,
+      "TwoStartRatings": 12,
+      "ThreeStartRatings": 12,
+      "FourStartRatings": 0,
+      "FiveStartRatings": 60,
+      "Feature": {},
+      "Property": "",
+      "UpdateDate": "2026-12-09",
+      "Description": "Premium silicone, durable and resistant to ageing: This under sink mat is made from thickened; it is odourless and BPA-free, ensuring safe and worry-free use in the home. The material is resistant to both high and low tesink protector mat under sink mat waterproof mat kitchen cupboard liner sink protector anti slip mat shelf liner drawer liner cupboard liners for kitchen cabinets sink mat protecto kitchen sink mat sink protectors for kitchen sink silicone sink protector mat sink linermperatures, withstands splashes of hot water solvents, with long-term use.<br>Highly effective waterproofing and leak prevention: Water leaks from pipes and spills of cleaning products frequently occur beneath the sink; This sink waterproof mat features a raised, fully enclosed rim design that securely traps standing water, effectively preventing water seepage and protecting the cupboard structure from moisture damage. This significantly reduces the cost of cupboard repairs and replacements, providing long-term protection for your kitchen cupboards.<br>Grease-repellent and easy to clean: The silicone surface of the sink protector mat is dense and smooth. Everyday grime can be easily removed by simply rinsing with clean water or wiping with a damp cloth. The anti slip mat is soft throughout; simply curl, lift or press the raised edges to drain away standing water, making cleaning quick and convenient.<br>Non-slip, stable design to prevent items from tipping over: The kitchen cupboard liner’s surface features a non-slip texture, allowing you to securely place various bottles and jars, disinfectant and cleaning tools—effectively preventing them from sliding, tipping over or spilling during use. This keeps the cupboard space beneath the sink neat and tidy, putting an end to clutter and mess.<br>Available in multiple sizes to suit various scenarios: This under sink mat comes in a range of sizes to fit most kitchen and bathroom cupboards; simply measure the width and depth of your cupboard before ordering. It can be used not only as a sink mat protector but also as a pet feeding mat, coffee machine mat, doormat, shoe mat or draining mat, meeting a wide range of household needs.<br>",
+      "RankTrend": null,
+      "BsrRankTrend": [],
+      "DealTrend": [],
+      "OffSale": 0,
+      "RatingTrend": null,
+      "StarTrend": null,
+      "ProductInfo": "[\"Product Dimensions\",\"36 x 24 x 1.18 inches\",\"Item Weight\",\"2.44 pounds\",\"Manufacturer\",\"Rolcoassuns\",\"Item model number\",\"Waterproof Under Sink Mat 01\",\"Date First Available\",\"June 26, 2026\"]",
+      "ProductBadge": [],
+      "BrandPromotion": "",
+      "DealType": "",
+      "AsinSalesCount": 0,
+      "ListingDate": "2026-06-26",
+      "Title": "Silicone Under Sink Mat, 36'x24' Sink Protector Mat, Light Grey",
+      "SubTitle": "Non-Slip Heat Resistant Kitchen Cupboard Liner, Storage Edge, Quick Cleaning, Kitchen Sink Organiser and Waterproof Mat",
+      "SaveLabel": " Prime Savings  Save 5% on 2 select item(s)",
+      "Photo": [
+        "https://m.media-amazon.com/images/I/71ZvpxwvmFL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71WbIps8mUL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71Kl00vGgVL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71H1AEotwrL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71Ax3+fVnJL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71gtUo9r-LL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81MqpfB2DoL._AC_SL1500_.jpg"
+      ],
+      "EBCPhoto": [
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/a3989cb0-6b92-4315-8683-0946f761130f.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/38d5cec9-b851-453d-b606-6b16525c0bc2.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/30035a35-b2f6-4f4f-bd6d-1f42584e0628.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/709f06a0-45d4-448e-8940-35e621851f88.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4f36d4fc-6833-4ddd-8101-ffa4f1ad0bee.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/bce1987d-cf86-4ecc-a0c7-b14980d34051.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/886a82fd-6dc7-437d-bb32-34767c9014ac.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/b3b6dc66-d16e-46db-b9c3-9a58d5feedc4.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/f3f30536-98c0-4206-a902-f5a2fa24ed53.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c3a5e495-4eaf-4172-9008-052998d2e0ce.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0065cb67-1c94-470d-9a79-502661182138.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/7c271032-a57f-4508-833b-866a964586db.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3c56ae38-714d-4551-8717-f2079d90ed17.__CR0,0,1464,600_PT0_SX1464_V1___.jpg"
+      ],
+      "Asin": "B0H6NRVVFK",
+      "ParentAsin": "B0HQNC49VT",
+      "Price": 2599,
+      "ListPrice": 0,
+      "ProductType": "HOME",
+      "Coupon": 130,
+      "SalesPrice": 2469,
+      "Brand": "Rolcoassuns",
+      "BuyboxSeller": "EBANKU Offical",
+      "BuyboxSellerId": "A26338Q40X3F7Y",
+      "BuyboxSellerAddress": "HK",
+      "IsFBA": true,
+      "ShipCost": 0,
+      "ShipsFrom": "Amazon",
+      "FbaFee": -1,
+      "FbaDetetail": [
+        0,
+        "1-9:0",
+        "10-12:0"
+      ],
+      "PlatformFee": 390,
+      "Profit": 2079,
+      "ProfitRate": 84.2,
+      "OnlineDate": "2026-08-26",
+      "OnlineDays": 105,
+      "RatingsCount": 10,
+      "Category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "BsrCategory": [
+        [
+          "Under-Sink Organizers",
+          "3744231",
+          "156",
+          "20261209"
+        ]
+      ],
+      "Rank": 95619,
+      "Ratings": 3.7,
+      "SellerCount": 1,
+      "HasVideo": false,
+      "APlus": true,
+      "HasBrandStore": true,
+      "Size": null,
+      "Weight": -1,
+      "ExtraSavings": [],
+      "StoreName": "Rolcoassuns",
+      "VariationASINCount": 5,
+      "ListingSalesVolumeOfYear": 489,
+      "Season": "均衡",
+      "EnergyLabel": ""
+    },
+    {
+      "ListingSalesVolumeOfDailyTrend": null,
+      "ListingSalesVolumeOfMonthTrend": null,
+      "AsinSalesVolumeOfMonthTrend": null,
+      "ListingSalesOfDailyTrend": null,
+      "ListingSalesOfMonthTrend": null,
+      "VariationASIN": [
+        "B0H4FK98LP",
+        "B0GWJ1YT5J"
+      ],
+      "Attribute": [
+        [
+          "B0H4FK98LP",
+          "Size",
+          "16”W x 40”L"
+        ],
+        [
+          "B0GWJ1YT5J",
+          "Size",
+          "16”W x 30”L"
+        ]
+      ],
+      "PriceTrend": null,
+      "ListPriceTrend": null,
+      "OneStartRatings": 0,
+      "TwoStartRatings": 0,
+      "ThreeStartRatings": 19,
+      "FourStartRatings": 12,
+      "FiveStartRatings": 69,
+      "Feature": {},
+      "Property": "[\"Brand\",\"Lanstics\",\"Color\",\"Gray\",\"Material\",\"Silicone\",\"Product Dimensions\",\"30“L x 16“W\",\"Recommended Uses For Product\",\"Cabinet, Sink\",\"Special Feature\",\"Slip Resistant, Washable, Waterproof\",\"Theme\",\"No Theme\",\"Pattern\",\"Solid\",\"Product Care Instructions\",\"Hand Wash\",\"Number of Items\",\"1\"]",
+      "UpdateDate": "2026-12-09",
+      "Description": "Superior Leak Protection: This under sink mat provides a waterproof barrier that protects your cabinet floor from plumbing leaks, spills, and condensation, preventing costly water damage and stains. Various sizes fits most standard kitchen and bathroom sink cabinets. The textured bottom ensures it stays firmly in place.<br>Maximize Under Sink Organization: This versatile under sink organizer helps you achieve a perfectly organized space. Its non-slip surface keeps bottles, cleaners, and supplies securely in place, preventing them from sliding around and creating clutter. No more worrying about knocked-over containers or chaotic cabinets!<br>Heavy-Duty Waterproof Design: Crafted from premium, flexible silicone, this under kitchen sink mat is highly resistant to tears and holds gallons of liquid, offering reliable, long-lasting defense.<br>Easy-Clean & Surface: This under sink mat 30 x 16 smooth, non-porous silicone of this kitchen cabinet tray prevents messes from seeping in; simply wipe clean to maintain hygiene without retaining odors.<br>Universal Fit & Stability: Our under sink waterproof mat features a non-slip bottom to stay securely in place on shelves, protecting surfaces from scratches and spills from various sized items.<br>",
+      "RankTrend": null,
+      "BsrRankTrend": [],
+      "DealTrend": [],
+      "OffSale": 0,
+      "RatingTrend": null,
+      "StarTrend": null,
+      "ProductInfo": "[\"Brand Name\",\"Lanstics\",\"Manufacturer\",\"Lanstics\",\"Included Components\",\"Under Sink Mat\",\"Model Number\",\"LT-QY376\",\"Material Type\",\"Silicone\",\"Product Care Instructions\",\"Hand Wash\",\"Recommended Uses For Product\",\"Cabinet, Sink\",\"Item Dimensions L x W\",\"30”L x 16”W\",\"Number of Items\",\"1\",\"Number of Pieces\",\"1\",\"Size\",\"16”W x 30”L\",\"Number of Packs\",\"1\",\"Color\",\"Gray\",\"Theme\",\"No Theme\",\"Pattern\",\"Solid\",\"Shape\",\"rectangular prism\",\"Additional Features\",\"Slip Resistant, Washable, Waterproof\",\"Item Highlight\",\"Waterproof Raised Edge Silicone Mat Sink Protector Silicone Organizers Tray for Kitchen Bathroom\"]",
+      "ProductBadge": [],
+      "BrandPromotion": "",
+      "DealType": "Ends in 04:10:41",
+      "AsinSalesCount": 100,
+      "ListingDate": "2026-06-10",
+      "Title": "30“ x 16“ Under Sink Mat for Kitchen Under Sink Organizer",
+      "SubTitle": "Waterproof Raised Edge Silicone Mat Sink Protector Silicone Organizers Tray for Kitchen Bathroom",
+      "SaveLabel": " Prime Savings  Save 5% on 2 select item(s)",
+      "Photo": [
+        "https://m.media-amazon.com/images/I/71SkPdrQqEL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71aL1FdthDL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71+YWLpOMGL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71P-e4M3SpL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71bdxNEmRfL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/710bn5+ml9L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/810YPFTwRoL._AC_SL1500_.jpg"
+      ],
+      "EBCPhoto": null,
+      "Asin": "B0GWJ1YT5J",
+      "ParentAsin": "B0HJZKTXK2",
+      "Price": 3699,
+      "ListPrice": 0,
+      "ProductType": "FURNITURE LINER",
+      "Coupon": 0,
+      "SalesPrice": 3699,
+      "Brand": "Lanstics",
+      "BuyboxSeller": "Lanstics",
+      "BuyboxSellerId": "A3A0IL13H5WRFU",
+      "BuyboxSellerAddress": "CN",
+      "IsFBA": true,
+      "ShipCost": 0,
+      "ShipsFrom": "Amazon",
+      "FbaFee": 689,
+      "FbaDetetail": [
+        644,
+        "1-9:15",
+        "10-12:45"
+      ],
+      "PlatformFee": 555,
+      "Profit": 2455,
+      "ProfitRate": 66.37,
+      "OnlineDate": "2026-06-10",
+      "OnlineDays": 182,
+      "RatingsCount": 17,
+      "Category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "BsrCategory": [
+        [
+          "Under-Sink Organizers",
+          "3744231",
+          "118",
+          "20261209"
+        ]
+      ],
+      "Rank": 72112,
+      "Ratings": 4.5,
+      "SellerCount": 2,
+      "HasVideo": false,
+      "APlus": false,
+      "HasBrandStore": true,
+      "Size": [
+        "28.32,22.61,8.31"
+      ],
+      "Weight": 880,
+      "ExtraSavings": [],
+      "StoreName": "Lanstics",
+      "VariationASINCount": 2,
+      "ListingSalesVolumeOfYear": 1077,
+      "Season": "均衡",
+      "EnergyLabel": ""
+    },
+    {
+      "ListingSalesVolumeOfDailyTrend": null,
+      "ListingSalesVolumeOfMonthTrend": null,
+      "AsinSalesVolumeOfMonthTrend": null,
+      "ListingSalesOfDailyTrend": null,
+      "ListingSalesOfMonthTrend": null,
+      "VariationASIN": [
+        "B0HLC97T41",
+        "B0HLCW4N8Z",
+        "B0HLCCHZSS",
+        "B0HLCF5JT6",
+        "B0HLCCMYDN",
+        "B0HLCP76GQ",
+        "B0HLCL8LYJ",
+        "B0HLCLM1DR",
+        "B0HLCXSXDM",
+        "B0HLCM17K7",
+        "B0HLCPQPB4",
+        "B0HLCL1B5V",
+        "B0HLCWCZC7",
+        "B0HLCN5BBL",
+        "B0HLCCTMGR",
+        "B0HLCCTMGN",
+        "B0HLCHH1XL",
+        "B0HLCFP5C1",
+        "B0HLCMMSBD",
+        "B0HLCQW9FW",
+        "B0HLCNH8GT",
+        "B0HLCM644K"
+      ],
+      "Attribute": [
+        [
+          "B0HLC97T41",
+          "Size",
+          "19\"W x 34\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCW4N8Z",
+          "Size",
+          "19\"W x 31\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCCHZSS",
+          "Size",
+          "19\"W x 28\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCF5JT6",
+          "Size",
+          "22\"W x 40\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCCMYDN",
+          "Size",
+          "22\"W x 37\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCP76GQ",
+          "Size",
+          "10\"W x 16\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCL8LYJ",
+          "Size",
+          "12\"W x 19\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCLM1DR",
+          "Size",
+          "14\"W x 22\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCXSXDM",
+          "Size",
+          "16\"W x 24\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCM17K7",
+          "Size",
+          "22\"W x 34\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCPQPB4",
+          "Size",
+          "16\"W x 30\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCL1B5V",
+          "Size",
+          "22\"W x 31\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCWCZC7",
+          "Size",
+          "16\"W x 36\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCN5BBL",
+          "Size",
+          "22\"W x 28\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCCTMGR",
+          "Size",
+          "16\"W x 40\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCCTMGN",
+          "Size",
+          "22\"W x 25\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCHH1XL",
+          "Size",
+          "19\"W x 19\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCFP5C1",
+          "Size",
+          "22\"W x 22\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCMMSBD",
+          "Size",
+          "19\"W x 22\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCQW9FW",
+          "Size",
+          "19\"W x 40\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCNH8GT",
+          "Size",
+          "19\"W x 25\"L",
+          "Color",
+          "Dark Gray"
+        ],
+        [
+          "B0HLCM644K",
+          "Size",
+          "19\"W x 37\"L",
+          "Color",
+          "Dark Gray"
+        ]
+      ],
+      "PriceTrend": null,
+      "ListPriceTrend": null,
+      "OneStartRatings": 0,
+      "TwoStartRatings": 0,
+      "ThreeStartRatings": 0,
+      "FourStartRatings": 6,
+      "FiveStartRatings": 94,
+      "Feature": {},
+      "Property": "[\"Brand\",\"Lorvain\",\"Color\",\"Dark Gray\",\"Material\",\"Silicone\",\"Product Dimensions\",\"34“L x 22“W\",\"Recommended Uses For Product\",\"Cabinet, Sink\",\"Special Feature\",\"Foldable, Leak Proof, Moisture Proof, Oil Proof, Washable\",\"Theme\",\"No Theme\",\"Pattern\",\"Solid\",\"Product Care Instructions\",\"Hand Wash\",\"Number of Items\",\"1\"]",
+      "UpdateDate": "2026-12-09",
+      "Description": "Choose from 22 Sizes: Measure the depth and width of your cabinet before ordering to find the perfect fit. No exact match? We suggest going with a mat that‘s slightly smaller than your measurements — it will still cover most of the area and offer dependable protection.<br>Cabinet Protection: This under the sink mat acts as a protective layer between your cabinet shelves and spills, keeping your cabinets safe from moisture and mold. With its raised edges, it can hold plenty of liquid — just press the edge to drain it quickly.<br>High Quality Silicone: Made from high-quality silicone, this silicone under sink mat features a waterproof, oil-resistant surface that prevents water droplets and grease from soaking through, keeping your cabinet dry and fresh. Simply wipe it down or rinse it off to keep it clean.<br>Highly Flexible: This under kitchen sink mat springs right back to its original shape whenever you need it, even after being folded, rolled, or twisted — so it‘s just as convenient to store as it is to use.<br>Multi Purpose: More than just an under sink mat, it also serves as a pet feeding mat, dish drying mat, coffee machine mat, or a general purpose protector. Ideal for any surface where you want to keep items clean, dry, and free from moisture and dirt.<br>",
+      "RankTrend": null,
+      "BsrRankTrend": [],
+      "DealTrend": [],
+      "OffSale": 0,
+      "RatingTrend": null,
+      "StarTrend": null,
+      "ProductInfo": "[\"Brand Name\",\"Lorvain\",\"Manufacturer\",\"Lorvain\",\"Included Components\",\"under sink mat\",\"Model Number\",\"Lorvain-LN087\",\"Material Type\",\"Silicone\",\"Product Care Instructions\",\"Hand Wash\",\"Recommended Uses For Product\",\"Cabinet, Sink\",\"Item Dimensions L x W\",\"34”L x 22”W\",\"Number of Items\",\"1\",\"Number of Pieces\",\"1\",\"Size\",\"22”W x 34”L\",\"Number of Packs\",\"1\",\"Color\",\"Dark Gray\",\"Theme\",\"No Theme\",\"Pattern\",\"Solid\",\"Shape\",\"Rectangle\",\"Additional Features\",\"Foldable, Leak Proof, Moisture Proof, Oil Proof, Washable\",\"Item Highlight\",\"Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Kitchen, Boots, Pets\"]",
+      "ProductBadge": [
+        "Amazon Choice"
+      ],
+      "BrandPromotion": "",
+      "DealType": "",
+      "AsinSalesCount": 0,
+      "ListingDate": "2026-11-04",
+      "Title": "Lorvain Under Sink Waterproof Mat 34“ x 22“, Silicone Sink Mat, Dark Gray",
+      "SubTitle": "Rubber Mat for Under Kitchen Sink, Raised Edge Design, Easy to Clean, Flexible & Durable, for Kitchen, Boots, Pets",
+      "SaveLabel": "Save 5% on 2 select item(s)",
+      "Photo": [
+        "https://m.media-amazon.com/images/I/71b1GNxg+UL.jpg",
+        "https://m.media-amazon.com/images/I/71F8BeZ2muL.jpg",
+        "https://m.media-amazon.com/images/I/71ZHgSuAvlL.jpg",
+        "https://m.media-amazon.com/images/I/71dWjQH6nQL.jpg",
+        "https://m.media-amazon.com/images/I/71KpoKtYmUL.jpg",
+        "https://m.media-amazon.com/images/I/61AOI8h3+bL.jpg",
+        "https://m.media-amazon.com/images/I/71viT31ihLL.jpg"
+      ],
+      "EBCPhoto": [
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3a410cb7-ee51-4061-8f67-e45508a433d6.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/b5762858-e6c5-460e-961d-db8b23f56dc7.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/b483b380-043c-43f5-94c3-5c839dcd3bb1.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/463e7782-5238-42ef-b1e6-6105a349bbf0.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d969ca38-65d1-41d3-bd7b-436943efa9c4.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9b4ae1dc-9df9-4f8e-a033-40153c040b3c.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/2f60b47e-f230-4899-a23e-ee61b860d282.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c7ab7ac4-5a4e-4749-8642-2210b1b1192a.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/656728b3-76bf-4ecc-8a0e-e29041116b92.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/e2e03155-c086-4978-94f6-9438b5ce9686.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/b92aab6a-4e50-4b7d-b1e8-605b0c3c7ab1.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+        "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d80d01be-0cb8-487c-9453-3785c6f58ec1.__CR0,0,1464,600_PT0_SX1464_V1___.png"
+      ],
+      "Asin": "B0HLCM17K7",
+      "ParentAsin": "B0HLC9FPH7",
+      "Price": 1599,
+      "ListPrice": 0,
+      "ProductType": "FURNITURE LINER",
+      "Coupon": 80,
+      "SalesPrice": 1519,
+      "Brand": "Lorvain",
+      "BuyboxSeller": "Lorvain",
+      "BuyboxSellerId": "A1PQOM1UY5XKOO",
+      "BuyboxSellerAddress": "HK",
+      "IsFBA": true,
+      "ShipCost": 0,
+      "ShipsFrom": "Amazon",
+      "FbaFee": 696,
+      "FbaDetetail": [
+        649,
+        "1-9:15",
+        "10-12:47"
+      ],
+      "PlatformFee": 240,
+      "Profit": 583,
+      "ProfitRate": 38.38,
+      "OnlineDate": "2026-11-23",
+      "OnlineDays": 16,
+      "RatingsCount": 23,
+      "Category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "BsrCategory": [
+        [
+          "Under-Sink Organizers",
+          "3744231",
+          "41",
+          "20261209"
+        ]
+      ],
+      "Rank": 19472,
+      "Ratings": 4.9,
+      "SellerCount": 1,
+      "HasVideo": true,
+      "APlus": true,
+      "HasBrandStore": true,
+      "Size": [
+        "36.20,22.10,6.91"
+      ],
+      "Weight": 789,
+      "ExtraSavings": [],
+      "StoreName": "Lorvain",
+      "VariationASINCount": 22,
+      "ListingSalesVolumeOfYear": 544,
+      "Season": "均衡",
+      "EnergyLabel": ""
+    },
+    {
+      "ListingSalesVolumeOfDailyTrend": null,
+      "ListingSalesVolumeOfMonthTrend": null,
+      "AsinSalesVolumeOfMonthTrend": null,
+      "ListingSalesOfDailyTrend": null,
+      "ListingSalesOfMonthTrend": null,
+      "VariationASIN": [
+        "B0H94STYJL",
+        "B0H94X67KK",
+        "B0H9525JNF"
+      ],
+      "Attribute": [
+        [
+          "B0H94STYJL",
+          "Size",
+          "32 x 22 inch"
+        ],
+        [
+          "B0H94X67KK",
+          "Size",
+          "36 x 24 inch"
+        ],
+        [
+          "B0H9525JNF",
+          "Size",
+          "24”W x 24”L"
+        ]
+      ],
+      "PriceTrend": null,
+      "ListPriceTrend": null,
+      "OneStartRatings": 17,
+      "TwoStartRatings": 0,
+      "ThreeStartRatings": 10,
+      "FourStartRatings": 31,
+      "FiveStartRatings": 42,
+      "Feature": {},
+      "Property": "[\"Brand\",\"Kalolary\",\"Color\",\"Gray\",\"Material\",\"Silicone\",\"Recommended Uses For Product\",\"Cabinet\",\"Special Feature\",\"Slip Resistant, Stain Resistant, Washable, Waterproof\",\"Theme\",\"No Theme\",\"Pattern\",\"Solid\",\"Product Care Instructions\",\"Hand Wash, Wipe Clean With A Damp Cloth\",\"Number of Items\",\"1\",\"Number of Pieces\",\"1\"]",
+      "UpdateDate": "2026-12-08",
+      "Description": "【Superior Cabinet Protection】Crafted from thicker, tougher silicone with a 0.6-inch raised edges, Kalolary under sink mat creates a waterproof seal to effectively contain leaks and spills, protecting your cabinets, shelves, or floors from water damage, stains and scratches.Spacious tray design with raised edges holds large liquid volumes,flexible edge enables quick drainage by simply pressing without lifting or carrying the mat.<br>【Premium Silicone Construction】Made from premium, odorless, tear-resistant silicone that is waterproof and safe for use, this under sink protectors silicone mat holds multiple gallons of liquid, providing superior protection against leaks and spills while being easy to clean and maintaining its shape for long-lasting surface protection in kitchens, cabinet, floor, and more.<br>【Maximize Under Sink Space】This versatile mat functions as both a drip tray and organizer, features a textured, anti-slip surface that securely holds bottles and cleaning supplies, preventing spills and messes. Ideal for busy kitchens needing neat storage and easy access, it transforms cluttered cabinets into an organized, efficient space.<br>【Easy to Clean】Crafted from easy-to-clean and non-porous silicone, this silicone kitchen cabinet protector tray can prevents stains and odors from seeping in, simply wipes clean in seconds with just a damp cloth. Its sturdy, wear-resistant design ensures it stays like new through daily use, saving you time and effort on maintenance.<br>【Various Sizes for Perfect Fit】Kalolary silicone under sink mats come in multiple sizes to suit most kitchen and bathroom cabinets. Measure your cabinet’s depth and width before purchasing for best fit. If unsure, selecting a slightly smaller mat ensures easy placement and effective protection.<br>【Multipurpose Utility】This waterproof raised edge silicone mat is not only can used as under sink organizer tray for kitchen but also has multiple uses. It can safeguard against scratches, serve as a washer countertop mat, pet feeding mat, pet litter mat, coffee mat, access door mat, heat insulation mat, BBQ mat, or general countertop protector.<br>",
+      "RankTrend": null,
+      "BsrRankTrend": [],
+      "DealTrend": [],
+      "OffSale": 0,
+      "RatingTrend": null,
+      "StarTrend": null,
+      "ProductInfo": "[\"Brand Name\",\"Kalolary\",\"Manufacturer\",\"Kalolary\",\"Included Components\",\"1pc 32 x 22 inch Under Sink Mat\",\"Item Weight\",\"300 g\",\"Model Number\",\"TM-K-0109\",\"Manufacturer Part Number\",\"Kalolary-TM143\",\"Additional Features\",\"Slip Resistant, Stain Resistant, Washable, Waterproof\",\"Item Highlight\",\"Waterproof Silicone Kitchen Cabinet Protector Raised Edge Under Sink Organizer Tray for Kitchen Bathroom, Easy to Clean\",\"Number of Items\",\"1\",\"Number of Pieces\",\"1\",\"Size\",\"32 x 22 inch\",\"Number of Packs\",\"1\",\"Color\",\"Gray\",\"Theme\",\"No Theme\",\"Pattern\",\"Solid\",\"Material Type\",\"Silicone\",\"Product Care Instructions\",\"Hand Wash, Wipe Clean With A Damp Cloth\",\"Recommended Uses For Product\",\"Cabinet\",\"EU Spare Part Availability Duration\",\"1 \\tyears\"]",
+      "ProductBadge": [],
+      "BrandPromotion": "",
+      "DealType": "",
+      "AsinSalesCount": 50,
+      "ListingDate": "2026-08-11",
+      "Title": "Kalolary Under Sink Mat 32'x22',Silicone Mat Cabinet Kitchen Liner",
+      "SubTitle": "Waterproof Silicone Kitchen Cabinet Protector Raised Edge Under Sink Organizer Tray for Kitchen Bathroom, Easy to Clean",
+      "SaveLabel": "Save 5% on 2 select item(s)",
+      "Photo": [
+        "https://m.media-amazon.com/images/I/71eTc-r0Z8L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71y-hkJxz1L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/7135+Y5NeKL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71FPpBboi8L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71hvFNrpokL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71pyaRL66fL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71G75x9xLgL._AC_SL1500_.jpg"
+      ],
+      "EBCPhoto": null,
+      "Asin": "B0H94STYJL",
+      "ParentAsin": "B0HJCNJHHD",
+      "Price": 3699,
+      "ListPrice": 3699,
+      "ProductType": "FURNITURE LINER",
+      "Coupon": 185,
+      "SalesPrice": 3514,
+      "Brand": "Kalolary",
+      "BuyboxSeller": "TMLE",
+      "BuyboxSellerId": "ADHD2EM0RZF8I",
+      "BuyboxSellerAddress": "CN",
+      "IsFBA": true,
+      "ShipCost": 0,
+      "ShipsFrom": "Amazon",
+      "FbaFee": 669,
+      "FbaDetetail": [
+        637,
+        "1-9:10",
+        "10-12:32"
+      ],
+      "PlatformFee": 585,
+      "Profit": 2260,
+      "ProfitRate": 64.31,
+      "OnlineDate": "2026-08-11",
+      "OnlineDays": 120,
+      "RatingsCount": 18,
+      "Category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "BsrCategory": [
+        [
+          "Under-Sink Organizers",
+          "3744231",
+          "124",
+          "20261208"
+        ]
+      ],
+      "Rank": 75586,
+      "Ratings": 3.8,
+      "SellerCount": 1,
+      "HasVideo": false,
+      "APlus": false,
+      "HasBrandStore": true,
+      "Size": [
+        "32.00,21.01,5.59"
+      ],
+      "Weight": 880,
+      "ExtraSavings": [],
+      "StoreName": "Kalolary",
+      "VariationASINCount": 3,
+      "ListingSalesVolumeOfYear": 678,
+      "Season": "均衡",
+      "EnergyLabel": ""
+    }
+  ]
+}

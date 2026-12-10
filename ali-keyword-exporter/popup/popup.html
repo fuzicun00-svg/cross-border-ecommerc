@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>速卖通选词表导出助手</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>速卖通选词导出</h1>
+        <span class="local-mark" title="数据保存在本机">本地</span>
+      </header>
+
+      <section class="session" aria-live="polite">
+        <div class="session-row">
+          <span class="status-dot"></span>
+          <strong id="pageStatus">正在检查当前页面</strong>
+        </div>
+        <p id="pageTitle" class="muted">速卖通选词专家</p>
+      </section>
+
+      <div class="actions">
+        <button id="collectButton" class="button secondary" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          采集当前页
+        </button>
+        <button id="batchButton" class="button primary" type="button">
+          <svg id="batchStartIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 8 6 6 6-6m-12 7 6 6 6-6"/></svg>
+          <svg id="batchStopIcon" viewBox="0 0 24 24" aria-hidden="true" hidden><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
+          <svg id="batchReloadIcon" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M20 11a8 8 0 1 0-2 6m2-12v6h-6"/></svg>
+          <span id="batchLabel">采集全部页</span>
+        </button>
+        <button id="exportButton" class="button secondary" type="button">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v9m0 0 3.5-3.5M10 11.5 6.5 8M3.5 13v3.5h13V13"/></svg>
+          下载 Excel
+        </button>
+      </div>
+
+      <div class="utility-row">
+        <button id="translateButton" class="text-button" type="button">翻译未翻译关键词</button>
+        <button id="clearButton" class="icon-button" type="button" title="清空本地记录" aria-label="清空本地记录">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5.5h12M8 5.5V3.5h4v2M6 5.5l.6 11h6.8L14 5.5M8.5 8v5.5M11.5 8v5.5"/></svg>
+        </button>
+      </div>
+
+      <section class="collection">
+        <div class="collection-heading">
+          <span>已收集</span>
+          <strong id="rowCount">0</strong>
+        </div>
+        <ul id="previewList" class="preview-list">
+          <li class="empty">还没有收集记录</li>
+        </ul>
+      </section>
+
+      <footer>
+        <p id="message" class="message" role="status" aria-atomic="true"></p>
+        <p class="privacy">数据保存在本机。在线翻译会把关键词发送至 Google 翻译，仅在你点击后启用。</p>
+      </footer>
+    </main>
+    <script src="xlsx.js"></script>
+    <script src="collection.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

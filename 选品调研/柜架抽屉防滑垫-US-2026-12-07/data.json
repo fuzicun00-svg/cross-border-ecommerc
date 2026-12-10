@@ -1,0 +1,2275 @@
+{
+  "as_of": "2026-12-07",
+  "marketplace": "Amazon US",
+  "category": {
+    "name": "Shelf Liners",
+    "node_id": "3744211"
+  },
+  "market": {
+    "coverage": "类目聚合 Top100，明细可恢复 32/100；抽样来自榜单两端，非随机。",
+    "rolling_top100": {
+      "monthly_sales_volume": 308383,
+      "monthly_sales_amount": 5322507.15,
+      "mean_listing_price": 16.35,
+      "ratings_above_1000_listing_count": 69,
+      "ratings_above_1000_sales_share": 0.8263,
+      "ratings_le_100_listing_count": 3,
+      "ratings_le_100_sales_share": 0.0073
+    },
+    "history": [
+      {
+        "month": "2024-12",
+        "units": 165658
+      },
+      {
+        "month": "2025-01",
+        "units": 233627
+      },
+      {
+        "month": "2025-02",
+        "units": 225937
+      },
+      {
+        "month": "2025-03",
+        "units": 255487
+      },
+      {
+        "month": "2025-04",
+        "units": 245573
+      },
+      {
+        "month": "2025-05",
+        "units": 271751
+      },
+      {
+        "month": "2025-06",
+        "units": 268896
+      },
+      {
+        "month": "2025-07",
+        "units": 303172
+      },
+      {
+        "month": "2025-08",
+        "units": 292853
+      },
+      {
+        "month": "2025-09",
+        "units": 279551
+      },
+      {
+        "month": "2025-10",
+        "units": 295073
+      },
+      {
+        "month": "2025-11",
+        "units": 283844
+      },
+      {
+        "month": "2025-12",
+        "units": 176717
+      },
+      {
+        "month": "2026-01",
+        "units": 267014
+      },
+      {
+        "month": "2026-02",
+        "units": 262399
+      },
+      {
+        "month": "2026-03",
+        "units": 314113
+      },
+      {
+        "month": "2026-04",
+        "units": 298336
+      },
+      {
+        "month": "2026-05",
+        "units": 302507
+      },
+      {
+        "month": "2026-06",
+        "units": 320097
+      },
+      {
+        "month": "2026-07",
+        "units": 387847
+      },
+      {
+        "month": "2026-08",
+        "units": 400039
+      },
+      {
+        "month": "2026-09",
+        "units": 379457
+      },
+      {
+        "month": "2026-10",
+        "units": 371590
+      },
+      {
+        "month": "2026-11",
+        "units": 349045
+      }
+    ],
+    "comparison": [
+      {
+        "month": 9,
+        "units_2025": 279551,
+        "units_2026": 379457,
+        "yoy_percent": 35.73802275792253
+      },
+      {
+        "month": 10,
+        "units_2025": 295073,
+        "units_2026": 371590,
+        "yoy_percent": 25.931549142076715
+      },
+      {
+        "month": 11,
+        "units_2025": 283844,
+        "units_2026": 349045,
+        "yoy_percent": 22.970716308958437
+      }
+    ],
+    "comparison_yoy_percent": 28.14595302329266,
+    "extended_pool": {
+      "listing_count": 1269,
+      "monthly_sales_volume": 2323900,
+      "new_6m_listing_count": 149,
+      "new_6m_monthly_sales_volume": 164168
+    },
+    "comparison_months": "09–11"
+  },
+  "dimensions_analysis": {
+    "attributes": [
+      "规格",
+      "形态",
+      "表面花色",
+      "价格",
+      "评分数"
+    ],
+    "sample_count": 32
+  },
+  "product_types": [
+    {
+      "form": "无背胶短卷",
+      "count": 12
+    },
+    {
+      "form": "无背胶长卷／宽卷",
+      "count": 4
+    },
+    {
+      "form": "无背胶多卷装",
+      "count": 1
+    },
+    {
+      "form": "可撕裁切卷（胶型未核）",
+      "count": 1
+    },
+    {
+      "form": "背胶贴纸／植绒",
+      "count": 5
+    },
+    {
+      "form": "水槽垫／冰箱片",
+      "count": 6
+    },
+    {
+      "form": "硬质线架板",
+      "count": 3
+    }
+  ],
+  "cross_analysis": {
+    "price_bands": [
+      "<$10",
+      "$10–14.99",
+      "$15–19.99",
+      "$20+",
+      "缺价"
+    ],
+    "price_by_form": [
+      {
+        "form": "无背胶短卷",
+        "counts": [
+          9,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "form": "无背胶长卷／宽卷",
+        "counts": [
+          1,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "form": "无背胶多卷装",
+        "counts": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "form": "可撕裁切卷（胶型未核）",
+        "counts": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "form": "背胶贴纸／植绒",
+        "counts": [
+          3,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "form": "水槽垫／冰箱片",
+        "counts": [
+          3,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "form": "硬质线架板",
+        "counts": [
+          0,
+          0,
+          1,
+          2,
+          0
+        ]
+      }
+    ]
+  },
+  "listing_sample": [
+    {
+      "asin": "B07W7MG36T",
+      "parent_asin": "B0HD7ZHR2W",
+      "brand": "GORILLA GRIP",
+      "title": "GORILLA GRIP powerGRIP Drawer Shelf and Cabinet Liner, 12“x10‘, Beige",
+      "subtitle": "Thick Strong Hold, Non-Adhesive, Protect Kitchen Cabinets and Cupboard, Bathroom Drawers, Easy Install Mat",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "素色",
+      "attribute_confidence": "高",
+      "price": 15.98,
+      "coupon": 0,
+      "monthly_sales_volume": 22179,
+      "monthly_sales_amount": 354420.42,
+      "rating_count": 31166,
+      "fba_fee": 5.49,
+      "online_date": "2019-09-11"
+    },
+    {
+      "asin": "B0CFYBBDWT",
+      "parent_asin": "B0CFY585XS",
+      "brand": "Beautysaid",
+      "title": "Beautysaid Shelf and Drawer Liner for Kitchen Cabinet Non Adhesive Non Slip",
+      "subtitle": "Shelf Paper Waterproof Washable Thickened for Dresser Pantry Shelve Bathroom Protector Liner (White, 12 in x 10 FT)",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 8.49,
+      "coupon": 0,
+      "monthly_sales_volume": 14070,
+      "monthly_sales_amount": 119454.3,
+      "rating_count": 2673,
+      "fba_fee": 3.87,
+      "online_date": "2023-10-20"
+    },
+    {
+      "asin": "B00FGPV814",
+      "parent_asin": "B072QFVHQW",
+      "brand": "Con-Tact",
+      "title": "Con-Tact Brand Zip-N-Fit Solid Grip Liner, 18“ x 4‘, Taupe (04F-CZ6U59-06AZ)",
+      "subtitle": null,
+      "form": "可撕裁切卷（胶型未核）",
+      "size": "18 in × 4 ft",
+      "finish": null,
+      "attribute_confidence": "中",
+      "price": 12.99,
+      "coupon": 0,
+      "monthly_sales_volume": 12246,
+      "monthly_sales_amount": 159075.54,
+      "rating_count": 1147,
+      "fba_fee": 11.15,
+      "online_date": "2013-11-13"
+    },
+    {
+      "asin": "B0CSD3CG2V",
+      "parent_asin": "B0CYXCZYPD",
+      "brand": "Shinlendid",
+      "title": "Shinlendid Shelf and Drawer Liner for Kitchen Cabinet Non-Adhesive Non Slip",
+      "subtitle": "Thickened Shelf Paper Waterproof Shelves Protector Pantry Liner Cover for Dresser Cupboard Bathroom Gray 12IN x 10FT",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "素色",
+      "attribute_confidence": "高",
+      "price": 7.99,
+      "coupon": 0,
+      "monthly_sales_volume": 9663,
+      "monthly_sales_amount": 77207.37,
+      "rating_count": 2720,
+      "fba_fee": 3.76,
+      "online_date": "2024-03-25"
+    },
+    {
+      "asin": "B0BXSMJK86",
+      "parent_asin": "B0DPHQHQHL",
+      "brand": "BAGAIL BASICS",
+      "title": "BAGAIL Drawer and Shelf Liner, Non Slip Cabinet Liner, 12“ x 10 ft, Black",
+      "subtitle": "1 Roll, Thick Strong Grip, Non Adhesive Heavy-Duty Protection, Easy to Cut Mat for Kitchen Shelves, Pantry, 10 sq ft Coverage",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "素色",
+      "attribute_confidence": "高",
+      "price": 5.98,
+      "coupon": 0,
+      "monthly_sales_volume": 9139,
+      "monthly_sales_amount": 54651.22,
+      "rating_count": 3257,
+      "fba_fee": 4.23,
+      "online_date": "2023-04-12"
+    },
+    {
+      "asin": "B0FN33HTFF",
+      "parent_asin": "B0FXKZJDLB",
+      "brand": "Songrey",
+      "title": "Songrey Non-Slip Shelf Cabinet and Drawer Liner, 12IN x 20FT, Dark Gray",
+      "subtitle": "No Adhesive Residue, Strong Grip, Thick PVC Mat, for Kitchen Shelves, Bathroom Drawers, Home Essentials, Snip to Fit",
+      "form": "无背胶长卷／宽卷",
+      "size": "12 in × 20 ft",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 18.99,
+      "coupon": 0,
+      "monthly_sales_volume": 7204,
+      "monthly_sales_amount": 136803.96,
+      "rating_count": 1016,
+      "fba_fee": 6.14,
+      "online_date": "2025-10-24"
+    },
+    {
+      "asin": "B0GY4SWWL5",
+      "parent_asin": "B0GY4VCTVW",
+      "brand": "SpaceAid",
+      "title": "SpaceAid Wire Shelf Covers for Pantry Rack, 24“W x 16“D, White 4pcs",
+      "subtitle": "PVC Wire Rack Cover for Pantry and Closet Shelving, Durable Shelves Liner for Kitchen, 0.31-inch Thick Waterproof",
+      "form": "硬质线架板",
+      "size": "24 × 16 in，4 片",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 58.72,
+      "coupon": 5.87,
+      "monthly_sales_volume": 7204,
+      "monthly_sales_amount": 380731.4,
+      "rating_count": 318,
+      "fba_fee": 13.18,
+      "online_date": "2026-06-30"
+    },
+    {
+      "asin": "B0F8B85XZP",
+      "parent_asin": "B0F8B8GZML",
+      "brand": "Gashell",
+      "title": "GASHELL Wire Shelf Covers, Bamboo Wire Rack Covers for Pantry, Closet",
+      "subtitle": "4pcs, 24''W x 12''D, No tools required, Waterproof, Easy to install and clean, Sturdy and durable",
+      "form": "硬质线架板",
+      "size": "24 × 12 in，4 片",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 84.99,
+      "coupon": 0,
+      "monthly_sales_volume": 6930,
+      "monthly_sales_amount": 588980.7,
+      "rating_count": 1770,
+      "fba_fee": 16.66,
+      "online_date": "2025-06-18"
+    },
+    {
+      "asin": "B0B3LNS4M9",
+      "parent_asin": "B0D2X1PFN5",
+      "brand": "Cooyes",
+      "title": "Cooyes Shelf Liner Non-Adhesive EVA Cabinet & Drawer Liner 11.8“ x 120“",
+      "subtitle": "Premium Waterproof Shelf Paper with Modern Pattern Durable Floral Cabinet Mat for Kitchen Easy to Cut",
+      "form": "无背胶短卷",
+      "size": "11.8 × 120 in",
+      "finish": "装饰纹样",
+      "attribute_confidence": "高",
+      "price": 9.99,
+      "coupon": 0,
+      "monthly_sales_volume": 6557,
+      "monthly_sales_amount": 65504.43,
+      "rating_count": 4742,
+      "fba_fee": 3.73,
+      "online_date": "2022-07-16"
+    },
+    {
+      "asin": "B0CGLM3CZJ",
+      "parent_asin": "B0CGJ469J2",
+      "brand": "ALIUNI",
+      "title": "ALIUNI Drawer and Shelf Liner for Kitchen Cabinets, White, 12IN X 10FT",
+      "subtitle": "Non-Adhesive, Easy to Cut, Non-Slip, Waterproof, Surface Protection, Decorative, Cupboard, Bathroom, Closets",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "素色",
+      "attribute_confidence": "高",
+      "price": 7.99,
+      "coupon": 0,
+      "monthly_sales_volume": 6523,
+      "monthly_sales_amount": 52118.77,
+      "rating_count": 2820,
+      "fba_fee": 3.74,
+      "online_date": "2023-10-16"
+    },
+    {
+      "asin": "B0D6YZ91J2",
+      "parent_asin": "B0D12QYVNG",
+      "brand": "MECHEER",
+      "title": "Waterproof Under Sink Mat, 28“ x 19“ Silicone Under Sink Mats Gray",
+      "subtitle": "For Kitchen, Under Kitchen Sink Mats and Protector Mat, Sink Cabinet Protector Mats for Bathroom",
+      "form": "水槽垫／冰箱片",
+      "size": "28 × 19 in",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 14.99,
+      "coupon": 0,
+      "monthly_sales_volume": 6515,
+      "monthly_sales_amount": 97659.85,
+      "rating_count": 3240,
+      "fba_fee": 5.88,
+      "online_date": "2024-07-11"
+    },
+    {
+      "asin": "B08BZ6NKZB",
+      "parent_asin": "B08BZ7HBQV",
+      "brand": "Glomen",
+      "title": "Glomen Shelf Liner, Non-Slip Cabinet Drawer Liner, 12 Inches x 20 FT",
+      "subtitle": "Washable Oil-Proof Cabinet Liner for Kitchen Cabinet, Shelves, Refrigerator, Storage, Desks, Non Adhesive Drawers Shelf Liner",
+      "form": "无背胶长卷／宽卷",
+      "size": "12 in × 20 ft",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 13.39,
+      "coupon": 0,
+      "monthly_sales_volume": 6299,
+      "monthly_sales_amount": 84343.61,
+      "rating_count": 8102,
+      "fba_fee": 6.02,
+      "online_date": "2020-07-17"
+    },
+    {
+      "asin": "B07NSS6TSC",
+      "parent_asin": "B0CTY1CN6B",
+      "brand": "BRIAN & DANY",
+      "title": "BRIAN & DANY Wire Shelf Liner 14“ X 36“, Heavy Duty Shelf Liners for Wire Shelving, Waterproof Protector Mats, Set of 5, Transparent",
+      "subtitle": null,
+      "form": "硬质线架板",
+      "size": "14 × 36 in，5 片",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 18.99,
+      "coupon": 0,
+      "monthly_sales_volume": 5773,
+      "monthly_sales_amount": 109629.27,
+      "rating_count": 3858,
+      "fba_fee": 6.46,
+      "online_date": "2019-07-30"
+    },
+    {
+      "asin": "B0C7QHZ8TM",
+      "parent_asin": "B0CBV4PC1K",
+      "brand": "Kimhan",
+      "title": "2-Layer Drawer and Shelf Liner for Kitchen Cabinet: 12 in X 20 Ft Non Slip Waterproof Shelf Paper Non Adhesive Refrigerator Liners White Marble Easy Liners for Bathroom with Knife Tape Measure",
+      "subtitle": null,
+      "form": "无背胶长卷／宽卷",
+      "size": "12 in × 20 ft",
+      "finish": "装饰纹样",
+      "attribute_confidence": "高",
+      "price": 12.49,
+      "coupon": 0,
+      "monthly_sales_volume": 5446,
+      "monthly_sales_amount": 68020.54,
+      "rating_count": 2889,
+      "fba_fee": 5.88,
+      "online_date": "2023-07-18"
+    },
+    {
+      "asin": "B0B9MSXCW7",
+      "parent_asin": "B09JBL1N9N",
+      "brand": "Iwtmm",
+      "title": "Shelf Liner, Drawer Liner, 12 x 120 Inches Cabinet Liner for Kitchen Cabinets Non-Adhesive Shelf Liners, Waterproof Shelf Paper with Non-Slip, Durable Liners, Clear",
+      "subtitle": null,
+      "form": "无背胶短卷",
+      "size": "12 × 120 in",
+      "finish": "素色",
+      "attribute_confidence": "中",
+      "price": 9.99,
+      "coupon": 0,
+      "monthly_sales_volume": 1132,
+      "monthly_sales_amount": 11308.68,
+      "rating_count": 1534,
+      "fba_fee": 4.15,
+      "online_date": "2022-10-23"
+    },
+    {
+      "asin": "B0CFKL4PNH",
+      "parent_asin": "B0B1V68MHZ",
+      "brand": "AiBOB",
+      "title": "AiBOB Waterproof Under Sink Mat, Absorbent Cabinet Protector, 24“ x 36“",
+      "subtitle": "Quick Dry Shelf Liner, Kitchen & Bathroom, Rubber Non-slip Backing, Non-Adhesive, Durable, Easy Trim, Machine Washable",
+      "form": "水槽垫／冰箱片",
+      "size": "24 × 36 in",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 13.99,
+      "coupon": 0,
+      "monthly_sales_volume": 1049,
+      "monthly_sales_amount": 14675.51,
+      "rating_count": 1682,
+      "fba_fee": 6.62,
+      "online_date": "2023-09-13"
+    },
+    {
+      "asin": "B0GSVDQRHG",
+      "parent_asin": "B0HBWTYWPH",
+      "brand": "Tryougxa",
+      "title": "Tryougxa Bird Floral Shelf Liner for Cabinet Non Adhesive 12IN x 10FT",
+      "subtitle": "Shelf Liner for Cabinets Strong Non-Slip Cabinet Liner Kitchen for Shelves Vintage Green Flower Drawer Liner Waterproof",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "装饰纹样",
+      "attribute_confidence": "高",
+      "price": 9.99,
+      "coupon": 4,
+      "monthly_sales_volume": 1005,
+      "monthly_sales_amount": 6019.95,
+      "rating_count": 80,
+      "fba_fee": 3.73,
+      "online_date": "2026-05-03"
+    },
+    {
+      "asin": "B0FBWKTFP1",
+      "parent_asin": "B0FBWKFD2Z",
+      "brand": "Cooyes",
+      "title": "Cooyes Shelf Liner Non-Adhesive Cabinet Drawer Liner for Kitchen 11.8“x118“",
+      "subtitle": "Non-Slip Waterproof Shelf Paper with Modern Pattern – Durable EVA Cabinet Mat – Easy to Cut",
+      "form": "无背胶短卷",
+      "size": "11.8 × 118 in",
+      "finish": "装饰纹样",
+      "attribute_confidence": "高",
+      "price": 12.99,
+      "coupon": 0,
+      "monthly_sales_volume": 986,
+      "monthly_sales_amount": 12808.14,
+      "rating_count": 932,
+      "fba_fee": 3.73,
+      "online_date": "2025-06-24"
+    },
+    {
+      "asin": "B098JL4H52",
+      "parent_asin": "B09SXMQN8K",
+      "brand": "Snkxu",
+      "title": "Snkxu Kitchen Wallpaper Oil Proof Sticker Backsplash Aluminum foil Oil self-Adhesive Paper Silver Cabinet Liner Waterproof and Heat Resistant Peel and Stick backsplash, 15.7X118.1 Inches",
+      "subtitle": null,
+      "form": "背胶贴纸／植绒",
+      "size": "缺数",
+      "finish": null,
+      "attribute_confidence": "中",
+      "price": 9.7,
+      "coupon": 0,
+      "monthly_sales_volume": 972,
+      "monthly_sales_amount": 9428.4,
+      "rating_count": 1184,
+      "fba_fee": 3.44,
+      "online_date": "2021-08-02"
+    },
+    {
+      "asin": "B0BNN2MW58",
+      "parent_asin": "B0BWCR41SV",
+      "brand": "VEELIKE",
+      "title": "VEELIKE Dark Red Velvet Fabric Wallpaper Self Adhesive Soft Felt Drawer Liners 15.7‘‘x118‘‘ Red Flocking Contact Paper Peel and Stick Velvet Lining for Jewelry Box Cabinets Shelves Walls Arts & Crafts",
+      "subtitle": null,
+      "form": "背胶贴纸／植绒",
+      "size": "15.7 × 118 in",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 19.99,
+      "coupon": 0,
+      "monthly_sales_volume": 948,
+      "monthly_sales_amount": 18950.52,
+      "rating_count": 459,
+      "fba_fee": 5.51,
+      "online_date": "2023-02-23"
+    },
+    {
+      "asin": "B0F47RJRP9",
+      "parent_asin": "B0G52L24TW",
+      "brand": "Tatyanna",
+      "title": "Tatyanna Drawer Liner Dresser Cabinet Liner Non- Adhesive 12IN x 10FT",
+      "subtitle": "Kitchen Drawer Liner for Dresser Cabinet Floral Cabinet Shelf Liner for Shelves Strong Grip Drawer Paper Liner Waterproof",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "装饰纹样",
+      "attribute_confidence": "中",
+      "price": 7.64,
+      "coupon": 0,
+      "monthly_sales_volume": 899,
+      "monthly_sales_amount": 6868.36,
+      "rating_count": 395,
+      "fba_fee": 3.73,
+      "online_date": "2025-06-05"
+    },
+    {
+      "asin": "B0GG8YLJML",
+      "parent_asin": "B0H4LCTJLB",
+      "brand": "Tryougxa",
+      "title": "Tryougxa Beige Linen Shelf Liner Kitchen Cabinet Drawer Liner 12IN x 10FT",
+      "subtitle": "Non-Adhesive Drawer Liner for Dresser Beige Cabinet Liners for Shelves Non Slip Waterproof Shelf Paper Cupboard Shelf Liners",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "装饰纹样",
+      "attribute_confidence": "高",
+      "price": 8.99,
+      "coupon": 2,
+      "monthly_sales_volume": 875,
+      "monthly_sales_amount": 6116.25,
+      "rating_count": 127,
+      "fba_fee": 3.74,
+      "online_date": "2026-03-09"
+    },
+    {
+      "asin": "B0BL1J3X49",
+      "parent_asin": "B0H2F4JPLJ",
+      "brand": "Duck",
+      "title": "Duck EasyLiner Shelf Liner Non Adhesive, 12 in x 60 Total Ft, Smooth Top",
+      "subtitle": "12 in x 10 Ft (6 Rolls) Taupe Buds Shelf Paper & Drawer Liner Non Adhesive, Non Slip Shelf Liners for Cabinets, Cupboards",
+      "form": "无背胶多卷装",
+      "size": "12 in × 10 ft，6 卷",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 35.82,
+      "coupon": 0,
+      "monthly_sales_volume": 874,
+      "monthly_sales_amount": 31306.68,
+      "rating_count": 2165,
+      "fba_fee": 9.45,
+      "online_date": "2022-11-18"
+    },
+    {
+      "asin": "B08232JXB5",
+      "parent_asin": "B08235M2B5",
+      "brand": "BluApple",
+      "title": "Bluapple FreshMats Fridge Bin Liners, Green, 12x15, Set of 4 Mats",
+      "subtitle": "Crisper Life Extender Pads, BPA-Free Polyurethane Foam, Anti-Bruising, Boosts Air Circulation, Washable & Reusable",
+      "form": "水槽垫／冰箱片",
+      "size": "12 × 15 in，4 片",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 16.99,
+      "coupon": 0,
+      "monthly_sales_volume": 838,
+      "monthly_sales_amount": 14237.62,
+      "rating_count": 2468,
+      "fba_fee": 6.67,
+      "online_date": "2019-12-03"
+    },
+    {
+      "asin": "B085TJWV3K",
+      "parent_asin": "B0DYJVS6B1",
+      "brand": "Glotoch Express",
+      "title": "Glotoch Drawer Liner and Shelf Liner, 12“ W x 240“ L, Non-Adhesive, Gray",
+      "subtitle": "EVA Patterned Storage Refresh ; Non-Slip, Waterproof non-adhesive shelf liner for Cabinets, Drawers and Refrigerator",
+      "form": "无背胶长卷／宽卷",
+      "size": "12 × 240 in",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 9.99,
+      "coupon": 0,
+      "monthly_sales_volume": 800,
+      "monthly_sales_amount": 7992,
+      "rating_count": 7507,
+      "fba_fee": 5.29,
+      "online_date": "2020-06-16"
+    },
+    {
+      "asin": "B00A42R9VC",
+      "parent_asin": "B0BC83H1FL",
+      "brand": "Con-Tact",
+      "title": "Con-Tact Brand Creative Covering, Self-Adhesive Shelf Liner, Multi-Purpose Vinyl Roll, Easy to Use and Apply, 18‘‘ x 9‘, Fire Engine Red",
+      "subtitle": null,
+      "form": "背胶贴纸／植绒",
+      "size": "18 in × 9 ft",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 7.26,
+      "coupon": 0,
+      "monthly_sales_volume": 775,
+      "monthly_sales_amount": 5626.5,
+      "rating_count": 4630,
+      "fba_fee": 3.68,
+      "online_date": "2013-07-24"
+    },
+    {
+      "asin": "B0H7XCMMF3",
+      "parent_asin": "B0HMW8S7J7",
+      "brand": "Linda‘s Essentials",
+      "title": "Non-Slip Refrigerator Liners for Shelves, 6 Pack, 12 x 24 Inch - Absorbent, Washable Fridge Mats with Silicone Grip Dots, Cut to Fit Shelf Liner for Crisper Drawers, Glass Shelves, Cabinets & Pantry",
+      "subtitle": null,
+      "form": "水槽垫／冰箱片",
+      "size": "12 × 24 in，6 片",
+      "finish": null,
+      "attribute_confidence": "中",
+      "price": 9.99,
+      "coupon": 0,
+      "monthly_sales_volume": 753,
+      "monthly_sales_amount": 7522.47,
+      "rating_count": 1122,
+      "fba_fee": 4.4,
+      "online_date": "2026-07-21"
+    },
+    {
+      "asin": "B0DKWCB9C8",
+      "parent_asin": "B0DTHPFF2T",
+      "brand": "CHIHUT",
+      "title": "CHIHUT 12‘‘x100‘‘ Green Self Adhesive Velvet Flocking Liner Sheet Soft Felt Fabric Velvet Drawer Liner Roll Thick Removable Velvet Fabric Peel and Stick Contact Paper for Jewelry Box Lining DIY",
+      "subtitle": null,
+      "form": "背胶贴纸／植绒",
+      "size": "12 × 100 in",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 10.68,
+      "coupon": 0,
+      "monthly_sales_volume": 749,
+      "monthly_sales_amount": 7999.32,
+      "rating_count": 244,
+      "fba_fee": 3.48,
+      "online_date": "2025-02-21"
+    },
+    {
+      "asin": "B0DKRTD4X4",
+      "parent_asin": "B0DKRTD4X4",
+      "brand": "GLOW4U",
+      "title": "Dark Green Fern Botanical Shelf Liner Contact Paper Self Adhesive Vinyl Botanical Drawer Liner Wall Paper for Kitchen Cabinets Dresser Dollhouse Walls Arts Crafts Decal 17.5X117 Inches",
+      "subtitle": null,
+      "form": "背胶贴纸／植绒",
+      "size": "缺数",
+      "finish": null,
+      "attribute_confidence": "中",
+      "price": 9.99,
+      "coupon": 0,
+      "monthly_sales_volume": 747,
+      "monthly_sales_amount": 7462.53,
+      "rating_count": 397,
+      "fba_fee": 3.71,
+      "online_date": "2024-12-10"
+    },
+    {
+      "asin": "B0H4RPF9B1",
+      "parent_asin": "B0H4RC7S2C",
+      "brand": "N/A",
+      "title": "6 Pack Refrigerator Mats, 17.8 x 11.5 inch Waterproof Fridge Shelf Liners, Washable Oilproof Drawer Pads, Non Adhesive Non Slip Cuttable Placemats for Kitchen Cabinet Storage Organizing, Mix",
+      "subtitle": null,
+      "form": "水槽垫／冰箱片",
+      "size": "17.8 × 11.5 in，6 片",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 3.29,
+      "coupon": 0,
+      "monthly_sales_volume": 635,
+      "monthly_sales_amount": 2089.15,
+      "rating_count": 53,
+      "fba_fee": 3.19,
+      "online_date": "2026-07-06"
+    },
+    {
+      "asin": "B0HH93QSSH",
+      "parent_asin": "B0HMK4YQZ2",
+      "brand": "vuacepe",
+      "title": "Beige Drawer and Shelf Liner for Kitchen Cabinets Non-Adhesive 12IN×10FT",
+      "subtitle": "Drawer Liners Floral Shelf Liners Non-Slip Cabinet Liner Waterproof Kitchen Cabinet Liners for Shelves Dressers",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "装饰纹样",
+      "attribute_confidence": "高",
+      "price": null,
+      "coupon": 0,
+      "monthly_sales_volume": 618,
+      "monthly_sales_amount": 0,
+      "rating_count": 20,
+      "fba_fee": null,
+      "online_date": "2026-10-24"
+    },
+    {
+      "asin": "B0G489M6XQ",
+      "parent_asin": "B0H3MPM144",
+      "brand": "Generic",
+      "title": "6 Pack Refrigerator Mats Washable, Waterproof Fridge Shelf Liners for Glass Shelves, Oilproof White Drawer Pads, Cut-to-Fit Non-Adhesive Cabinet Placemats, 11.5 x 17.8 Inch Kitchen Storage Organizers",
+      "subtitle": null,
+      "form": "水槽垫／冰箱片",
+      "size": "6 片",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 4.18,
+      "coupon": 0,
+      "monthly_sales_volume": 227,
+      "monthly_sales_amount": 948.86,
+      "rating_count": 1186,
+      "fba_fee": 3.44,
+      "online_date": "2025-12-15"
+    }
+  ],
+  "competitors": [
+    {
+      "asin": "B07W7MG36T",
+      "parent_asin": "B0HD7ZHR2W",
+      "brand": "GORILLA GRIP",
+      "title": "GORILLA GRIP powerGRIP Drawer Shelf and Cabinet Liner, 12“x10‘, Beige",
+      "subtitle": "Thick Strong Hold, Non-Adhesive, Protect Kitchen Cabinets and Cupboard, Bathroom Drawers, Easy Install Mat",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "素色",
+      "attribute_confidence": "高",
+      "price": 15.98,
+      "coupon": 0,
+      "monthly_sales_volume": 22179,
+      "monthly_sales_amount": 354420.42,
+      "rating_count": 31166,
+      "fba_fee": 5.49,
+      "online_date": "2019-09-11",
+      "source": "category_products"
+    },
+    {
+      "asin": "B0CFYBBDWT",
+      "parent_asin": "B0CFY585XS",
+      "brand": "Beautysaid",
+      "title": "Beautysaid Shelf and Drawer Liner for Kitchen Cabinet Non Adhesive Non Slip",
+      "subtitle": "Shelf Paper Waterproof Washable Thickened for Dresser Pantry Shelve Bathroom Protector Liner (White, 12 in x 10 FT)",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 8.49,
+      "coupon": 0,
+      "monthly_sales_volume": 14070,
+      "monthly_sales_amount": 119454.3,
+      "rating_count": 2673,
+      "fba_fee": 3.87,
+      "online_date": "2023-10-20",
+      "source": "category_products"
+    },
+    {
+      "asin": "B0CSD3CG2V",
+      "parent_asin": "B0CYXCZYPD",
+      "brand": "Shinlendid",
+      "title": "Shinlendid Shelf and Drawer Liner for Kitchen Cabinet Non-Adhesive Non Slip",
+      "subtitle": "Thickened Shelf Paper Waterproof Shelves Protector Pantry Liner Cover for Dresser Cupboard Bathroom Gray 12IN x 10FT",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "素色",
+      "attribute_confidence": "高",
+      "price": 7.99,
+      "coupon": 0,
+      "monthly_sales_volume": 9663,
+      "monthly_sales_amount": 77207.37,
+      "rating_count": 2720,
+      "fba_fee": 3.76,
+      "online_date": "2024-03-25",
+      "source": "category_products"
+    },
+    {
+      "asin": "B0BXSMJK86",
+      "parent_asin": "B0DPHQHQHL",
+      "brand": "BAGAIL BASICS",
+      "title": "BAGAIL Drawer and Shelf Liner, Non Slip Cabinet Liner, 12“ x 10 ft, Black",
+      "subtitle": "1 Roll, Thick Strong Grip, Non Adhesive Heavy-Duty Protection, Easy to Cut Mat for Kitchen Shelves, Pantry, 10 sq ft Coverage",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "素色",
+      "attribute_confidence": "高",
+      "price": 5.98,
+      "coupon": 0,
+      "monthly_sales_volume": 9139,
+      "monthly_sales_amount": 54651.22,
+      "rating_count": 3257,
+      "fba_fee": 4.23,
+      "online_date": "2023-04-12",
+      "source": "category_products"
+    },
+    {
+      "asin": "B0FN33HTFF",
+      "parent_asin": "B0FXKZJDLB",
+      "brand": "Songrey",
+      "title": "Songrey Non-Slip Shelf Cabinet and Drawer Liner, 12IN x 20FT, Dark Gray",
+      "subtitle": "No Adhesive Residue, Strong Grip, Thick PVC Mat, for Kitchen Shelves, Bathroom Drawers, Home Essentials, Snip to Fit",
+      "form": "无背胶长卷／宽卷",
+      "size": "12 in × 20 ft",
+      "finish": null,
+      "attribute_confidence": "高",
+      "price": 18.99,
+      "coupon": 0,
+      "monthly_sales_volume": 7204,
+      "monthly_sales_amount": 136803.96,
+      "rating_count": 1016,
+      "fba_fee": 6.14,
+      "online_date": "2025-10-24",
+      "source": "category_products"
+    },
+    {
+      "asin": "B0B3LNS4M9",
+      "parent_asin": "B0D2X1PFN5",
+      "brand": "Cooyes",
+      "title": "Cooyes Shelf Liner Non-Adhesive EVA Cabinet & Drawer Liner 11.8“ x 120“",
+      "subtitle": "Premium Waterproof Shelf Paper with Modern Pattern Durable Floral Cabinet Mat for Kitchen Easy to Cut",
+      "form": "无背胶短卷",
+      "size": "11.8 × 120 in",
+      "finish": "装饰纹样",
+      "attribute_confidence": "高",
+      "price": 9.99,
+      "coupon": 0,
+      "monthly_sales_volume": 6557,
+      "monthly_sales_amount": 65504.43,
+      "rating_count": 4742,
+      "fba_fee": 3.73,
+      "online_date": "2022-07-16",
+      "source": "category_products"
+    },
+    {
+      "asin": "B0GSVDQRHG",
+      "parent_asin": "B0HBWTYWPH",
+      "brand": "Tryougxa",
+      "title": "Tryougxa Bird Floral Shelf Liner for Cabinet Non Adhesive 12IN x 10FT",
+      "subtitle": "Shelf Liner for Cabinets Strong Non-Slip Cabinet Liner Kitchen for Shelves Vintage Green Flower Drawer Liner Waterproof",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "装饰纹样",
+      "attribute_confidence": "高",
+      "price": 9.99,
+      "coupon": 4,
+      "monthly_sales_volume": 1005,
+      "monthly_sales_amount": 6019.95,
+      "rating_count": 80,
+      "fba_fee": 3.73,
+      "online_date": "2026-05-03",
+      "source": "category_products"
+    },
+    {
+      "asin": "B0GG8YLJML",
+      "parent_asin": "B0H4LCTJLB",
+      "brand": "Tryougxa",
+      "title": "Tryougxa Beige Linen Shelf Liner Kitchen Cabinet Drawer Liner 12IN x 10FT",
+      "subtitle": "Non-Adhesive Drawer Liner for Dresser Beige Cabinet Liners for Shelves Non Slip Waterproof Shelf Paper Cupboard Shelf Liners",
+      "form": "无背胶短卷",
+      "size": "12 in × 10 ft",
+      "finish": "装饰纹样",
+      "attribute_confidence": "高",
+      "price": 8.99,
+      "coupon": 2,
+      "monthly_sales_volume": 875,
+      "monthly_sales_amount": 6116.25,
+      "rating_count": 127,
+      "fba_fee": 3.74,
+      "online_date": "2026-03-09",
+      "source": "category_products"
+    },
+    {
+      "asin": "B0G3WWYVKP",
+      "brand": "Amiitay",
+      "price": 13.59,
+      "monthly_sales_volume": 3971,
+      "rating_count": 256,
+      "fba_fee": null,
+      "source": "keyword_search_results: drawer liner non adhesive"
+    },
+    {
+      "asin": "B0H5KP6CZS",
+      "brand": "Quttisay",
+      "price": 13.99,
+      "monthly_sales_volume": 525,
+      "rating_count": 31,
+      "fba_fee": 4.51,
+      "package_cm": [
+        31.5,
+        5.51,
+        5.41
+      ],
+      "weight_g": 299,
+      "online_date": "2026-06-24",
+      "source": "product_detail"
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "shelf liner",
+      "update": "2026-12-01",
+      "monthly_search_volume": 166921,
+      "cpc": 1.32,
+      "theoretical_acos": 91.15
+    },
+    {
+      "keyword": "drawer liner",
+      "update": "2026-12-01",
+      "monthly_search_volume": 149481,
+      "cpc": 1.43,
+      "theoretical_acos": 116.57
+    },
+    {
+      "keyword": "non slip shelf liner",
+      "update": "2026-12-01",
+      "monthly_search_volume": 6305,
+      "cpc": 1.27,
+      "theoretical_acos": null
+    }
+  ],
+  "organic_samples": [
+    {
+      "keyword": "non slip shelf liner",
+      "page": 1,
+      "position_type": "organic",
+      "entries": [
+        {
+          "asin": "B0CSPKSCP2",
+          "price": 17.99,
+          "title": "Waterproof Under Sink Mat 34' x 22', Silicone Mat, Dark Gray",
+          "sub_title": "Raised Edge Traps Spills & Leaks, Shelf Liner, Cabinet Protector, for Kitchen, Bathroom, Boots, Pets, Home Essentials",
+          "monthly_sales_volume": 31893,
+          "monthly_sales_volume_share_in_top100": "15.09%",
+          "brand": "Winisok",
+          "seller": "Winisok-US",
+          "rating": 4.8,
+          "rating_count": 8984,
+          "excluded_reason": "水槽垫"
+        },
+        {
+          "asin": "B0FNWLJWKG",
+          "price": 14.99,
+          "title": "19' x 12' Extra Thick Silicone Mat Waterproof with Raised Edge, Gray",
+          "sub_title": "BPA-Free Non-Slip Multi-Purpose Mat for Dog & Cat Feeding, Under Sink Storage & Protection",
+          "monthly_sales_volume": 26605,
+          "monthly_sales_volume_share_in_top100": "12.59%",
+          "brand": "ukeetap",
+          "seller": "Ukeetap",
+          "rating": 4.7,
+          "rating_count": 3548,
+          "excluded_reason": "宠物／水槽垫"
+        },
+        {
+          "asin": "B07W7MG36T",
+          "price": 15.98,
+          "title": "GORILLA GRIP powerGRIP Drawer Shelf and Cabinet Liner, 12'x10’, Beige",
+          "sub_title": "Thick Strong Hold, Non-Adhesive, Protect Kitchen Cabinets and Cupboard, Bathroom Drawers, Easy Install Mat",
+          "monthly_sales_volume": 22179,
+          "monthly_sales_volume_share_in_top100": "10.49%",
+          "brand": "GORILLA GRIP",
+          "seller": "GORILLA COMMERCE",
+          "rating": 4.6,
+          "rating_count": 31159,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0FCBWHPZX",
+          "price": 15.99,
+          "title": "Jin&Bao Under Sink Mat 34' x 22' Waterproof Silicone Cabinet Kitchen Liner",
+          "sub_title": "Silicone kitchen cabinet protector, bathroom shelf liner, raised edge traps leaks, anti-slip, easy to clean & dishwasher safe",
+          "monthly_sales_volume": 18909,
+          "monthly_sales_volume_share_in_top100": "8.95%",
+          "brand": "Jin&Bao",
+          "seller": "MDJ-US",
+          "rating": 4.7,
+          "rating_count": 3647,
+          "excluded_reason": "水槽垫"
+        },
+        {
+          "asin": "B0FJM7PZVF",
+          "price": 16.99,
+          "title": "Shelf and Drawer Liner for Kitchen Cabinet Non Adhesive Non Slip",
+          "sub_title": "Shelf Paper Waterproof Washable Thickened for Dresser Pantry Shelve Bathroom Protector Liner(Floral,12 in x 10 FT)",
+          "monthly_sales_volume": 13584,
+          "monthly_sales_volume_share_in_top100": "6.43%",
+          "brand": "Beautysaid",
+          "seller": "Beautysaid Direct Store",
+          "rating": 4.6,
+          "rating_count": 2667,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B071Z9V4C5",
+          "price": 50.99,
+          "title": "Con-Tact Brand Adhesive Zip-N-Fit Solid Grip Drawer 18' x 4’, Ribbed Clear, 6 Count",
+          "sub_title": "",
+          "monthly_sales_volume": 12246,
+          "monthly_sales_volume_share_in_top100": "5.79%",
+          "brand": "Con-Tact",
+          "seller": "Amazon",
+          "rating": 4.3,
+          "rating_count": 1140,
+          "excluded_reason": "背胶卷材"
+        },
+        {
+          "asin": "B0CSD3CG2V",
+          "price": 7.99,
+          "title": "Shinlendid Shelf and Drawer Liner for Kitchen Cabinet Non-Adhesive Non Slip ",
+          "sub_title": "Thickened Shelf Paper Waterproof Shelves Protector Pantry Liner Cover for Dresser Cupboard Bathroom Gray 12IN x 10FT",
+          "monthly_sales_volume": 9663,
+          "monthly_sales_volume_share_in_top100": "4.57%",
+          "brand": "Shinlendid",
+          "seller": "shinlendid",
+          "rating": 4.6,
+          "rating_count": 2720,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0BXSMJK86",
+          "price": 5.98,
+          "title": "BAGAIL Drawer and Shelf Liner, Non Slip Cabinet Liner, 12' x 10 ft, Black",
+          "sub_title": "1 Roll, Thick Strong Grip, Non Adhesive Heavy-Duty Protection, Easy to Cut Mat for Kitchen Shelves, Pantry, 10 sq ft Coverage",
+          "monthly_sales_volume": 8372,
+          "monthly_sales_volume_share_in_top100": "3.96%",
+          "brand": "BAGAIL BASICS",
+          "seller": "BAGAIL Basics",
+          "rating": 4.7,
+          "rating_count": 3257,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0D1QPJ6BK",
+          "price": 35.99,
+          "title": "FLATO Waterproof Under Sink Mat, 34” x 22”, White",
+          "sub_title": "Shelf Liner for Kitchen and Bathroom, Cabinet Protector, Organizers and Storage, Flexible Silicone Drip Tray",
+          "monthly_sales_volume": 7541,
+          "monthly_sales_volume_share_in_top100": "3.57%",
+          "brand": "FLATO",
+          "seller": "FLATO",
+          "rating": 4.6,
+          "rating_count": 2886,
+          "excluded_reason": "水槽垫"
+        },
+        {
+          "asin": "B0FN2TJJQP",
+          "price": 47.99,
+          "title": "Songrey Non-Slip Shelf Cabinet and Drawer Liner, 17.5IN x 20FT, Cream",
+          "sub_title": "No Adhesive Residue, Strong Grip, Thick PVC Mat, for Kitchen Shelves, Bathroom Drawers, Home Essentials, Snip to Fit",
+          "monthly_sales_volume": 7204,
+          "monthly_sales_volume_share_in_top100": "3.41%",
+          "brand": "Songrey",
+          "seller": "Songrey",
+          "rating": 4.6,
+          "rating_count": 1017,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0B3LNS4M9",
+          "price": 9.99,
+          "title": "Cooyes Shelf Liner Non-Adhesive EVA Cabinet & Drawer Liner 11.8“ x 120“ ",
+          "sub_title": "Premium Waterproof Shelf Paper with Modern Pattern Durable Floral Cabinet Mat for Kitchen Easy to Cut",
+          "monthly_sales_volume": 6557,
+          "monthly_sales_volume_share_in_top100": "3.10%",
+          "brand": "Cooyes",
+          "seller": "Cooyes-US",
+          "rating": 4.7,
+          "rating_count": 4736,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0CGLM3CZJ",
+          "price": 7.99,
+          "title": "ALIUNI Drawer and Shelf Liner for Kitchen Cabinets, White, 12IN X 10FT ",
+          "sub_title": "Non-Adhesive, Easy to Cut, Non-Slip, Waterproof, Surface Protection, Decorative, Cupboard, Bathroom, Closets",
+          "monthly_sales_volume": 6523,
+          "monthly_sales_volume_share_in_top100": "3.09%",
+          "brand": "ALIUNI",
+          "seller": "Cosyy Zone",
+          "rating": 4.6,
+          "rating_count": 2818,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B08BZ6NKZB",
+          "price": 13.39,
+          "title": "Shelf Liner, Non-Slip Cabinet Drawer Liner, 12 Inches x 20 FT",
+          "sub_title": "Washable Oil-Proof Cabinet Liner for Kitchen Cabinet, Shelves, Refrigerator, Storage, Desks, Non Adhesive Drawers Shelf Liner",
+          "monthly_sales_volume": 6299,
+          "monthly_sales_volume_share_in_top100": "2.98%",
+          "brand": "Glomen",
+          "seller": "Hi Time Store",
+          "rating": 4.6,
+          "rating_count": 8102,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B07NSS6TSC",
+          "price": 18.99,
+          "title": "BRIAN & DANY Wire Shelf Liner 14' X 36', Heavy Duty Shelf Liners for Wire Shelving, Waterproof Protector Mats, Set of 5, Transparent",
+          "sub_title": "",
+          "monthly_sales_volume": 5773,
+          "monthly_sales_volume_share_in_top100": "2.73%",
+          "brand": "BRIAN & DANY",
+          "seller": "BRIAN & DANY",
+          "rating": 4.5,
+          "rating_count": 3858,
+          "excluded_reason": "硬质线架板"
+        },
+        {
+          "asin": "B0CWP7CF12",
+          "price": 8.99,
+          "title": "Shelf Drawer Liners for Kitchen Cabinets 12 in X 10 Ft Drawer Liner",
+          "sub_title": "Non Adhesive Thickened Refrigerator Liner Silver Quatrefoil Strong Non-Slip Paper for Tool Box with Knife and Tape Measure",
+          "monthly_sales_volume": 5446,
+          "monthly_sales_volume_share_in_top100": "2.58%",
+          "brand": "Kimhan",
+          "seller": "Kitice",
+          "rating": 4.6,
+          "rating_count": 2890,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0823SZLCS",
+          "price": 13.99,
+          "title": "Anoak Shelf Liner Cabinet Liner Non-Slip Drawer Liner 12 In x 20 FT(240 In) ",
+          "sub_title": "Strong Grip Non Adhesive Washable Waterproof Durable Clear Shelf Liners for Kitchen, Drawer, Storage, Refrigerator",
+          "monthly_sales_volume": 4948,
+          "monthly_sales_volume_share_in_top100": "2.34%",
+          "brand": "Anoak",
+          "seller": "Anoak Direct",
+          "rating": 4.6,
+          "rating_count": 8734,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0CH823P36",
+          "price": 34.99,
+          "title": "wohomuke Shelf Liners 24 inch x 20 ft Shelf Liners for Kitchen cabinets nonstick Shelf Lining Drawer Mats EVA Protector for Cupboard (Black,24 inch x 20 ft)",
+          "sub_title": "",
+          "monthly_sales_volume": 4668,
+          "monthly_sales_volume_share_in_top100": "2.21%",
+          "brand": "wohomuke",
+          "seller": "Wohomuke Direct",
+          "rating": 4.6,
+          "rating_count": 3725,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B08TWDDKHB",
+          "price": 14.97,
+          "title": "FLPMIX Cabinet Shelf Liner White: EVA Non-Adhesive Drawer Paper 17.7“ Wide",
+          "sub_title": "Waterproof Kitchens Cabinet Liner for Shelves - Easy Cut Protector Bathroom Drawer Mat for Cupboard Pantry 17.7\"W x 96\"L",
+          "monthly_sales_volume": 4350,
+          "monthly_sales_volume_share_in_top100": "2.06%",
+          "brand": "FLPMIX",
+          "seller": "FLPMIX",
+          "rating": 4.5,
+          "rating_count": 3157,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0C85XKQ7R",
+          "price": 11.99,
+          "title": "Shelf Liners for Kitchen Cabinets 12in x 20FT, Non Adhesive Cabinet Liner Strong Non-Slip Thickened Gold Geometric Drawer Liner, Easy to Clean for Shelf, Cabinet with Knife and Tape Measure",
+          "sub_title": "",
+          "monthly_sales_volume": 4331,
+          "monthly_sales_volume_share_in_top100": "2.05%",
+          "brand": "Kimhan",
+          "seller": "Kitice",
+          "rating": 4.5,
+          "rating_count": 1942,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0CJM7W9WG",
+          "price": 8.99,
+          "title": "FEXIA Shelf Liner Non-Slip Drawer Liner Cabinet Liner 12 In x 20 FT(240 In)",
+          "sub_title": "Non-adhesive, Oil-proof & Waterproof Contact Paper Liner for Home Kitchen Cupboard, Fridge, Durable, Washable, Easy to cut",
+          "monthly_sales_volume": 4268,
+          "monthly_sales_volume_share_in_top100": "2.02%",
+          "brand": "FEXIA",
+          "seller": "Fexia",
+          "rating": 4.4,
+          "rating_count": 1775,
+          "excluded_reason": null
+        }
+      ]
+    },
+    {
+      "keyword": "drawer liner non adhesive",
+      "page": 1,
+      "position_type": "organic",
+      "entries": [
+        {
+          "asin": "B0CSPKSCP2",
+          "price": 17.99,
+          "title": "Waterproof Under Sink Mat 34' x 22', Silicone Mat, Dark Gray",
+          "sub_title": "Raised Edge Traps Spills & Leaks, Shelf Liner, Cabinet Protector, for Kitchen, Bathroom, Boots, Pets, Home Essentials",
+          "monthly_sales_volume": 31893,
+          "monthly_sales_volume_share_in_top100": "18.85%",
+          "brand": "Winisok",
+          "seller": "Winisok-US",
+          "rating": 4.8,
+          "rating_count": 8984,
+          "excluded_reason": "水槽垫"
+        },
+        {
+          "asin": "B07W7MG36T",
+          "price": 15.98,
+          "title": "GORILLA GRIP powerGRIP Drawer Shelf and Cabinet Liner, 12'x10’, Beige",
+          "sub_title": "Thick Strong Hold, Non-Adhesive, Protect Kitchen Cabinets and Cupboard, Bathroom Drawers, Easy Install Mat",
+          "monthly_sales_volume": 22179,
+          "monthly_sales_volume_share_in_top100": "13.11%",
+          "brand": "GORILLA GRIP",
+          "seller": "GORILLA COMMERCE",
+          "rating": 4.6,
+          "rating_count": 31159,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0FJM7PZVF",
+          "price": 16.99,
+          "title": "Shelf and Drawer Liner for Kitchen Cabinet Non Adhesive Non Slip",
+          "sub_title": "Shelf Paper Waterproof Washable Thickened for Dresser Pantry Shelve Bathroom Protector Liner(Floral,12 in x 10 FT)",
+          "monthly_sales_volume": 13584,
+          "monthly_sales_volume_share_in_top100": "8.03%",
+          "brand": "Beautysaid",
+          "seller": "Beautysaid Direct Store",
+          "rating": 4.6,
+          "rating_count": 2667,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B071Z9V4C5",
+          "price": 50.99,
+          "title": "Con-Tact Brand Adhesive Zip-N-Fit Solid Grip Drawer 18' x 4’, Ribbed Clear, 6 Count",
+          "sub_title": "",
+          "monthly_sales_volume": 12246,
+          "monthly_sales_volume_share_in_top100": "7.24%",
+          "brand": "Con-Tact",
+          "seller": "Amazon",
+          "rating": 4.3,
+          "rating_count": 1140,
+          "excluded_reason": "背胶卷材"
+        },
+        {
+          "asin": "B0CSD3CG2V",
+          "price": 7.99,
+          "title": "Shinlendid Shelf and Drawer Liner for Kitchen Cabinet Non-Adhesive Non Slip ",
+          "sub_title": "Thickened Shelf Paper Waterproof Shelves Protector Pantry Liner Cover for Dresser Cupboard Bathroom Gray 12IN x 10FT",
+          "monthly_sales_volume": 9663,
+          "monthly_sales_volume_share_in_top100": "5.71%",
+          "brand": "Shinlendid",
+          "seller": "shinlendid",
+          "rating": 4.6,
+          "rating_count": 2720,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0BXSMJK86",
+          "price": 5.98,
+          "title": "BAGAIL Drawer and Shelf Liner, Non Slip Cabinet Liner, 12' x 10 ft, Black",
+          "sub_title": "1 Roll, Thick Strong Grip, Non Adhesive Heavy-Duty Protection, Easy to Cut Mat for Kitchen Shelves, Pantry, 10 sq ft Coverage",
+          "monthly_sales_volume": 8372,
+          "monthly_sales_volume_share_in_top100": "4.95%",
+          "brand": "BAGAIL BASICS",
+          "seller": "BAGAIL Basics",
+          "rating": 4.7,
+          "rating_count": 3257,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0FN2TJJQP",
+          "price": 47.99,
+          "title": "Songrey Non-Slip Shelf Cabinet and Drawer Liner, 17.5IN x 20FT, Cream",
+          "sub_title": "No Adhesive Residue, Strong Grip, Thick PVC Mat, for Kitchen Shelves, Bathroom Drawers, Home Essentials, Snip to Fit",
+          "monthly_sales_volume": 7204,
+          "monthly_sales_volume_share_in_top100": "4.26%",
+          "brand": "Songrey",
+          "seller": "Songrey",
+          "rating": 4.6,
+          "rating_count": 1017,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0B3LNS4M9",
+          "price": 9.99,
+          "title": "Cooyes Shelf Liner Non-Adhesive EVA Cabinet & Drawer Liner 11.8“ x 120“ ",
+          "sub_title": "Premium Waterproof Shelf Paper with Modern Pattern Durable Floral Cabinet Mat for Kitchen Easy to Cut",
+          "monthly_sales_volume": 6557,
+          "monthly_sales_volume_share_in_top100": "3.88%",
+          "brand": "Cooyes",
+          "seller": "Cooyes-US",
+          "rating": 4.7,
+          "rating_count": 4736,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0CGLM3CZJ",
+          "price": 7.99,
+          "title": "ALIUNI Drawer and Shelf Liner for Kitchen Cabinets, White, 12IN X 10FT ",
+          "sub_title": "Non-Adhesive, Easy to Cut, Non-Slip, Waterproof, Surface Protection, Decorative, Cupboard, Bathroom, Closets",
+          "monthly_sales_volume": 6523,
+          "monthly_sales_volume_share_in_top100": "3.86%",
+          "brand": "ALIUNI",
+          "seller": "Cosyy Zone",
+          "rating": 4.6,
+          "rating_count": 2818,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B08BZ6NKZB",
+          "price": 13.39,
+          "title": "Shelf Liner, Non-Slip Cabinet Drawer Liner, 12 Inches x 20 FT",
+          "sub_title": "Washable Oil-Proof Cabinet Liner for Kitchen Cabinet, Shelves, Refrigerator, Storage, Desks, Non Adhesive Drawers Shelf Liner",
+          "monthly_sales_volume": 6299,
+          "monthly_sales_volume_share_in_top100": "3.72%",
+          "brand": "Glomen",
+          "seller": "Hi Time Store",
+          "rating": 4.6,
+          "rating_count": 8102,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0CWP7CF12",
+          "price": 8.99,
+          "title": "Shelf Drawer Liners for Kitchen Cabinets 12 in X 10 Ft Drawer Liner",
+          "sub_title": "Non Adhesive Thickened Refrigerator Liner Silver Quatrefoil Strong Non-Slip Paper for Tool Box with Knife and Tape Measure",
+          "monthly_sales_volume": 5446,
+          "monthly_sales_volume_share_in_top100": "3.22%",
+          "brand": "Kimhan",
+          "seller": "Kitice",
+          "rating": 4.6,
+          "rating_count": 2890,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0823SZLCS",
+          "price": 13.99,
+          "title": "Anoak Shelf Liner Cabinet Liner Non-Slip Drawer Liner 12 In x 20 FT(240 In) ",
+          "sub_title": "Strong Grip Non Adhesive Washable Waterproof Durable Clear Shelf Liners for Kitchen, Drawer, Storage, Refrigerator",
+          "monthly_sales_volume": 4948,
+          "monthly_sales_volume_share_in_top100": "2.92%",
+          "brand": "Anoak",
+          "seller": "Anoak Direct",
+          "rating": 4.6,
+          "rating_count": 8734,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0CH823P36",
+          "price": 34.99,
+          "title": "wohomuke Shelf Liners 24 inch x 20 ft Shelf Liners for Kitchen cabinets nonstick Shelf Lining Drawer Mats EVA Protector for Cupboard (Black,24 inch x 20 ft)",
+          "sub_title": "",
+          "monthly_sales_volume": 4668,
+          "monthly_sales_volume_share_in_top100": "2.76%",
+          "brand": "wohomuke",
+          "seller": "Wohomuke Direct",
+          "rating": 4.6,
+          "rating_count": 3725,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B09GX4PHQC",
+          "price": 15.99,
+          "title": "Mcrbeay Shelf Liner Non Adhesive, Washable Cabinet Liners for Shelves",
+          "sub_title": "Waterproof Durable Non-Slip Drawer Liners for Kitchen Cabinets, Cupboard, Pantry, Gray, 12 Inch x 20 ft",
+          "monthly_sales_volume": 4542,
+          "monthly_sales_volume_share_in_top100": "2.68%",
+          "brand": "Mcrbeay",
+          "seller": "KicHome",
+          "rating": 4.6,
+          "rating_count": 2306,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B08TWDDKHB",
+          "price": 14.97,
+          "title": "FLPMIX Cabinet Shelf Liner White: EVA Non-Adhesive Drawer Paper 17.7“ Wide",
+          "sub_title": "Waterproof Kitchens Cabinet Liner for Shelves - Easy Cut Protector Bathroom Drawer Mat for Cupboard Pantry 17.7\"W x 96\"L",
+          "monthly_sales_volume": 4350,
+          "monthly_sales_volume_share_in_top100": "2.57%",
+          "brand": "FLPMIX",
+          "seller": "FLPMIX",
+          "rating": 4.5,
+          "rating_count": 3157,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0C85XKQ7R",
+          "price": 11.99,
+          "title": "Shelf Liners for Kitchen Cabinets 12in x 20FT, Non Adhesive Cabinet Liner Strong Non-Slip Thickened Gold Geometric Drawer Liner, Easy to Clean for Shelf, Cabinet with Knife and Tape Measure",
+          "sub_title": "",
+          "monthly_sales_volume": 4331,
+          "monthly_sales_volume_share_in_top100": "2.56%",
+          "brand": "Kimhan",
+          "seller": "Kitice",
+          "rating": 4.5,
+          "rating_count": 1942,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0CJM7W9WG",
+          "price": 8.99,
+          "title": "FEXIA Shelf Liner Non-Slip Drawer Liner Cabinet Liner 12 In x 20 FT(240 In)",
+          "sub_title": "Non-adhesive, Oil-proof & Waterproof Contact Paper Liner for Home Kitchen Cupboard, Fridge, Durable, Washable, Easy to cut",
+          "monthly_sales_volume": 4268,
+          "monthly_sales_volume_share_in_top100": "2.52%",
+          "brand": "FEXIA",
+          "seller": "Fexia",
+          "rating": 4.4,
+          "rating_count": 1775,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0BY6JGSC5",
+          "price": 9.99,
+          "title": "Refrigerator Liners for Shelves (12 Pack) by Linda’s Essentials - Non-Adhesive Shelf or Drawer Liner, BPA-Free Fridge Mats for Kitchen & Cabinets, Easy to Clean, Ideal Household Essentials(MultiColor)",
+          "sub_title": "",
+          "monthly_sales_volume": 4139,
+          "monthly_sales_volume_share_in_top100": "2.45%",
+          "brand": "Linda‘s Essentials",
+          "seller": "BuzzBoost LLC",
+          "rating": 4.5,
+          "rating_count": 12342,
+          "excluded_reason": "冰箱预裁片"
+        },
+        {
+          "asin": "B07SQRF8SG",
+          "price": 14.99,
+          "title": "Shelf Liner, Non-Adhesive Roll Drawer Liners 12 Inches x 20 Feet, Non Slip Grip Durable Strong Clean, Shelving Liner for Kitchen cabinets,Storage, Desks, Kitchenware, Tableware, Light Gray",
+          "sub_title": "",
+          "monthly_sales_volume": 3989,
+          "monthly_sales_volume_share_in_top100": "2.36%",
+          "brand": "Iwtmm",
+          "seller": "Tonw’s",
+          "rating": 4.6,
+          "rating_count": 7734,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0G3WWYVKP",
+          "price": 13.59,
+          "title": "Amiitay Vintage Floral Drawer Liner, Non-Adhesive and Strong Non-Slip ",
+          "sub_title": "Floral Shelf Cabinet Drawer Liners for Kitchen, Waterproof Cupboard Liners,Easy to Clean,12IN x 10FT,Dark Green",
+          "monthly_sales_volume": 3971,
+          "monthly_sales_volume_share_in_top100": "2.35%",
+          "brand": "Amiitay",
+          "seller": "Amiitay",
+          "rating": 4.3,
+          "rating_count": 256,
+          "excluded_reason": null
+        }
+      ]
+    },
+    {
+      "keyword": "floral drawer liner",
+      "page": 1,
+      "position_type": "organic",
+      "entries": [
+        {
+          "asin": "B07W7MG36T",
+          "price": 15.98,
+          "title": "GORILLA GRIP powerGRIP Drawer Shelf and Cabinet Liner, 12'x10’, Beige",
+          "sub_title": "Thick Strong Hold, Non-Adhesive, Protect Kitchen Cabinets and Cupboard, Bathroom Drawers, Easy Install Mat",
+          "monthly_sales_volume": 22179,
+          "monthly_sales_volume_share_in_top100": "24.25%",
+          "brand": "GORILLA GRIP",
+          "seller": "GORILLA COMMERCE",
+          "rating": 4.6,
+          "rating_count": 31159,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0FJM7PZVF",
+          "price": 16.99,
+          "title": "Shelf and Drawer Liner for Kitchen Cabinet Non Adhesive Non Slip",
+          "sub_title": "Shelf Paper Waterproof Washable Thickened for Dresser Pantry Shelve Bathroom Protector Liner(Floral,12 in x 10 FT)",
+          "monthly_sales_volume": 13584,
+          "monthly_sales_volume_share_in_top100": "14.85%",
+          "brand": "Beautysaid",
+          "seller": "Beautysaid Direct Store",
+          "rating": 4.6,
+          "rating_count": 2667,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0BXSMJK86",
+          "price": 5.98,
+          "title": "BAGAIL Drawer and Shelf Liner, Non Slip Cabinet Liner, 12' x 10 ft, Black",
+          "sub_title": "1 Roll, Thick Strong Grip, Non Adhesive Heavy-Duty Protection, Easy to Cut Mat for Kitchen Shelves, Pantry, 10 sq ft Coverage",
+          "monthly_sales_volume": 8372,
+          "monthly_sales_volume_share_in_top100": "9.15%",
+          "brand": "BAGAIL BASICS",
+          "seller": "BAGAIL Basics",
+          "rating": 4.7,
+          "rating_count": 3257,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0B3LNS4M9",
+          "price": 9.99,
+          "title": "Cooyes Shelf Liner Non-Adhesive EVA Cabinet & Drawer Liner 11.8“ x 120“ ",
+          "sub_title": "Premium Waterproof Shelf Paper with Modern Pattern Durable Floral Cabinet Mat for Kitchen Easy to Cut",
+          "monthly_sales_volume": 6557,
+          "monthly_sales_volume_share_in_top100": "7.17%",
+          "brand": "Cooyes",
+          "seller": "Cooyes-US",
+          "rating": 4.7,
+          "rating_count": 4736,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0CWP7CF12",
+          "price": 8.99,
+          "title": "Shelf Drawer Liners for Kitchen Cabinets 12 in X 10 Ft Drawer Liner",
+          "sub_title": "Non Adhesive Thickened Refrigerator Liner Silver Quatrefoil Strong Non-Slip Paper for Tool Box with Knife and Tape Measure",
+          "monthly_sales_volume": 5446,
+          "monthly_sales_volume_share_in_top100": "5.95%",
+          "brand": "Kimhan",
+          "seller": "Kitice",
+          "rating": 4.6,
+          "rating_count": 2890,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0G3WWYVKP",
+          "price": 13.59,
+          "title": "Amiitay Vintage Floral Drawer Liner, Non-Adhesive and Strong Non-Slip ",
+          "sub_title": "Floral Shelf Cabinet Drawer Liners for Kitchen, Waterproof Cupboard Liners,Easy to Clean,12IN x 10FT,Dark Green",
+          "monthly_sales_volume": 3867,
+          "monthly_sales_volume_share_in_top100": "4.23%",
+          "brand": "Amiitay",
+          "seller": "Amiitay",
+          "rating": 4.3,
+          "rating_count": 256,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0D83PHXHS",
+          "price": 8.49,
+          "title": "Quttisay Shelf liner for Cabinets Non Adhesive Drawer Liner 12in x 10ft ",
+          "sub_title": "Cabinet Liner for Shelves,Cupboard Liner Non Slip Shelf Liners for Kitchen Cabinets,Drawer Liners for Bathroom,Shelf Paper",
+          "monthly_sales_volume": 3551,
+          "monthly_sales_volume_share_in_top100": "3.88%",
+          "brand": "Quttisay",
+          "seller": "QusayDirect",
+          "rating": 4.6,
+          "rating_count": 1006,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0CP6Q38BB",
+          "price": 9.99,
+          "title": "Cooyes Shelf Liner for Kitchen Cabinets, Non‑Adhesive Drawer Liner ",
+          "sub_title": "Premium Waterproof Durable EVA Material Easy-to-Cut Shelf Paper for Cupboard, Dresser, Modern Pattern, 17.5''W x 78.7''L",
+          "monthly_sales_volume": 3514,
+          "monthly_sales_volume_share_in_top100": "3.84%",
+          "brand": "Cooyes",
+          "seller": "Cooyes-US",
+          "rating": 4.6,
+          "rating_count": 2495,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0DD71Y3JY",
+          "price": 9.99,
+          "title": "Froluya Dark Blue Peel and Stick Wallpaper Vintage Floral 17.7in×118.1in ",
+          "sub_title": "Navy Blue and Gold Floral Self Adhesive Wall Paper Dark Birds Removable Decorative Contact Paper for Bathroom Cabinets Vinyl",
+          "monthly_sales_volume": 3257,
+          "monthly_sales_volume_share_in_top100": "3.56%",
+          "brand": "Froluya",
+          "seller": "Froluya",
+          "rating": 4.2,
+          "rating_count": 1466,
+          "excluded_reason": "背胶贴纸"
+        },
+        {
+          "asin": "B0CX1DCVPN",
+          "price": 39.99,
+          "title": "Laatse Vintage Floral Peel and Stick Wallpaper 17.5“x 393“, Gold Black ",
+          "sub_title": "Self Adhesive/Removable/Waterproof/Thick Vinyl Contact Paper for Bathroom Bedroom Shelf Cabinet Drawer,Prepasted,Easy Peel",
+          "monthly_sales_volume": 2830,
+          "monthly_sales_volume_share_in_top100": "3.09%",
+          "brand": "Laatse",
+          "seller": "Linggoukeji",
+          "rating": 4.6,
+          "rating_count": 908,
+          "excluded_reason": "背胶贴纸"
+        },
+        {
+          "asin": "B0DTHLPGFS",
+          "price": 11.69,
+          "title": "Erfoni Vintage Floral Peel and Stick Wallpaper Dark Floral and Birds ",
+          "sub_title": "17.3\" x118\" Contact Paper DIY Self Adhesive Removable Wallpaper for Bedroom Cabinets Decor Retro Boho Flower Leaf Wall Paper",
+          "monthly_sales_volume": 2584,
+          "monthly_sales_volume_share_in_top100": "2.82%",
+          "brand": "Erfoni",
+          "seller": "EbonylifeDirect",
+          "rating": 4.5,
+          "rating_count": 407,
+          "excluded_reason": "背胶贴纸"
+        },
+        {
+          "asin": "B0F12XD4NK",
+          "price": 10.99,
+          "title": "Floral Drawer Shelf Liners, Non Adhesive and Strong Non-Slip",
+          "sub_title": "Cabinet Drawer Shelf Liners for Kitchen Wire Fridge, Waterproof Shelf Liner,Easy to Clean,12IN x 10FT",
+          "monthly_sales_volume": 2573,
+          "monthly_sales_volume_share_in_top100": "2.81%",
+          "brand": "Amiitay",
+          "seller": "Amiitay",
+          "rating": 4.7,
+          "rating_count": 824,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0G2LNWZRG",
+          "price": 14.99,
+          "title": "Shelf and Drawer Liners for Kitchen Cabinets, Non Adhesive Liner",
+          "sub_title": "EVA Waterproof Durable Non-Slip Drawer Mats for Shelves, Refrigerator, Storage, Desks（11.8'' W x 118'' L）",
+          "monthly_sales_volume": 2532,
+          "monthly_sales_volume_share_in_top100": "2.77%",
+          "brand": "Cooyes",
+          "seller": "Cooyes-US",
+          "rating": 4.7,
+          "rating_count": 1554,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0GWQGX3DW",
+          "price": 17.99,
+          "title": "Songrey Non-Adhesive Shelf Liner & Cabinet Liner, 12' x 240'",
+          "sub_title": "Non-Slip Drawer liner for Kitchen Cabinet, Waterproof Countertop Contact Paper for Bathroom, Shelves, Dresser, Pantry",
+          "monthly_sales_volume": 1952,
+          "monthly_sales_volume_share_in_top100": "2.13%",
+          "brand": "Songrey",
+          "seller": "Songrey",
+          "rating": 4.6,
+          "rating_count": 139,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0B5BGMS9K",
+          "price": 9.04,
+          "title": "Con-Tact Brand Creative Covering, Self-Adhesive Shelf Liner, Multi-Purpose Vinyl Roll, Easy to Use and Apply, 18‘‘ x 16‘, English Rose Blue",
+          "sub_title": "",
+          "monthly_sales_volume": 1683,
+          "monthly_sales_volume_share_in_top100": "1.84%",
+          "brand": "Con-Tact",
+          "seller": "Amazon",
+          "rating": 4.6,
+          "rating_count": 4857,
+          "excluded_reason": "背胶贴纸"
+        },
+        {
+          "asin": "B0FKGXFQJM",
+          "price": 9.99,
+          "title": "Mushroom Shelf Liners Non Adhesive and Strong Non-Slip",
+          "sub_title": "Shelf and Drawer Liners for Kitchen Cabinet Wire Fridge, Waterproof Shelf Drawer Liner,Easy to Clean,12IN x 10FT",
+          "monthly_sales_volume": 1593,
+          "monthly_sales_volume_share_in_top100": "1.74%",
+          "brand": "Amiitay",
+          "seller": "Amiitay",
+          "rating": 4.6,
+          "rating_count": 340,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0F3XGJQ9Z",
+          "price": 9.99,
+          "title": "Orainege Vintage Floral Peel and Stick Wallpaper Boho Floral Contact Paper ",
+          "sub_title": "17.3in x118.1in Flower Wallpaper Peel and Stick Flower Self Adhesive Wall paper for Bedroom Removable Decorative",
+          "monthly_sales_volume": 1575,
+          "monthly_sales_volume_share_in_top100": "1.72%",
+          "brand": "Orainege",
+          "seller": "OrangDirect",
+          "rating": 4.3,
+          "rating_count": 480,
+          "excluded_reason": "背胶贴纸"
+        },
+        {
+          "asin": "B0F28HPX2F",
+          "price": 8.49,
+          "title": "Lotus Shelf Liner for Cabinets Kitchen Drawer Liners 12in x 10ft",
+          "sub_title": "Cabinet Liner for Shelves Non Adhesive Drawer Liners for Kitchen Cabinets Waterproof Non Slip Shelf Liners Easy to Clean",
+          "monthly_sales_volume": 1380,
+          "monthly_sales_volume_share_in_top100": "1.51%",
+          "brand": "Quttisay",
+          "seller": "QusayDirect",
+          "rating": 4.6,
+          "rating_count": 301,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0F6CS1QK1",
+          "price": 11.99,
+          "title": "Floral Drawer and Shelf Liner for Cabinets Non-Adhesive",
+          "sub_title": "Strong Non-Slip Flower Shelf Cabinet Drawer Liners for Kitchen,Table,Bookshelves,Waterproof Cupboard Liners,12IN x 10FT",
+          "monthly_sales_volume": 1223,
+          "monthly_sales_volume_share_in_top100": "1.34%",
+          "brand": "Amiitay",
+          "seller": "Amiitay",
+          "rating": 4.5,
+          "rating_count": 352,
+          "excluded_reason": null
+        },
+        {
+          "asin": "B0DQKZ2DN4",
+          "price": 8.99,
+          "title": "Shelf Liners for Kitchen Cabinets, Non-Adhesive and Strong Non-Slip",
+          "sub_title": "Waterproof Cabinet Drawer Liners for Kitchen Shelf Wire Fridge,Beige Geometric Shelf Drawer Liner,Easy to Clean,12IN x 10FT",
+          "monthly_sales_volume": 1223,
+          "monthly_sales_volume_share_in_top100": "1.34%",
+          "brand": "Amiitay",
+          "seller": "Amiitay",
+          "rating": 4.7,
+          "rating_count": 392,
+          "excluded_reason": null
+        }
+      ]
+    }
+  ],
+  "benchmark_trends": [
+    {
+      "asin": "B0G3WWYVKP",
+      "label": "Amiitay 复古植物纹",
+      "monthly": [
+        {
+          "month": "2026-05",
+          "units": 1051,
+          "price": 13.59
+        },
+        {
+          "month": "2026-06",
+          "units": 1381,
+          "price": 14.16
+        },
+        {
+          "month": "2026-07",
+          "units": 2785,
+          "price": 13.59
+        },
+        {
+          "month": "2026-08",
+          "units": 3591,
+          "price": 13.59
+        },
+        {
+          "month": "2026-09",
+          "units": 4063,
+          "price": 13.59
+        },
+        {
+          "month": "2026-10",
+          "units": 4244,
+          "price": 13.59
+        },
+        {
+          "month": "2026-11",
+          "units": 4230,
+          "price": 13.59
+        }
+      ]
+    },
+    {
+      "asin": "B0H5KP6CZS",
+      "label": "Quttisay 复古花纹",
+      "monthly": [
+        {
+          "month": "2026-06",
+          "units": null,
+          "price": null
+        },
+        {
+          "month": "2026-07",
+          "units": null,
+          "price": null
+        },
+        {
+          "month": "2026-08",
+          "units": 206,
+          "price": 11.68
+        },
+        {
+          "month": "2026-09",
+          "units": 32,
+          "price": null
+        },
+        {
+          "month": "2026-10",
+          "units": 310,
+          "price": 13.55
+        },
+        {
+          "month": "2026-11",
+          "units": 590,
+          "price": 13.99
+        }
+      ]
+    },
+    {
+      "asin": "B0GSVDQRHG",
+      "label": "Tryougxa 花鸟",
+      "monthly": [
+        {
+          "month": "2026-05",
+          "units": 196,
+          "price": 11.54
+        },
+        {
+          "month": "2026-06",
+          "units": 334,
+          "price": 9.95
+        },
+        {
+          "month": "2026-07",
+          "units": 561,
+          "price": 9.38
+        },
+        {
+          "month": "2026-08",
+          "units": 746,
+          "price": 9.47
+        },
+        {
+          "month": "2026-09",
+          "units": 969,
+          "price": 9.69
+        },
+        {
+          "month": "2026-10",
+          "units": 1034,
+          "price": 8.99
+        },
+        {
+          "month": "2026-11",
+          "units": 1173,
+          "price": 9.3
+        }
+      ]
+    },
+    {
+      "asin": "B0GG8YLJML",
+      "label": "Tryougxa 亚麻纹",
+      "monthly": [
+        {
+          "month": "2026-06",
+          "units": 288,
+          "price": 14.39
+        },
+        {
+          "month": "2026-07",
+          "units": 653,
+          "price": 8.98
+        },
+        {
+          "month": "2026-08",
+          "units": 1070,
+          "price": 8.86
+        },
+        {
+          "month": "2026-09",
+          "units": 1207,
+          "price": 8.57
+        },
+        {
+          "month": "2026-10",
+          "units": 978,
+          "price": 8.85
+        },
+        {
+          "month": "2026-11",
+          "units": 974,
+          "price": 8.49
+        }
+      ]
+    }
+  ],
+  "voc_analysis": {
+    "method": "美国标记且 1–3 星、有文字，按商品家族、日期及规范化正文去重，按关键词规则多标签匹配，含变体。",
+    "raw_count": 541,
+    "eligible_count": 528,
+    "unique_count": 519,
+    "brand_counts": {
+      "Cooyes": 93,
+      "Beautysaid": 94,
+      "Gorilla Grip": 99,
+      "BAGAIL": 89,
+      "Shinlendid": 99,
+      "Songrey": 31,
+      "Amiitay": 14
+    },
+    "dimensions": [
+      {
+        "dimension": "防滑不足",
+        "pain_point": "垫子或收纳盒使用中移位",
+        "frequency": 104,
+        "percentage": "20.0%",
+        "affected_brands": [
+          "Cooyes",
+          "Beautysaid",
+          "Gorilla Grip",
+          "BAGAIL",
+          "Shinlendid",
+          "Songrey",
+          "Amiitay"
+        ],
+        "brand_opportunity": "用常规微纹理背面配合经实测的防滑表面",
+        "product_solution": "1 kg 收纳盒，抽拉 20 次，垫和盒的相对位移各 ≤5 mm",
+        "match_rule": "slips? (around|everywhere|off|out|all over)|slid(?:e|es|ing) (around|everywhere|across|all over|off|forward)|slippery|moves? (around|every time)|(?:won't|wouldn't|doesn'?t|does not|do not|don't|didn't|did not) stay (?:down|put|in place)|not (?:non[- ]?slip|anti[- ]?slip|slip[- ]?resistant)|no (?:grip|traction)|zero grip|instead of grip"
+      },
+      {
+        "dimension": "卷边或起皱",
+        "pain_point": "铺开后有翘边、卷曲或褶皱",
+        "frequency": 33,
+        "percentage": "6.4%",
+        "affected_brands": [
+          "Cooyes",
+          "Beautysaid",
+          "Gorilla Grip",
+          "BAGAIL",
+          "Shinlendid",
+          "Songrey",
+          "Amiitay"
+        ],
+        "brand_opportunity": "用卷芯和卷曲恢复筛选材料",
+        "product_solution": "存包装 72 小时，铺放 24 小时后角翘 ≤5 mm",
+        "match_rule": "curl(?:s|ed|ing)? (?:up|at|around|on|back)|curl(?:s|ed|ing)\\b|curled edges?|curling|(?:doesn'?t|does not|won'?t|didn'?t|not) (?:lie|lay) flat|wrinkl(?:ed|es|ing)|bunch(?:es|ed|ing)? up|creases? (?:in|all|across)"
+      },
+      {
+        "dimension": "尺寸或覆盖落差",
+        "pain_point": "尺寸误差或覆盖预期落差",
+        "frequency": 14,
+        "percentage": "2.7%",
+        "affected_brands": [
+          "Cooyes",
+          "Beautysaid",
+          "BAGAIL",
+          "Shinlendid",
+          "Amiitay"
+        ],
+        "brand_opportunity": "控制净尺寸并标示真实覆盖",
+        "product_solution": "逐卷达到净宽 305 mm、净长 3,048 mm",
+        "match_rule": "(?:short|narrow)er than|length (?:is|was) (?:short|wrong|off)|(?:size|dimensions?|measurements?) (?:are|is|were|was) (?:off|not accurate|incorrect|wrong)|advertised (?:size|length|width)|not (?:long|wide|enough product)\\b|not enough (?:length|liner|material|to (?:cover|finish))|(?:roll|it) was short|only (?:got|received|enough for|covered)|smaller than (?:i|expected|advertised)|didn'?t have enough"
+      },
+      {
+        "dimension": "裁边、印花或格线偏斜",
+        "pain_point": "裁边、图案或导线偏斜",
+        "frequency": 8,
+        "percentage": "1.5%",
+        "affected_brands": [
+          "Gorilla Grip",
+          "BAGAIL",
+          "Songrey",
+          "Amiitay"
+        ],
+        "brand_opportunity": "用分切和印花对位验收替代预切结构",
+        "product_solution": "裁边和印花方向偏差各 ≤2 mm/米",
+        "match_rule": "not (?:cut|printed) straight|(?:cut|printed) crooked|crooked (?:edge|pattern|cut|lines?)|(?:uneven|jagged|wavy|irregular|not straight) (?:edges?|sides?|cuts?|lines?)|(?:edges?|sides?|pattern|grid) (?:is|was|are|were) (?:crooked|not straight|uneven)|grid (?:doesn.?t|not|did not|didn.?t)|no (?:grid|cutting guides?)|(?:won'?t|doesn'?t|didn'?t|does not) line up|cutting lines? (?:are|were) not"
+      },
+      {
+        "dimension": "开箱异味",
+        "pain_point": "材料开箱气味影响使用",
+        "frequency": 59,
+        "percentage": "11.4%",
+        "affected_brands": [
+          "Beautysaid",
+          "Gorilla Grip",
+          "BAGAIL",
+          "Shinlendid",
+          "Songrey",
+          "Amiitay"
+        ],
+        "brand_opportunity": "选择成品气味表现稳定的基材与油墨",
+        "product_solution": "密封后开箱，通风 24 小时，3 人无人评明显或强烈",
+        "match_rule": "(?:strong|terrible|awful|chemical|bad|weird|odd|horrible|plastic|rubber|toxic|pungent) (?:chemical )?(?:smell|odou?r)|smells? (?:like|terrible|awful|bad|horrible|strong|so bad)|stinks?|outgas|off[- ]?gass|reek(?:s|ed|ing)?|odor (?:is|was) (?:so|bad|strong|overpowering)"
+      },
+      {
+        "dimension": "掉色、迁移或残留",
+        "pain_point": "染色、残留或表面粘连",
+        "frequency": 5,
+        "percentage": "1.0%",
+        "affected_brands": [
+          "Gorilla Grip",
+          "BAGAIL",
+          "Songrey"
+        ],
+        "brand_opportunity": "板材兼容性与转移测试",
+        "product_solution": "干湿白布擦拭和 40 °C 板面接触 48 小时，无可见转移",
+        "match_rule": "color (?:transfer|rubbed off|came off|bleed)|print (?:rubs? off|rubbed off|transfers?|bleeds?)|dye (?:transfer|bleeds?|rubbed off)|(?:left|leave[sd]?) (?:a |an |[a-z]+ )?(?:residue|stain|marks? on)|stained (?:my|the) (?:drawer|shelf|shelves|cabinet|wood)|sticky residue|paint (?:transfer|rubbed off)"
+      }
+    ]
+  },
+  "economics": {
+    "referral_rate": 0.15,
+    "unit_fba_usd": 4.75,
+    "unit_storage_and_returns_allowance_usd": 0.55,
+    "target_contribution_rate": 0.15,
+    "scenarios": [
+      {
+        "price": 12.99,
+        "tacos": 0.1,
+        "max_landed_cost_usd": 2.49
+      },
+      {
+        "price": 12.99,
+        "tacos": 0.2,
+        "max_landed_cost_usd": 1.19
+      },
+      {
+        "price": 12.99,
+        "tacos": 0.3,
+        "max_landed_cost_usd": -0.11
+      },
+      {
+        "price": 13.59,
+        "tacos": 0.1,
+        "max_landed_cost_usd": 2.85
+      },
+      {
+        "price": 13.59,
+        "tacos": 0.2,
+        "max_landed_cost_usd": 1.49
+      },
+      {
+        "price": 13.59,
+        "tacos": 0.3,
+        "max_landed_cost_usd": 0.13
+      },
+      {
+        "price": 13.99,
+        "tacos": 0.1,
+        "max_landed_cost_usd": 3.09
+      },
+      {
+        "price": 13.99,
+        "tacos": 0.2,
+        "max_landed_cost_usd": 1.69
+      },
+      {
+        "price": 13.99,
+        "tacos": 0.3,
+        "max_landed_cost_usd": 0.29
+      },
+      {
+        "price": 14.99,
+        "tacos": 0.1,
+        "max_landed_cost_usd": 3.69
+      },
+      {
+        "price": 14.99,
+        "tacos": 0.2,
+        "max_landed_cost_usd": 2.19
+      },
+      {
+        "price": 14.99,
+        "tacos": 0.3,
+        "max_landed_cost_usd": 0.69
+      }
+    ],
+    "assumption": "成交价已扣卖家优惠，优惠工具费用另行计入。FBA 为假设。上限向下取整到美分。",
+    "reference_benchmark_fee_usd": 4.51,
+    "price_gate_cpc_example": {
+      "price": 13.99,
+      "ad_conversion_rate": 0.1,
+      "ad_order_share": 0.5,
+      "tacos": 0.2,
+      "cpc_cap_usd": 0.5596
+    }
+  },
+  "barriers": [
+    {
+      "name": "竞争",
+      "evidence": "69 个 Top100 样本评分逾 1,000，合计销量占 82.63%"
+    },
+    {
+      "name": "利润",
+      "evidence": "$13.99 和 20% TACoS 情景，到仓成本上限 $1.69"
+    },
+    {
+      "name": "供应链",
+      "evidence": "未核实报价、MOQ、实际入仓费用"
+    },
+    {
+      "name": "权利",
+      "evidence": "待以实际结构、图样和材料做核验"
+    }
+  ],
+  "decision": {
+    "overall_score": 62,
+    "verdict": "优先打样一款，暂缓备货",
+    "score_breakdown": [
+      [
+        23,
+        25
+      ],
+      [
+        9,
+        20
+      ],
+      [
+        13,
+        20
+      ],
+      [
+        12,
+        20
+      ],
+      [
+        5,
+        15
+      ]
+    ],
+    "first_sku": "12 英寸 × 10 英尺，灰绿原创小叶纹，哑光实心 EVA，无背胶单卷，厚 0.30 ± 0.03 mm。",
+    "test_prices": [
+      13.99,
+      14.99
+    ]
+  },
+  "sources": {
+    "referral_fees": "https://sell.amazon.com/pricing",
+    "fba_fees": "https://sellercentral.amazon.com/help/hub/reference/external/GABBX6GZPA8MSZGW?itemid=202128960&locale=en-us",
+    "fba_calculator": "https://sellercentral.amazon.com/hz/fba/profitabilitycalculator/index?lang=en_US",
+    "patent_search": "https://www.uspto.gov/patents/search/patent-public-search",
+    "patent_examples": [
+      "US9132283B2",
+      "US9248314B2"
+    ],
+    "suppliers": [
+      {
+        "company": "Mingsheng",
+        "url": "https://www.pobmat.com/drawer-shelf-liners/",
+        "quoted_target_cost": null
+      },
+      {
+        "company": "CoMe",
+        "url": "https://www.come-household.com/eva-non-slip-mat/eva-shelf-liner.html",
+        "quoted_target_cost": null
+      },
+      {
+        "company": "广东远华",
+        "url": "https://yuanhua-mat.en.made-in-china.com/product/XONAQKmcfvhH/China-Non-Adhesive-Cuttable-Roll-Packing-Customized-Shelf-Liner-Cabinet-Drawer-EVA-Refrigerator-Anti-Slip-Mat.html",
+        "published_moq": "500 kg or 3,000 rolls per size, negotiable",
+        "quoted_target_cost": null
+      }
+    ]
+  }
+}

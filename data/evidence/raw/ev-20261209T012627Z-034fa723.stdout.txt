@@ -1,0 +1,1052 @@
+{
+  "RequestLeft": 24685,
+  "RequestConsumed": 25,
+  "Code": 0,
+  "Message": "Success",
+  "Data": {
+    "Page": 1,
+    "PageCount": 1,
+    "Products": [
+      {
+        "ListingSalesVolumeOfDaily": 47,
+        "ListingSalesVolumeOfMonth": 2431,
+        "ListingSalesOfDaily": 93953,
+        "ListingSalesOfMonth": 4859569,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Lamosi Deli Containers with Lids 16 oz 40 Sets",
+        "SubTitle": "BPA Free Plastic Food Containers with Lids for Soup and Takeout Meal Prep Storage, Freezer, Microwave and Dishwasher Safe",
+        "Photo": "https://m.media-amazon.com/images/I/81hOnfcccBL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HB2T5HJ9",
+        "ParentAsin": "B0HNVCYF1H",
+        "Price": 1999,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 1999,
+        "Brand": "Lamosi",
+        "BuyboxSeller": "Lamosi",
+        "BuyboxSellerId": "A298F3JWXUBCOF",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 839,
+        "FbaDetetail": [
+          770,
+          "1-9:22",
+          "10-12:69"
+        ],
+        "PlatformFee": 300,
+        "Profit": 860,
+        "ProfitRate": 43.02,
+        "OnlineDate": "2026-10-14",
+        "OnlineDays": 56,
+        "RatingsCount": 312,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Container Sets",
+            "3744021",
+            195,
+            "00010101"
+          ]
+        ],
+        "Rank": 6695,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "27.20,24.41,12.19"
+        ],
+        "Weight": 1039,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 51622,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 51,
+        "ListingSalesVolumeOfMonth": 1528,
+        "ListingSalesOfDaily": 100929,
+        "ListingSalesOfMonth": 3023912,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "1 Cup Silicone Freezer Molds with Lids, Soup Freezer Containers, 3 Pack",
+        "SubTitle": "Easy-release, stackable freezer molds with leak-proof lids for meal prep, soups & leftovers; oven & dishwasher safe",
+        "Photo": "https://m.media-amazon.com/images/I/71U2ymYiWoL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H725726P",
+        "ParentAsin": "B0HTTM3GZY",
+        "Price": 2199,
+        "ListPrice": 2499,
+        "Coupon": 220,
+        "SalesPrice": 1979,
+        "Brand": "CyhHave",
+        "BuyboxSeller": "CyhHave",
+        "BuyboxSellerId": "A216ZWIJ9VVFJU",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 641,
+        "FbaDetetail": [
+          615,
+          "1-9:8",
+          "10-12:26"
+        ],
+        "PlatformFee": 297,
+        "Profit": 1041,
+        "ProfitRate": 52.6,
+        "OnlineDate": "2026-10-08",
+        "OnlineDays": 62,
+        "RatingsCount": 68,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            355,
+            "20261208"
+          ]
+        ],
+        "Rank": 12055,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "26.01,12.19,9.60"
+        ],
+        "Weight": 812,
+        "ExtraSavings": null,
+        "VariationASINCount": 9,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3762,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 21,
+        "ListingSalesVolumeOfMonth": 1196,
+        "ListingSalesOfDaily": 37779,
+        "ListingSalesOfMonth": 2151604,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "5 Pack Fruit Storage Containers for Fridge with Removable Colanders",
+        "SubTitle": "Wash, drain and store produce with removable colanders, clear containers and locking lids for neat, organized fridge storage.",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71R91nwBZAL._AC_SL1254_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HMCHJQCL",
+        "ParentAsin": "B0HRFT4DHW",
+        "Price": 1799,
+        "ListPrice": 2499,
+        "Coupon": 0,
+        "SalesPrice": 1799,
+        "Brand": "AfoCrei",
+        "BuyboxSeller": "Kunda LTD",
+        "BuyboxSellerId": "ARZ68KEPB0ZYJ",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 641,
+        "FbaDetetail": [
+          610,
+          "1-9:10",
+          "10-12:31"
+        ],
+        "PlatformFee": 270,
+        "Profit": 888,
+        "ProfitRate": 49.36,
+        "OnlineDate": "2026-10-09",
+        "OnlineDays": 61,
+        "RatingsCount": 64,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            223,
+            "20261208"
+          ]
+        ],
+        "Rank": 7942,
+        "Ratings": 4.8,
+        "SellerCount": 4,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "21.31,16.51,10.39"
+        ],
+        "Weight": 1211,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 3383,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 33,
+        "ListingSalesVolumeOfMonth": 1059,
+        "ListingSalesOfDaily": 103917,
+        "ListingSalesOfMonth": 3334791,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Sorbus 8 Small Round Glass Food Storage Containers with Lids, Black",
+        "SubTitle": "8 small 13.18 oz borosilicate containers with BPA-free airtight/leakproof lids; microwave, oven, freezer and dishwasher safe.",
+        "Photo": "https://m.media-amazon.com/images/I/91lu6LvuLvL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HK4YYH7P",
+        "ParentAsin": "B0HLGTVNK4",
+        "Price": 3149,
+        "ListPrice": 3499,
+        "Coupon": 0,
+        "SalesPrice": 3149,
+        "Brand": "Sorbus",
+        "BuyboxSeller": "SELL BELOW COST",
+        "BuyboxSellerId": "A3CB9WM8DJ65SR",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 973,
+        "FbaDetetail": [
+          858,
+          "1-9:37",
+          "10-12:115"
+        ],
+        "PlatformFee": 472,
+        "Profit": 1704,
+        "ProfitRate": 54.11,
+        "OnlineDate": "2026-09-18",
+        "OnlineDays": 82,
+        "RatingsCount": 324,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            301,
+            "20261208"
+          ]
+        ],
+        "Rank": 12071,
+        "Ratings": 4.7,
+        "SellerCount": 2,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "30.51,28.40,15.60"
+        ],
+        "Weight": 2849,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 11198,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 37,
+        "ListingSalesVolumeOfMonth": 1045,
+        "ListingSalesOfDaily": 110963,
+        "ListingSalesOfMonth": 3133955,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "4-in-1 Silicone Freezer Molds with Lid, Soup Freezer Tray Set",
+        "SubTitle": "Freeze, portion and reheat soups, sauces and meal prep. BPA-free, oven-safe to 428°F, dishwasher safe",
+        "Photo": "https://m.media-amazon.com/images/I/71duDRVkKqL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HGFCKTDV",
+        "ParentAsin": "B0HSTMVP2C",
+        "Price": 2999,
+        "ListPrice": 3499,
+        "Coupon": 0,
+        "SalesPrice": 2999,
+        "Brand": "Xomoo",
+        "BuyboxSeller": "XOMOO Kitchen",
+        "BuyboxSellerId": "A34PS9ZYOEPMDL",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 692,
+        "FbaDetetail": [
+          649,
+          "1-9:14",
+          "10-12:43"
+        ],
+        "PlatformFee": 450,
+        "Profit": 1857,
+        "ProfitRate": 61.92,
+        "OnlineDate": "2026-10-08",
+        "OnlineDays": 62,
+        "RatingsCount": 57,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            292,
+            "20261208"
+          ]
+        ],
+        "Rank": 11143,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "30.00,13.59,12.29"
+        ],
+        "Weight": 1102,
+        "ExtraSavings": null,
+        "VariationASINCount": 4,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2175,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 30,
+        "ListingSalesVolumeOfMonth": 920,
+        "ListingSalesOfDaily": 68370,
+        "ListingSalesOfMonth": 2096680,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Glass Food Storage Containers with Airtight Lids - BPA-Free, Leak-Proof, Clear - for Lunch Meal Prep & Leftovers Set of 8",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/714NAwfsU6L._AC_SL1254_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HGR881GX",
+        "ParentAsin": "B0HGR881GX",
+        "Price": 2399,
+        "ListPrice": 2599,
+        "Coupon": 120,
+        "SalesPrice": 2279,
+        "Brand": "otmetuc",
+        "BuyboxSeller": "otmetuc glass",
+        "BuyboxSellerId": "A3S8FRR2G5V92M",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 970,
+        "FbaDetetail": [
+          882,
+          "1-9:28",
+          "10-12:88"
+        ],
+        "PlatformFee": 342,
+        "Profit": 967,
+        "ProfitRate": 42.43,
+        "OnlineDate": "2026-09-10",
+        "OnlineDays": 90,
+        "RatingsCount": 36,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            257,
+            "20261208"
+          ]
+        ],
+        "Rank": 9874,
+        "Ratings": 4.4,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "36.60,32.79,8.61"
+        ],
+        "Weight": 3261,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2291,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 766,
+        "ListingSalesOfDaily": 32186,
+        "ListingSalesOfMonth": 1761034,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "16 Pack 16 oz Reusable Freezer Storage Containers with Twist Top Lids",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81-7mu726EL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H3MY5RNC",
+        "ParentAsin": "B0HQH5S4NM",
+        "Price": 2299,
+        "ListPrice": 2299,
+        "Coupon": 0,
+        "SalesPrice": 2299,
+        "Brand": "Lzerking",
+        "BuyboxSeller": "Lzerking",
+        "BuyboxSellerId": "AP748NL3XE6GF",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 903,
+        "FbaDetetail": [
+          810,
+          "1-9:30",
+          "10-12:93"
+        ],
+        "PlatformFee": 345,
+        "Profit": 1051,
+        "ProfitRate": 45.72,
+        "OnlineDate": "2026-09-11",
+        "OnlineDays": 89,
+        "RatingsCount": 57,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            636,
+            "20261124"
+          ]
+        ],
+        "Rank": 25724,
+        "Ratings": 4.5,
+        "SellerCount": 2,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "29.11,24.51,15.39"
+        ],
+        "Weight": 762,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 2257,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": -1,
+        "ListingSalesVolumeOfMonth": 738,
+        "ListingSalesOfDaily": -1,
+        "ListingSalesOfMonth": 1695924,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "36-Pack Christmas Aluminum Foil Containers with Lids, Durable Leak-Proof Christmas Leftover Containers for Party Leftovers, To-Go Meals, Holiday Food Storage",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81BCl926ArL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HL7LJW9R",
+        "ParentAsin": "B0HL7LJW9R",
+        "Price": 2298,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 2298,
+        "Brand": "Gatherfun",
+        "BuyboxSeller": "Wow-wow party",
+        "BuyboxSellerId": "A23PFA6TB4SCQ2",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 363,
+        "FbaDetetail": [
+          363,
+          "1-9:12",
+          "10-12:36"
+        ],
+        "PlatformFee": 330,
+        "Profit": 1605,
+        "ProfitRate": 69.84,
+        "OnlineDate": "2026-10-28",
+        "OnlineDays": 41,
+        "RatingsCount": 29,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            210,
+            "20261208"
+          ]
+        ],
+        "Rank": 7592,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "16.31,2.49,2.49"
+        ],
+        "Weight": 812,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1454,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 14,
+        "ListingSalesVolumeOfMonth": 630,
+        "ListingSalesOfDaily": 55986,
+        "ListingSalesOfMonth": 2519370,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Homflai Glass Food Storage Containers with Lids, 3 Pack, 28/50/90 oz",
+        "SubTitle": "Glass Meal Prep Containers, Plastic-Free Borosilicate Glass, Airtight Leakproof Vented Lids, Microwave and Dishwasher Safe",
+        "Photo": "https://m.media-amazon.com/images/I/71cGvYnl6LL.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HHM5H3WK",
+        "ParentAsin": "B0HHM5H3WK",
+        "Price": 4999,
+        "ListPrice": 4999,
+        "Coupon": 1000,
+        "SalesPrice": 3999,
+        "Brand": "Homflai",
+        "BuyboxSeller": "Homflai",
+        "BuyboxSellerId": "A2FOQ6YOK8XWT0",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 924,
+        "FbaDetetail": [
+          849,
+          "1-9:24",
+          "10-12:75"
+        ],
+        "PlatformFee": 600,
+        "Profit": 2475,
+        "ProfitRate": 61.89,
+        "OnlineDate": "2026-10-14",
+        "OnlineDays": 56,
+        "RatingsCount": 0,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Container Sets",
+            "3744021",
+            4776,
+            "00010101"
+          ]
+        ],
+        "Rank": 291850,
+        "Ratings": 0,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "29.01,24.51,12.50"
+        ],
+        "Weight": 3502,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1928,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 17,
+        "ListingSalesVolumeOfMonth": 607,
+        "ListingSalesOfDaily": 30583,
+        "ListingSalesOfMonth": 1091993,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "40-Piece Set, Square Plastic Food Storage Containers with Lids",
+        "SubTitle": "Stackable Easy-store | BPA-free | For salads, meal prep | Dishwasher Safe | Microwave Safe | Freezer Safe | Multiple Pieces",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81G308jYi+L._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0H7XBH3KF",
+        "ParentAsin": "B0H7XBH3KF",
+        "Price": 1799,
+        "ListPrice": 1799,
+        "Coupon": 0,
+        "SalesPrice": 1799,
+        "Brand": "Freshmage",
+        "BuyboxSeller": "Freshmage Direct",
+        "BuyboxSellerId": "A9XLTI4UVMHTH",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 764,
+        "FbaDetetail": [
+          708,
+          "1-9:18",
+          "10-12:56"
+        ],
+        "PlatformFee": 225,
+        "Profit": 810,
+        "ProfitRate": 45.03,
+        "OnlineDate": "2026-10-12",
+        "OnlineDays": 58,
+        "RatingsCount": 41,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            500,
+            "20261208"
+          ]
+        ],
+        "Rank": 20975,
+        "Ratings": 4.6,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "28.91,15.80,14.40"
+        ],
+        "Weight": 1070,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 1372,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 19,
+        "ListingSalesVolumeOfMonth": 488,
+        "ListingSalesOfDaily": 66481,
+        "ListingSalesOfMonth": 1707512,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Glass Meal Prep Containers with Lids, 50 oz 2 & 3 Compartment, 4 Pack",
+        "SubTitle": "Borosilicate Glass, Lunch Containers Set, Snack Boxes, Portion Control, Dishwasher Oven Freezer Safe, Leakproof Snap Lids",
+        "Photo": "https://m.media-amazon.com/images/I/712AVUSB19L.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HDN9CH8T",
+        "ParentAsin": "B0HS78LXPL",
+        "Price": 3499,
+        "ListPrice": 4499,
+        "Coupon": 0,
+        "SalesPrice": 3499,
+        "Brand": "AiEXOKS",
+        "BuyboxSeller": "Aiexoks-US",
+        "BuyboxSellerId": "A3AYP590MD9WOS",
+        "BuyboxSellerAddress": "HK",
+        "IsFBA": true,
+        "FbaFee": 940,
+        "FbaDetetail": [
+          927,
+          "1-9:4",
+          "10-12:13"
+        ],
+        "PlatformFee": 525,
+        "Profit": 2034,
+        "ProfitRate": 58.13,
+        "OnlineDate": "2026-09-28",
+        "OnlineDays": 72,
+        "RatingsCount": 17,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Container Sets",
+            "3744021",
+            425,
+            "00010101"
+          ]
+        ],
+        "Rank": 17595,
+        "Ratings": 4.9,
+        "SellerCount": 1,
+        "HasVideo": true,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "25.91,14.00,4.09"
+        ],
+        "Weight": 3602,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 870,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 16,
+        "ListingSalesVolumeOfMonth": 470,
+        "ListingSalesOfDaily": 50384,
+        "ListingSalesOfMonth": 1480030,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "NutriChef Extra Large Glass Food Storage Container with Lid ",
+        "SubTitle": "220oz/28cup borosilicate glass container with airtight locking lid and handle, freezer, dishwasher, microwave and oven safe",
+        "Photo": "https://m.media-amazon.com/images/I/81rgCx2UKFL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HPD3GL8V",
+        "ParentAsin": "B0HR515VX3",
+        "Price": 3149,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3149,
+        "Brand": "NutriChef",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1561,
+        "FbaDetetail": [
+          1445,
+          "1-9:46",
+          "10-12:116"
+        ],
+        "PlatformFee": 472,
+        "Profit": 1116,
+        "ProfitRate": 35.44,
+        "OnlineDate": "2026-10-28",
+        "OnlineDays": 42,
+        "RatingsCount": 47,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            373,
+            "20261209"
+          ]
+        ],
+        "Rank": 15414,
+        "Ratings": 4.9,
+        "SellerCount": 2,
+        "HasVideo": true,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "36.83,30.48,20.83"
+        ],
+        "Weight": 3198,
+        "ExtraSavings": null,
+        "VariationASINCount": 3,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 836,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 16,
+        "ListingSalesVolumeOfMonth": 448,
+        "ListingSalesOfDaily": 48944,
+        "ListingSalesOfMonth": 1370432,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "NutriChef Extra Large Glass Storage Containers with Lids ",
+        "SubTitle": "4-Pack | 4pack 63oz/8cup each borosilicate glass containers with airtight locking lids, stackable, freezer, dishwasher and oven safe",
+        "Photo": "https://m.media-amazon.com/images/I/911FpSSsYWL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HPQ5SC7F",
+        "ParentAsin": "B0HST4QRVP",
+        "Price": 3059,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3059,
+        "Brand": "NutriChef",
+        "BuyboxSeller": "Amazon",
+        "BuyboxSellerId": "",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": true,
+        "FbaFee": 1110,
+        "FbaDetetail": [
+          959,
+          "1-9:49",
+          "10-12:151"
+        ],
+        "PlatformFee": 459,
+        "Profit": 1490,
+        "ProfitRate": 48.71,
+        "OnlineDate": "2026-10-31",
+        "OnlineDays": 39,
+        "RatingsCount": 17,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            365,
+            "20261209"
+          ]
+        ],
+        "Rank": 15003,
+        "Ratings": 4.8,
+        "SellerCount": 3,
+        "HasVideo": true,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "38.00,25.50,18.39"
+        ],
+        "Weight": 4300,
+        "ExtraSavings": null,
+        "VariationASINCount": 2,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 795,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 12,
+        "ListingSalesVolumeOfMonth": 377,
+        "ListingSalesOfDaily": 51588,
+        "ListingSalesOfMonth": 1620723,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "Vacuum Seal Containers For Food 3-Piece Set (Small, Medium & Large), Compatible With Chef Preserve Handheld Vacuum Sealer Pump, Borosilicate Glass, Airtight Lids For Fridge, Freezer & Pantry",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71mAtUySDAL._AC_SL1346_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HHRPGN4Z",
+        "ParentAsin": "B0HHRPGN4Z",
+        "Price": 4299,
+        "ListPrice": 4299,
+        "Coupon": 0,
+        "SalesPrice": 4299,
+        "Brand": "ZJLXBS",
+        "BuyboxSeller": "BCHARYA Official",
+        "BuyboxSellerId": "A16KFVV9P6QPA",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 926,
+        "FbaDetetail": [
+          852,
+          "1-9:24",
+          "10-12:74"
+        ],
+        "PlatformFee": 645,
+        "Profit": 2728,
+        "ProfitRate": 63.46,
+        "OnlineDate": "2026-10-09",
+        "OnlineDays": 61,
+        "RatingsCount": 37,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            634,
+            "20261208"
+          ]
+        ],
+        "Rank": 27934,
+        "Ratings": 4.7,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": true,
+        "Size": [
+          "27.20,19.89,16.21"
+        ],
+        "Weight": 2282,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 815,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 9,
+        "ListingSalesVolumeOfMonth": 353,
+        "ListingSalesOfDaily": 16191,
+        "ListingSalesOfMonth": 635047,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "5 Pack Large Fruit Storage Containers for Fridge Set , Removable Colander",
+        "SubTitle": "Plastic Food Storage Containers with Lids Airtight-Leak Proof Refrigerator Organizers and Storage of Vegetable",
+        "Photo": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81uqc7EF4QL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HF757GN6",
+        "ParentAsin": "B0HF757GN6",
+        "Price": 2399,
+        "ListPrice": 2399,
+        "Coupon": 600,
+        "SalesPrice": 1799,
+        "Brand": "COZEVACLY",
+        "BuyboxSeller": "KUMRAN",
+        "BuyboxSellerId": "A2ANIYUOSXP4JA",
+        "BuyboxSellerAddress": "CN",
+        "IsFBA": true,
+        "FbaFee": 859,
+        "FbaDetetail": [
+          794,
+          "1-9:21",
+          "10-12:65"
+        ],
+        "PlatformFee": 270,
+        "Profit": 670,
+        "ProfitRate": 37.24,
+        "OnlineDate": "2026-09-28",
+        "OnlineDays": 71,
+        "RatingsCount": 29,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            1051,
+            "20261204"
+          ]
+        ],
+        "Rank": 47458,
+        "Ratings": 4.8,
+        "SellerCount": 1,
+        "HasVideo": false,
+        "APlus": true,
+        "HasBrandStore": false,
+        "Size": [
+          "26.90,20.70,13.69"
+        ],
+        "Weight": 1188,
+        "ExtraSavings": null,
+        "VariationASINCount": 0,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 946,
+        "Season": null,
+        "EnergyLabel": null
+      },
+      {
+        "ListingSalesVolumeOfDaily": 20,
+        "ListingSalesVolumeOfMonth": 323,
+        "ListingSalesOfDaily": 60000,
+        "ListingSalesOfMonth": 969000,
+        "DealType": null,
+        "ProductBadge": [
+          "Amazon Choice"
+        ],
+        "Title": "COOK WITH COLOR Holiday Food Storage Containers, 24 Piece Set, Holiday Theme, Clear Plastic with Decorative Lids (Ornaments & Evergreen)",
+        "SubTitle": "",
+        "Photo": "https://m.media-amazon.com/images/I/81Z1Nd8x+SL._AC_SL1500_.jpg",
+        "EBCPhoto": null,
+        "Asin": "B0HQ8WP2GB",
+        "ParentAsin": "B0G281JH64",
+        "Price": 3000,
+        "ListPrice": 0,
+        "Coupon": 0,
+        "SalesPrice": 3000,
+        "Brand": "COOK WITH COLOR",
+        "BuyboxSeller": "212-US",
+        "BuyboxSellerId": "A3GR2ZZZOMHTPO",
+        "BuyboxSellerAddress": "US",
+        "IsFBA": false,
+        "FbaFee": 840,
+        "FbaDetetail": [
+          770,
+          "1-9:23",
+          "10-12:70"
+        ],
+        "PlatformFee": 450,
+        "Profit": 0,
+        "ProfitRate": 0,
+        "OnlineDate": "2026-11-05",
+        "OnlineDays": 33,
+        "RatingsCount": 1,
+        "Category": [
+          "Kitchen & Dining",
+          "kitchen"
+        ],
+        "BsrCategory": [
+          [
+            "Food Container Sets",
+            "3744021",
+            419,
+            "20261209"
+          ]
+        ],
+        "Rank": 17226,
+        "Ratings": 5,
+        "SellerCount": 7,
+        "HasVideo": false,
+        "APlus": false,
+        "HasBrandStore": true,
+        "Size": [
+          "22.86,20.32,17.78"
+        ],
+        "Weight": 454,
+        "ExtraSavings": null,
+        "VariationASINCount": 5,
+        "Description": null,
+        "ListingSalesVolumeOfYear": 526,
+        "Season": null,
+        "EnergyLabel": null
+      }
+    ]
+  }
+}
